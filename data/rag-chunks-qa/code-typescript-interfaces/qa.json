@@ -1,0 +1,74 @@
+[
+  {
+    "question": "What does an interface in TypeScript allow developers to define?",
+    "answer": "In TypeScript, an interface is a powerful way to define the structure of an object.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In the provided example, what is the name of the interface that defines the structure for a user object?",
+    "answer": "The interface is called `User`.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "According to the text, what properties and method does the `User` interface specify?",
+    "answer": "The `User` interface specifies three properties: `name`, `age`, and `email`, along with a method `greet()`.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How does implementing the `User` interface affect the `Person` class in the example?",
+    "answer": "Implementing the `User` interface enforces that any instance of `Person` must have the specified properties and methods.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why does assigning an instance of `Person` to a variable of type `User` help during development, according to the text?",
+    "answer": "It ensures that `user` adheres to the structure defined by the `User` interface, which helps catch errors at compile time and improves code readability.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What real-world benefit do interfaces provide in a web application with various user roles, as described in the text?",
+    "answer": "They enable you to enforce consistent behavior across user types while allowing for role-specific functionalities, making your codebase more maintainable and scalable.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In the example code, what string does the `greet()` method of the `Person` class return for a user named Alice?",
+    "answer": "It returns the string `Hello, my name is ${this.name}.`, which for Alice becomes `Hello, my name is Alice.`",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "According to the text, what kind of structure does the `User` interface define?",
+    "answer": "The `User` interface defines the structure of a user object, including three properties (`name`, `age`, and `email`) and a method `greet()`.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How is the `Person` class instance assigned to the `user` variable typed as `User` in the example?",
+    "answer": "The code creates an instance of `Person` with `new Person('Alice', 30, 'alice@example.com')` and assigns it to `const user: User`.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What does the `implements User` part of the `Person` class declaration indicate in the example?",
+    "answer": "It indicates that the `Person` class implements the `User` interface, enforcing that any instance of `Person` must have the specified properties and methods.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Based on the text, why are interfaces described as creating 'contracts' for classes and objects?",
+    "answer": "They are described as creating contracts because they ensure that classes and objects adhere to specific structures defined by the interface.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "According to the real-world use case described, how do interfaces contribute to making a codebase more maintainable and scalable in a web application with multiple user roles?",
+    "answer": "They allow you to define a common interface for various user roles, enforcing consistent behavior across user types while allowing role-specific functionalities, which makes the codebase more maintainable and scalable.",
+    "type": "consequence",
+    "difficulty": "hard"
+  }
+]

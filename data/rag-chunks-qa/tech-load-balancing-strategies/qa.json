@@ -1,0 +1,74 @@
+[
+  {
+    "question": "What is the main purpose of load balancing as described in the text?",
+    "answer": "The main purpose of load balancing is to manage network traffic and ensure that resources are utilized optimally across servers, applications, and services by distributing workloads evenly, which enhances responsiveness, increases availability, and improves overall system reliability.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "According to the text, in what type of environment is Round Robin considered suitable?",
+    "answer": "Round Robin is suitable for environments with homogeneous servers, where workloads are predictable and uniform, such as web hosting services for static content.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How does the Least Connections strategy decide which server should receive a new request?",
+    "answer": "Least Connections directs incoming requests to the server with the fewest active connections, considering the current workload on each server rather than just the number of requests.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why can IP Hashing lead to uneven load distribution across servers?",
+    "answer": "IP Hashing can lead to uneven load distribution because, depending on the distribution of client IP addresses, some servers may become overloaded while others remain underutilized.",
+    "type": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is a potential drawback of using Round Robin in an environment where servers have different capabilities, and how is this described in the text?",
+    "answer": "A potential drawback is that Round Robin assumes equal load and does not consider the current load or processing power of each server, so if servers have different capabilities, it can lead to inefficiencies.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Based on the text, in which scenarios would Dynamic Load Balancing be preferred over the other strategies, and why?",
+    "answer": "Dynamic Load Balancing would be preferred for large-scale applications with variable workloads, such as cloud-based services and enterprise-level applications, because it uses sophisticated algorithms that consider multiple factors like server load, response time, and resource availability to optimize resource utilization and improve fault tolerance.",
+    "type": "synthesis",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What are the four primary load balancing approaches discussed in the text?",
+    "answer": "The four primary approaches are Round Robin, Least Connections, IP Hashing, and Dynamic Load Balancing.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "According to the text, what are two general benefits of implementing load balancing?",
+    "answer": "By distributing workloads evenly, load balancing enhances responsiveness, increases availability, and improves overall system reliability.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How does the Round Robin strategy distribute incoming requests among servers?",
+    "answer": "Round Robin distributes incoming requests to a list of servers in a sequential manner, cycling back to the first server after reaching the last one.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why does the text say Least Connections can help minimize latency?",
+    "answer": "The text states that by directing traffic to the least busy server, the Least Connections method can reduce response times for users.",
+    "type": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What consequence does the text describe when the server pool changes while using IP Hashing?",
+    "answer": "The text explains that if the server pool changes, IP Hashing may require rehashing and can lead to session disruptions.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "According to the conclusion, how do the different strategies align with different types of environments or needs?",
+    "answer": "The conclusion states that Round Robin serves well in simple, predictable environments, Least Connections adapts to dynamic workloads, IP Hashing is advantageous for applications requiring session persistence, and Dynamic Load Balancing offers the highest level of optimization and fault tolerance for complex systems.",
+    "type": "synthesis",
+    "difficulty": "hard"
+  }
+]

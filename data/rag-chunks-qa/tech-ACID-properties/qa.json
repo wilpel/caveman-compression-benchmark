@@ -1,0 +1,74 @@
+[
+  {
+    "question": "What does ACID stand for in the context of database transactions?",
+    "answer": "ACID stands for Atomicity, Consistency, Isolation, and Durability.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What does the Atomicity property ensure about a transaction?",
+    "answer": "Atomicity ensures that a transaction is treated as a single unit, which either completely succeeds or fails, and if any part fails, the entire transaction is rolled back, leaving the database state unchanged.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How can you implement Atomicity in SQL according to the guide?",
+    "answer": "You can implement Atomicity by using transactions with `BEGIN TRANSACTION`, `COMMIT`, and `ROLLBACK`, and by implementing error handling to catch exceptions and roll back transactions when necessary.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "According to the text, how do integrity constraints help maintain Consistency?",
+    "answer": "Defining clear integrity constraints such as primary keys, foreign keys, and unique constraints ensures that all data adheres to your defined rules, helping maintain Consistency.",
+    "type": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why is Write-Ahead Logging (WAL) recommended for Durability in this guide?",
+    "answer": "Write-Ahead Logging is recommended because it ensures that all changes are saved to a persistent log before the actual database is updated, which can help recover from crashes.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What testing steps does the guide recommend to verify that ACID properties work as intended?",
+    "answer": "The guide recommends creating unit tests for each transaction to simulate success and failure scenarios, using tools or libraries to simulate concurrent transactions to test isolation, and simulating system crashes to ensure durability works as expected.",
+    "type": "process",
+    "difficulty": "hard"
+  },
+  {
+    "question": "According to the guide, what happens to the database state if any part of an atomic transaction fails?",
+    "answer": "If any part of the transaction fails, the entire transaction is rolled back, leaving the database state unchanged.",
+    "type": "consequence",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What does the Isolation property prevent when transactions are executed concurrently?",
+    "answer": "Isolation prevents concurrently executing transactions from affecting each other, allowing them to operate independently and transparently and preventing data corruption.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In the example for maintaining Consistency, what constraint is placed on the balance column in the accounts table?",
+    "answer": "The balance column has a CHECK constraint that requires balance >= 0.",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What best practice does the guide recommend for handling operations that must be executed together to ensure Atomicity?",
+    "answer": "The guide recommends using transactions to group operations that must be executed together, using commands like BEGIN TRANSACTION, COMMIT, and ROLLBACK.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why does the guide suggest testing an application under concurrent load when dealing with Isolation?",
+    "answer": "The guide suggests testing under concurrent load to identify potential issues with transaction isolation.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How does the guide recommend verifying that Durability works as expected in the face of failures?",
+    "answer": "It recommends performing disaster recovery tests by simulating system crashes to ensure durability works as expected.",
+    "type": "process",
+    "difficulty": "hard"
+  }
+]

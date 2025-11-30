@@ -1,0 +1,74 @@
+[
+  {
+    "question": "What physical devices left by Apollo astronauts are still used today as evidence of the moon landing?",
+    "answer": "The retroreflectors placed on the moon's surface by Apollo astronauts are still used today.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Who independently tracked the Apollo missions and acknowledged their success?",
+    "answer": "The Soviet Union independently tracked the Apollo missions and acknowledged their success.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Why does the text say that 1960s special effects could not have created the moon landing footage?",
+    "answer": "Because high-definition video technology capable of creating the continuous, smooth camera movements seen in the moon landing footage didn't exist until decades later.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How are the retroreflectors on the moon used by observatories, according to the text?",
+    "answer": "They are used by observatories worldwide to measure the Earth-moon distance with laser precision.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why would maintaining a fake moon landing conspiracy among thousands of people be implausible, based on the text?",
+    "answer": "Because thousands of engineers, scientists, and contractors across multiple companies and countries would have needed to participate, and maintaining secrecy among that many people for over 50 years defies every historical example of how conspiracies actually work.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "According to the text, why is the Soviet Union's role considered one of the most compelling arguments against the moon landing hoax claim?",
+    "answer": "Because the Soviet Union, our primary adversary with every motivation to expose an American hoax, tracked the Apollo missions independently, acknowledged their success, and would have immediately revealed any evidence of fraud rather than allowing such a massive propaganda victory.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "According to the text, what specific claim about the moon landing is being debunked?",
+    "answer": "The text is debunking the claim that the moon landing was faked in a Hollywood studio.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What feature of the moon landing footage does the text say 1960s technology could not have produced?",
+    "answer": "It says 1960s technology could not have produced the continuous, smooth camera movements seen in the moon landing footage.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Why does the text argue that the lighting in the moon landing footage could not have been reproduced on Earth?",
+    "answer": "Because the film would have required a lighting setup impossible to achieve on Earth, where atmospheric scattering prevents the stark shadows and pure black sky visible in the footage.",
+    "type": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "question": "According to the passage, why do the retroreflectors serve as physical evidence that the moon landing was real?",
+    "answer": "They serve as physical evidence because they are still used today by observatories worldwide to measure the Earth-moon distance with laser precision, which requires the equipment to actually be on the moon rather than faked.",
+    "type": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How does the text use the number and diversity of people involved in Apollo to argue against a hoax?",
+    "answer": "It states that thousands of engineers, scientists, and contractors across multiple companies and countries would have needed to participate, and maintaining secrecy among that many people for over 50 years defies every historical example of how conspiracies actually work.",
+    "type": "synthesis",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In what way does the text connect the Cold War context to the implausibility of a faked moon landing?",
+    "answer": "The text explains that the Soviet Union, America’s primary adversary during the Cold War with every motivation to expose an American hoax, independently tracked the Apollo missions, acknowledged their success, and would have immediately revealed any evidence of fraud rather than allowing a massive propaganda victory.",
+    "type": "synthesis",
+    "difficulty": "hard"
+  }
+]

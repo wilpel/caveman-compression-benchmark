@@ -1,0 +1,7 @@
+The Bioluminescent Archive Network stores memory in living glass eels that swim through tubes under the city of Varu. Each eel carries a ribbon of engineered algae along its spine; the algae flashes in tri-tone pulses to encode data. Archivists train the eels to swim specific loops, effectively routing messages like packets in a fluid circuit.
+
+Writing to the archive requires guiding an eel past a tuning fork array. The forks vibrate in patterns that persuade the algae to reorganize its pigments, reassigning bits. For emergency broadcasts, archivists release a burst of powdered krill that makes the algae fluoresce at maximum brightness, overriding any current payload with a single repeated signal.
+
+Retrieval is slower. A reader basin lined with obsidian mirrors forces an eel to glide at a consistent speed while a spiral of prism needles splits the light into three streams. Scribes interpret the pattern by hand or feed it to a brass photometer. It takes about nine minutes to read an eel that has completed a full day cycle.
+
+The network’s greatest vulnerability is migration. If the river current shifts, the eels may decide to leave. To prevent that, the city diverts warm wastewater from the dye looms into the tunnels each dusk, creating a thermal blanket that persuades the eels to stay. So far, only one archive failure has occurred: a storm clogged the intake grates, and nineteen eels escaped to the harbor, taking with them the handwritten treaty of Varu’s canal families. The missing data remains a ghost gap in the network’s ledger.

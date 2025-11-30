@@ -1,0 +1,20 @@
+{
+  "primary_category": "code",
+  "tags": [
+    "python",
+    "nlp",
+    "spacy",
+    "text-processing",
+    "compression",
+    "stop-words",
+    "multilingual"
+  ],
+  "domain": "cs",
+  "content_type": "code-example",
+  "technical_level": "intermediate",
+  "estimated_reading_time_minutes": 1,
+  "word_count": 140,
+  "filename": "nlp-code.txt",
+  "topic": "nlp-code",
+  "content_length_chars": 7475
+}

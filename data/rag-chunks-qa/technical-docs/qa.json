@@ -1,0 +1,74 @@
+[
+  {
+    "question": "How should API keys be provided when authenticating to the OpenAI API?",
+    "answer": "API keys should be provided via HTTP Bearer authentication using the Authorization header: `Authorization: Bearer OPENAI_API_KEY`.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Where can you find your organization and project IDs for use in API requests?",
+    "answer": "Organization IDs can be found on your organization settings page, and Project IDs can be found on your general settings page by selecting the specific project.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What information can you get from the `x-request-id` header, and why does OpenAI recommend logging it?",
+    "answer": "The `x-request-id` header is a unique identifier for an API request, used in troubleshooting. OpenAI recommends logging request IDs in production for more efficient troubleshooting with their support team.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What are two examples of rate limiting information headers returned with API responses, and what do they represent at a high level?",
+    "answer": "Examples include `x-ratelimit-remaining-requests` and `x-ratelimit-reset-tokens`. They provide information about how many requests or tokens remain and when the limits reset.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What are the requirements and potential consequence for the `X-Client-Request-Id` header value if they are not met?",
+    "answer": "The `X-Client-Request-Id` must contain only ASCII characters and be no more than 512 characters long; otherwise, the request will fail with a 400 error.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "According to the text, how can using pinned model versions and evals help when model prompting behavior changes between snapshots?",
+    "answer": "The text states that the best way to ensure consistent prompting behavior and model output is to use pinned model versions and to implement evals for your applications.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "According to the text, where should API keys be loaded from to keep them secure?",
+    "answer": "API keys should be securely loaded from an environment variable or key management service on the server.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What does the `openai-processing-ms` response header represent?",
+    "answer": "The `openai-processing-ms` header represents the time taken processing your API request.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How does the `OpenAI-Organization` and `OpenAI-Project` header usage affect billing or accounting of API usage?",
+    "answer": "Usage from these API requests counts as usage for the specified organization and project.",
+    "type": "consequence",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why does the text recommend logging request IDs in production deployments?",
+    "answer": "OpenAI recommends logging request IDs in production deployments for more efficient troubleshooting with their support team, should the need arise.",
+    "type": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In what situation does the text say you might share `X-Client-Request-Id` with OpenAI support instead of `x-request-id`, and for what purpose?",
+    "answer": "In cases like timeouts or network issues when you can’t get the `X-Request-Id` response header, you can share the `X-Client-Request-Id` value with the support team so they can look up whether they received the request and when.",
+    "type": "process",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Based on the description of backward compatibility, what kinds of API or SDK changes does OpenAI consider backwards-compatible?",
+    "answer": "Backwards-compatible changes include adding new resources (URLs) to the REST API and SDKs, adding new optional API parameters, adding new properties to JSON response objects or event data, changing the order of properties in a JSON response object, changing the length or format of opaque strings like resource identifiers and UUIDs, and adding new event types in either streaming or the Realtime API.",
+    "type": "synthesis",
+    "difficulty": "hard"
+  }
+]

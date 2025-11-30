@@ -1,0 +1,19 @@
+{
+  "primary_category": "explanation",
+  "tags": [
+    "serverless computing",
+    "cloud computing",
+    "FaaS",
+    "virtualization",
+    "ISO/IEC 22123-2",
+    "managed services"
+  ],
+  "domain": "cs",
+  "content_type": "article",
+  "technical_level": "intermediate",
+  "estimated_reading_time_minutes": 1,
+  "word_count": 79,
+  "filename": "wiki-serverless-computing.txt",
+  "topic": "wiki-serverless-computing",
+  "content_length_chars": 610
+}

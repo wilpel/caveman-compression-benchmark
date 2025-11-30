@@ -1,0 +1,74 @@
+[
+  {
+    "question": "When exactly did Professor Helena Moss make her discovery?",
+    "answer": "She made the discovery at 4:47 PM on a rainy Thursday afternoon.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "On what date was Anne Boleyn executed according to the passage?",
+    "answer": "Anne Boleyn was executed on May 19th, 1536.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What did Anne Boleyn write about choosing the scaffold over exile?",
+    "answer": "She wrote: \"I choose the scaffold, for if I flee to France, my daughter becomes the baseborn child of a woman who admitted guilt through her actions, but if I die proclaiming my innocence, history will remember that Elizabeth Tudor is the daughter of a queen who was murdered for political convenience, not a woman who deserved her fate.\"",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What two choices did Thomas Cromwell offer Anne Boleyn on April 28th, 1536?",
+    "answer": "He offered her exile to a French convent with a generous pension and the promise that Elizabeth would be well-cared-for, or face trial, conviction, and execution.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Based on the passage, why did Anne choose execution over exile?",
+    "answer": "Anne knowingly chose death to protect Elizabeth's future claim to legitimacy and the throne, reasoning that exile would make Elizabeth the baseborn child of a guilty woman, while martyrdom would make her the daughter of a murdered queen.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What does Elizabeth I's margin note suggest about how she viewed her mother's death?",
+    "answer": "Elizabeth's note stating \"My mother's greatest gift to me was not her life, but the manner of her death. She gave me martyrdom where others would have given me only shame\" suggests she understood and valued Anne's sacrifice as politically strategic rather than simply tragic.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Where was Professor Helena Moss when she made the discovery that would rewrite Tudor history?",
+    "answer": "She was in the Cambridge University archives.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What object was the sealed letter found inside?",
+    "answer": "It was found tucked inside a 1536 prayer book that had belonged to Anne Boleyn.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How was Anne Boleyn's letter authenticated according to the passage?",
+    "answer": "It was authenticated by the watermark that matched paper from Hampton Court Palace and by Anne's distinctive handwriting.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What specific charges did Thomas Cromwell say would be fabricated against Anne Boleyn?",
+    "answer": "He said charges of adultery with five men, including her own brother, would be fabricated against her.",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "According to the passage, what made the implications of Anne's written response 'staggering'?",
+    "answer": "The implications were staggering because Anne had knowingly chosen death not to save herself but to protect Elizabeth's future claim to legitimacy and the throne.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "After photographing the prayer book, what dilemma did Helena face that had destroyed other historians' careers?",
+    "answer": "She had to decide whether to publish immediately and risk accusations of forgery, or to spend months on authentication while someone else might find the evidence first.",
+    "type": "consequence",
+    "difficulty": "hard"
+  }
+]

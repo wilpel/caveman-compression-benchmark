@@ -1,0 +1,74 @@
+[
+  {
+    "question": "What does the simulation hypothesis suggest about our reality?",
+    "answer": "It suggests we might be living in a sophisticated computer simulation created by an advanced civilization.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "According to the text, what happens if simulated beings can create their own simulations?",
+    "answer": "It creates nested layers of simulated realities.",
+    "type": "process",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Why does the argument imply that the probability we exist in the base reality is astronomically small?",
+    "answer": "Because for every one \"real\" base universe, there could theoretically be millions or billions of simulated universes at various nested levels.",
+    "type": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What assumption about consciousness does the argument rely on?",
+    "answer": "It assumes that consciousness can be simulated through computation, presupposing that consciousness is purely a product of information processing rather than requiring some physical substrate or property unique to base reality.",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How does the text describe the circularity in the simulation hypothesis?",
+    "answer": "It says the hypothesis uses the assumption that consciousness is computational to argue we're likely in a simulation, but if we're in a simulation, we have no way to verify that our subjective experience of consciousness is genuine rather than a simplified approximation.",
+    "type": "synthesis",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Why is the simulation hypothesis described as philosophically unsatisfying in the text?",
+    "answer": "Because the entire framework is unfalsifiable.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What logical flaw does the text claim undermines the foundation of the simulation hypothesis?",
+    "answer": "The text claims that the simulation hypothesis contains a logical flaw because it assumes that consciousness can be simulated through computation, which presupposes that consciousness is purely a product of information processing rather than requiring some physical substrate or property unique to base reality.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "According to the text, what initial premise does the simulation hypothesis rely on about advanced civilizations?",
+    "answer": "It relies on the premise that we might be living in a sophisticated computer simulation created by an advanced civilization.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How does the text describe the process by which multiple layers of simulated realities could arise?",
+    "answer": "The text explains that if simulated beings within a simulation could eventually develop the technology to create their own simulations, this would create nested layers of simulated realities.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How does the assumption about the nature of consciousness function within the argument for the simulation hypothesis?",
+    "answer": "It functions as a presupposition that consciousness is purely a product of information processing, allowing the argument to claim that conscious beings can exist within computer simulations.",
+    "type": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why does the text claim that the simulation framework cannot escape circularity?",
+    "answer": "The text claims it is circular because it uses the assumption that consciousness is computational to argue we're likely in a simulation, but if we're in a simulation, we have no way to verify that our subjective experience of consciousness is genuine rather than a simplified approximation.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What consequence does the text identify for the simulation hypothesis being unfalsifiable?",
+    "answer": "The text states that being unfalsifiable makes the entire framework philosophically unsatisfying.",
+    "type": "consequence",
+    "difficulty": "hard"
+  }
+]

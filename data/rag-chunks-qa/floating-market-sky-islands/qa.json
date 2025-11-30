@@ -1,0 +1,74 @@
+[
+  {
+    "question": "What keeps the eight sky-islands of the floating market anchored above the archipelago of Koa?",
+    "answer": "They are each anchored by helium basalt balloons.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is the main item that the economy of the floating market runs on?",
+    "answer": "The economy runs on airfruit, a pear-sized pod that ripens only at low pressure.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How do vendors create walkways for traders on the floating market?",
+    "answer": "Vendors nail bamboo planks to the lift crates, creating narrow walkways where traders exchange goods.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How do farmers handle airfruit after it drops from the upper canopies?",
+    "answer": "They lower mesh baskets to collect the dropped pods, then trade them for salt bricks, kite cloth, and windglass jars.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why does timing dictate the price of airfruit in the floating market?",
+    "answer": "Because airfruit bruises within six minutes of being picked, so how quickly it is handled affects its value.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What happens in the market when the bellmaker’s bronze plate note wavers before a storm?",
+    "answer": "Stall owners fold their tents, slide their wares into shark-oil-coated weather cells, and the market loosens its tethers to drift east to calmer air.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What do the glide-sailors do every dawn to maintain the floating market’s formation?",
+    "answer": "Every dawn, a crew of glide-sailors adjusts the ballast to keep the islands in a circular formation around the central cookfire barge.",
+    "type": "process",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Who taught families to use bubble-wrapped kelp to cushion airfruit pods, and when?",
+    "answer": "The elder diver Aio taught this technique fifteen seasons ago.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How do stall owners protect their wares when a storm is approaching?",
+    "answer": "Stall owners fold their tents and slide their wares into weather cells—canvas sacks coated with shark oil.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why do visitors memorize the colors of the lantern balloons?",
+    "answer": "Visitors memorize the colors because maps change with every gust.",
+    "type": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What dual purpose does the bioluminescent plankton veil serve on festival nights?",
+    "answer": "The glow lets the glide-sailors take inventory of hull seams and helium loss, and it doubles as a warning to passing skyfish.",
+    "type": "synthesis",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What consequence does the market’s ability to loosen its tethers and drift east have during storms?",
+    "answer": "The market loosens its tethers and drifts east to meet calmer air, allowing it to avoid the approaching storm.",
+    "type": "consequence",
+    "difficulty": "hard"
+  }
+]

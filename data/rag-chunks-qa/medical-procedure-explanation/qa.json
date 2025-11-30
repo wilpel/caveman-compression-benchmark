@@ -1,0 +1,74 @@
+[
+  {
+    "question": "What is the first step the endodontist performs during a root canal procedure according to the text?",
+    "answer": "The endodontist begins by administering local anesthesia to numb the affected tooth and surrounding tissue.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What material is used to fill the cleaned and shaped root canals?",
+    "answer": "They are filled with a rubber-like material called gutta-percha and sealed with adhesive cement.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Why is a rubber dam placed around the tooth during a root canal procedure?",
+    "answer": "A rubber dam is placed around the tooth to isolate it and keep the area dry throughout the procedure.",
+    "type": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How does the dentist remove the infected pulp tissue from the root canals?",
+    "answer": "The dentist uses tiny files of progressively larger sizes to carefully remove all the infected pulp tissue from the root canals, cleaning and shaping the narrow passageways while periodically flushing them with antimicrobial solutions.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Based on the text, why is the access hole eventually sealed with a temporary or permanent filling and later often covered with a crown?",
+    "answer": "The access hole is sealed with a temporary or permanent filling, and in most cases the tooth will later receive a crown to restore its full strength and function since root-canaled teeth become more brittle over time.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Describe the sequence of steps that occur from creating the access hole to preventing future bacterial invasion in the root canal procedure.",
+    "answer": "After creating an access hole through the crown of the tooth down into the pulp chamber, the dentist uses tiny files of progressively larger sizes to remove all the infected pulp tissue, cleaning and shaping the root canals while flushing them with antimicrobial solutions. Once the canals are thoroughly cleaned and shaped, they are filled with gutta-percha and sealed with adhesive cement to prevent future bacterial invasion.",
+    "type": "process",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is used to periodically flush the root canals while they are being cleaned and shaped?",
+    "answer": "The root canals are periodically flushed with antimicrobial solutions.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What part of the tooth does the dentist drill through to create the access hole for a root canal?",
+    "answer": "The dentist creates an access hole through the crown of the tooth.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What structures are contained in the pulp chamber that becomes infected or damaged?",
+    "answer": "The pulp chamber houses the blood vessels and nerves that have become infected or damaged.",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How does the dentist ensure the root canals are properly prepared before filling them with gutta-percha?",
+    "answer": "The dentist uses tiny files of progressively larger sizes to carefully remove all the infected pulp tissue from the root canals, cleaning and shaping the narrow passageways while periodically flushing them with antimicrobial solutions.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why is adhesive cement used along with gutta-percha when filling the root canals?",
+    "answer": "Adhesive cement is used along with gutta-percha to seal the canals and prevent future bacterial invasion.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "According to the text, what long-term change occurs to teeth that have undergone a root canal, and how is this typically addressed?",
+    "answer": "The text states that root-canaled teeth become more brittle over time, and in most cases, the tooth will later receive a crown to restore its full strength and function.",
+    "type": "consequence",
+    "difficulty": "hard"
+  }
+]

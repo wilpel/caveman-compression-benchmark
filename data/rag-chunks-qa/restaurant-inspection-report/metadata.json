@@ -1,0 +1,19 @@
+{
+  "primary_category": "technical",
+  "tags": [
+    "food-safety",
+    "health-inspection",
+    "restaurant",
+    "sanitation",
+    "regulatory-compliance",
+    "public-health"
+  ],
+  "domain": "public-health",
+  "content_type": "report",
+  "technical_level": "intermediate",
+  "estimated_reading_time_minutes": 2,
+  "word_count": 190,
+  "filename": "restaurant-inspection-report.txt",
+  "topic": "restaurant-inspection-report",
+  "content_length_chars": 2361
+}

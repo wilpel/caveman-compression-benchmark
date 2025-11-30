@@ -1,0 +1,74 @@
+[
+  {
+    "question": "Who led the French forces during the siege of Château Gaillard in 1203–1204?",
+    "answer": "King Philip II of France led the French forces during the siege of Château Gaillard in 1203–1204.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Approximately how many men did Philip II bring to surround Château Gaillard?",
+    "answer": "He surrounded the fortress with an army of 6,000 men.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What was the purpose of the contravalation and circumvallation walls built by Philip II?",
+    "answer": "They prevented the garrison from escaping while simultaneously protecting his besieging army from relief forces.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How did the defenders attempt to counter the mining operations conducted by the attackers?",
+    "answer": "The defenders attempted counter-mining to intercept the tunnels and either flood them or break through to fight underground.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why did the garrison eventually expel non-combatants from Château Gaillard, and what happened to them?",
+    "answer": "They expelled non-combatants because their supplies dwindled and they could no longer feed them, but Philip refused to let these refugees through his lines, leaving them trapped between the walls and the siege works to die slowly.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In what way did the final breakthrough at Château Gaillard reflect the text’s claim that medieval warfare was often a contest of logistics and willpower rather than dramatic battlefield clashes?",
+    "answer": "The final breakthrough came not from a grand battle but when French soldiers exploited a latrine chute to enter the castle and open a gate, illustrating that persistence, resourcefulness, and the willingness to endure harsh conditions could overcome even strong fortifications.",
+    "type": "synthesis",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What types of siege engines did the attackers use against Château Gaillard, and what could they hurl at the castle walls?",
+    "answer": "The attackers employed siege engines including trebuchets that could hurl 300-pound stones at the castle walls.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Approximately how many people made up the garrison inside Château Gaillard during the siege?",
+    "answer": "The garrison consisted of 400 soldiers and civilians.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How did Château Gaillard’s concentric defenses affect the attackers after they breached the outer wall?",
+    "answer": "Château Gaillard's concentric defenses meant that breaching the outer wall only exposed the attackers to arrow fire from the middle and inner walls, making each advance very costly in lives.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What methods did sappers use in their mining operations beneath the castle walls?",
+    "answer": "Sappers dug tunnels under the walls, shored them up with timber supports, and then burned those supports to collapse the tunnel and hopefully the wall above it.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why were the contravalation and circumvallation walls significant for the besieging army’s living conditions?",
+    "answer": "By enclosing the area and protecting the besieging army, these walls helped create a temporary city that housed Philip’s soldiers for months.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How did the French forces ultimately gain access inside Château Gaillard to open a gate for the assault force?",
+    "answer": "French soldiers discovered a latrine chute from the chapel, and a small team climbed through this waste passage to emerge inside the castle grounds and open a gate for the assault force.",
+    "type": "process",
+    "difficulty": "hard"
+  }
+]

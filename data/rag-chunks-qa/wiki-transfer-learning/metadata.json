@@ -1,0 +1,18 @@
+{
+  "primary_category": "academic",
+  "tags": [
+    "transfer learning",
+    "machine learning",
+    "artificial intelligence",
+    "knowledge transfer",
+    "image classification"
+  ],
+  "domain": "cs",
+  "content_type": "article",
+  "technical_level": "intermediate",
+  "estimated_reading_time_minutes": 1,
+  "word_count": 79,
+  "filename": "wiki-transfer-learning.txt",
+  "topic": "wiki-transfer-learning",
+  "content_length_chars": 582
+}

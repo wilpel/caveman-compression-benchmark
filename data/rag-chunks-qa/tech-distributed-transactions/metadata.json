@@ -1,0 +1,19 @@
+{
+  "primary_category": "explanation",
+  "tags": [
+    "distributed-transactions",
+    "transactions",
+    "two-phase-commit",
+    "transaction-manager",
+    "databases",
+    "distributed-systems"
+  ],
+  "domain": "cs",
+  "content_type": "article",
+  "technical_level": "intermediate",
+  "estimated_reading_time_minutes": 3,
+  "word_count": 450,
+  "filename": "tech-distributed-transactions.txt",
+  "topic": "tech-distributed-transactions",
+  "content_length_chars": 5416
+}

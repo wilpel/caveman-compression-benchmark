@@ -1,0 +1,9 @@
+The Sandstorm Data Center sits half-buried at the edge of the Yaro desert, using shifting dunes as a thermal regulator. Server racks are housed in clay vaults with porous walls. When a sandstorm hits, air in the vaults cools rapidly as wind-driven sand pulls heat out of the clay. Engineers call this effect "storm-cooling" and schedule heavy compute jobs during the windy season.
+
+Dust management is the primary challenge. Intake vents are lined with fabric lungs—tightly woven sacs that inflate when clean and collapse as they clog. Technicians swap lungs every forty hours of operation, sealing the used ones in resin for transport to the glassmakers’ guild, which repurposes the dust for silica bricks.
+
+Power comes from slow-turning kite turbines tethered to ground anchors. Each turbine adjusts blade pitch automatically using small sand cogs that respond to tension. When the wind rises beyond safe limits, the cogs lock, and the kite reels down into a trench, letting sand bury it temporarily until conditions improve.
+
+Data redundancy relies on camelback shuttles. Couriers carry quartz drives in foam-lined saddlebags between the desert center and the coastal mirror site. The round trip takes eighteen hours; any drop in satellite link longer than three hours triggers a shuttle launch. Couriers relish the job because they earn wind maps collected from the server logs, which predict storm timing for caravan routes.
+
+During the blackout of Year 19, the data center stayed online because a week-long storm provided continuous cooling. Operators slept in the clay vaults, listening to sand scrape the walls like rain. The incident cemented trust in the storm-cooling model and led to the expansion of the desert facility.

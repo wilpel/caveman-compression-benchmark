@@ -1,0 +1,74 @@
+[
+  {
+    "question": "What kind of platform is TensorFlow described as?",
+    "answer": "TensorFlow is described as an end-to-end open source platform for machine learning.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Where can you find the TensorFlow API reference documentation according to the content?",
+    "answer": "You can find the TensorFlow API reference at https://www.tensorflow.org/api_docs/.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What three types of resources does the TensorFlow ecosystem include, as listed in the text?",
+    "answer": "The TensorFlow ecosystem includes tools, libraries, and community resources.",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "According to the text, what does the TensorFlow ecosystem let researchers and developers do?",
+    "answer": "It lets researchers push the state-of-the-art in ML and developers easily build and deploy ML-powered applications.",
+    "type": "consequence",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Based on the content, how does TensorFlow support both research and application development in machine learning?",
+    "answer": "TensorFlow provides a comprehensive, flexible ecosystem of tools, libraries, and community resources that lets researchers push the state-of-the-art in ML and lets developers easily build and deploy ML-powered applications.",
+    "type": "synthesis",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How do the linked badges (such as CII Best Practices and OpenSSF Scorecard) characterize aspects of the TensorFlow project as presented in the text?",
+    "answer": "The badges indicate that TensorFlow follows CII Best Practices, has an OpenSSF Scorecard, is fuzz tested via OSS-Fuzz, has an OSSRank score, and has adopted the Contributor Covenant v1.4.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What type of platform is TensorFlow described as with respect to its licensing and availability?",
+    "answer": "TensorFlow is described as an \"open source\" platform.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "According to the content, what field is TensorFlow specifically intended for?",
+    "answer": "TensorFlow is intended for machine learning.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What does the content say about the flexibility of the TensorFlow ecosystem?",
+    "answer": "The content describes TensorFlow as having a \"comprehensive, flexible ecosystem\" of tools, libraries, and community resources.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "According to the text, what kind of resources are provided by the TensorFlow community link?",
+    "answer": "The TensorFlow community link is described as a community resource.",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Based on the content, why might TensorFlow appeal to both researchers and developers at the same time?",
+    "answer": "Because its ecosystem of tools, libraries, and community resources lets researchers push the state-of-the-art in ML and lets developers easily build and deploy ML-powered applications.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How do the multiple badges (such as PyPI, DOI, CII Best Practices, OpenSSF Scorecard, Fuzzing Status, and OSSRank) collectively characterize the TensorFlow project in the text?",
+    "answer": "They present TensorFlow as a project that is published on PyPI, has a DOI, follows best practices, is evaluated for security and fuzzing, and is ranked as an open source project.",
+    "type": "synthesis",
+    "difficulty": "hard"
+  }
+]

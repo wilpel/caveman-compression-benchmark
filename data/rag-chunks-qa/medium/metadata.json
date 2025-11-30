@@ -1,0 +1,19 @@
+{
+  "primary_category": "explanation",
+  "tags": [
+    "LLM",
+    "context window",
+    "tokens",
+    "language models",
+    "semantics",
+    "prompting"
+  ],
+  "domain": "cs",
+  "content_type": "article",
+  "technical_level": "intermediate",
+  "estimated_reading_time_minutes": 3,
+  "word_count": 550,
+  "filename": "medium.txt",
+  "topic": "medium",
+  "content_length_chars": 6650
+}

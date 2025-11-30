@@ -1,0 +1,21 @@
+{
+  "primary_category": "tutorial",
+  "tags": [
+    "sourdough",
+    "bread",
+    "baking",
+    "fermentation",
+    "yeast",
+    "starter",
+    "lactobacilli",
+    "kitchen"
+  ],
+  "domain": "food-science",
+  "content_type": "tutorial",
+  "technical_level": "intermediate",
+  "estimated_reading_time_minutes": 3,
+  "word_count": 220,
+  "filename": "sourdough-bread-fermentation.txt",
+  "topic": "sourdough-bread-fermentation",
+  "content_length_chars": 2940
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "question": "At what exact time was Viktor Petrov's cover compromised?",
+    "answer": "His cover was compromised at exactly 3:42 PM in a Vienna coffeehouse.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How much time did Viktor have to reach the safe house after his cover was blown?",
+    "answer": "He had 90 minutes to reach the safe house on Kärtner Straße.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What was the activation phrase the woman whispered to Viktor?",
+    "answer": "The activation phrase was \"The sparrows are migrating early this year\" in flawless Russian with a Moscow accent.",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Who were the three people Viktor could trust?",
+    "answer": "His handler Maria Santos in Langley, his former partner Jin Wei who had defected to Taiwan in 2019, and his sister Anastasia who worked as a cryptographer in London.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Based on the passage, what internal conflict does Viktor face regarding his sister?",
+    "answer": "Viktor needs Anastasia's cryptography skills to crack the encrypted drive, but bringing her into the intelligence world would break the promise he made to their dying mother fifteen years ago to keep her out of it.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What does the passage suggest about the significance of Operation Mirror?",
+    "answer": "Operation Mirror contains evidence of a mole at deputy director level who has penetrated the entire Western intelligence network for eight years, potentially representing the greatest intelligence breach since Philby.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Where was Viktor supposed to go after his cover was compromised, and what two items was he instructed to retrieve there?",
+    "answer": "He was supposed to reach the safe house on Kärtner Straße and retrieve the emergency passport and 50,000 euros in untraceable currency.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What was written on the USB drive that the woman slid across the table to Viktor?",
+    "answer": "It was marked only with \"ОПЕРАЦИЯ ЗЕРКАЛО\" (Operation Mirror).",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What organization’s team was expected to track Viktor after his cover was blown, and how were they described?",
+    "answer": "The FSB's wet work team was expected to track him.",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "According to the protocol described, what was the purpose of the 90-minute time limit after Viktor’s identity was burned?",
+    "answer": "He had 90 minutes to reach the safe house, retrieve the emergency passport and money, and disappear before the FSB's wet work team could triangulate his position.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why would involving Anastasia in decrypting the USB drive conflict with Viktor’s past promise?",
+    "answer": "Bringing her into this world would destroy the one promise Viktor had made to their dying mother fifteen years ago.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "As Viktor walked through the Stadtpark at 4:15 PM, what observation led him to reassess his situation, and what decision did it force him to consider?",
+    "answer": "He noticed the same silver Audi A8 he had seen outside his apartment that morning, which forced him to calculate whether to protect the mission and risk disappearing, or to protect himself and potentially let the intelligence breach go unreported.",
+    "type": "consequence",
+    "difficulty": "hard"
+  }
+]

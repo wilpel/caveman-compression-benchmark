@@ -1,0 +1,62 @@
+[
+    {
+        "question": "How long does each type of grief need to ferment?",
+        "answer": "Spouse-loss grief: eighteen months in oak barrels. Child-loss grief: exactly thirty-three months. Dream-loss grief: only six months (fastest but weakest).",
+        "type": "factual",
+        "difficulty": "hard"
+    },
+    {
+        "question": "What happens if grief doesn't reach the cellars within the time limit?",
+        "answer": "Fresh grief must arrive within four hours of generation, or it begins to curdle into bitterness—a distinct substance with its own, lesser applications.",
+        "type": "conditional",
+        "difficulty": "medium"
+    },
+    {
+        "question": "What are the products created from each grief type?",
+        "answer": "Spouse-loss produces lamentine (for selective memory forgetting). Child-loss produces mourn-essence (makes food taste like the last meal shared with the deceased). Dream-loss produces a preservative for taxidermied hope.",
+        "type": "factual",
+        "difficulty": "hard"
+    },
+    {
+        "question": "What is special about the Ancestral Cask, and what does a single drop do?",
+        "answer": "The Ancestral Cask has been continuously processing grief since 1423. A single drop induces temporary death lasting exactly four minutes and seventeen seconds, after which the drinker can perceive others' unprocessed grief as visible auras.",
+        "type": "factual",
+        "difficulty": "hard"
+    },
+    {
+        "question": "What is the Threshold Test and what is the pass rate?",
+        "answer": "Apprentices must drink grief from each category without weeping. Those who cry become Sorrow Gatherers instead. Only one in eleven apprentices passes.",
+        "type": "process",
+        "difficulty": "medium"
+    },
+    {
+        "question": "What cost does immunity to grief's effects carry?",
+        "answer": "Fermenters develop immunity over years of exposure, but this means losing the ability to experience natural emotion. Senior Fermenter Aldous hasn't experienced natural emotion in twenty-three years.",
+        "type": "causal",
+        "difficulty": "medium"
+    },
+    {
+        "question": "How is compressed sorrow created and what is it used for?",
+        "answer": "Forty liters of fermented grief is reduced to a single crystalline gram. When dissolved in water, it allows the drinker to experience the precise grief that created it—purchased mainly by writers seeking authentic emotional material.",
+        "type": "process",
+        "difficulty": "medium"
+    },
+    {
+        "question": "Why does the Head Vintner role pass only through maternal lines?",
+        "answer": "The Founders believed women's grief ferments more completely.",
+        "type": "causal",
+        "difficulty": "easy"
+    },
+    {
+        "question": "How many barrels and levels does the cellar maintain?",
+        "answer": "4,200 barrels across seven underground levels. The deepest level is accessible only to Cassiel and the three Senior Fermenters.",
+        "type": "factual",
+        "difficulty": "medium"
+    },
+    {
+        "question": "What special barrels are required for spouse-loss grief?",
+        "answer": "Oak barrels previously used to age regret.",
+        "type": "factual",
+        "difficulty": "medium"
+    }
+]

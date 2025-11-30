@@ -1,0 +1,20 @@
+{
+  "primary_category": "documentation",
+  "tags": [
+    "redis",
+    "database",
+    "quick start",
+    "build from source",
+    "open source",
+    "client libraries",
+    "code contributions"
+  ],
+  "domain": "cs",
+  "content_type": "documentation",
+  "technical_level": "beginner",
+  "estimated_reading_time_minutes": 4,
+  "word_count": 650,
+  "filename": "github-redis-redis.txt",
+  "topic": "github-redis-redis",
+  "content_length_chars": 2000
+}

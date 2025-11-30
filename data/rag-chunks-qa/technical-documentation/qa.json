@@ -1,0 +1,74 @@
+[
+  {
+    "question": "What type of tokens does the authentication middleware validate for incoming HTTP requests?",
+    "answer": "The authentication middleware validates JWT tokens for incoming HTTP requests.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What HTTP status code is returned when the Authorization header is malformed?",
+    "answer": "A 401 status code is returned for malformed requests.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How does the middleware obtain the key used to verify the token signature, and how long is it cached?",
+    "answer": "The token signature is verified using the RS256 algorithm with the public key retrieved from the key management service, which caches keys for 24 hours.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What claims and checks are performed after the token signature verification succeeds?",
+    "answer": "After signature verification, the middleware decodes the payload and validates expiration time, issuer, audience, and custom scopes, and checks the token's JTI against a Redis blacklist of revoked tokens.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why does the middleware check the token's JTI against a Redis blacklist?",
+    "answer": "It checks the token's JTI against a Redis blacklist of revoked tokens to handle logout and security incidents.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What are the consequences if any step in the three-stage verification process fails?",
+    "answer": "If any step fails, the middleware returns an appropriate error message that is detailed enough for debugging but does not expose sensitive implementation details.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "At what point in handling an HTTP request does the authentication middleware validate JWT tokens?",
+    "answer": "The authentication middleware intercepts all incoming HTTP requests and validates JWT tokens before allowing access to protected endpoints.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What prefix must the Authorization header use for the middleware to accept the token format?",
+    "answer": "The Authorization header must use the \"Bearer\" prefix for the middleware to accept the token format.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How does the middleware handle malformed Authorization headers in terms of processing cost and response?",
+    "answer": "It immediately rejects malformed requests with a 401 status code before performing any expensive operations.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How does the key caching strategy balance performance and security in the token signature verification step?",
+    "answer": "The public key is cached for 24 hours to minimize latency while still allowing key rotation for security incidents.",
+    "type": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In what way does the middleware update the request after all token validations succeed?",
+    "answer": "If all validations pass, the middleware enriches the request context with the decoded user information and proceeds to the next handler.",
+    "type": "process",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How does the middleware balance the need for debugging information with security when a validation step fails?",
+    "answer": "If any step fails, it returns an appropriate error message that's detailed enough for debugging but doesn't expose sensitive implementation details that could aid attackers.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  }
+]

@@ -1,0 +1,74 @@
+[
+    {
+        "question": "What happens if a Keeper covers more than four light-catches when performing shadow-breathing in the Cobalt Chamber?",
+        "answer": "The memories emerge inverted—joy twisted into sorrow.",
+        "type": "conditional",
+        "difficulty": "hard"
+    },
+    {
+        "question": "Why did Keeper Maelon's extraction fail, and what was the specific consequence?",
+        "answer": "He used synthetic saline instead of the tears of the original memory-holder. The crystals shattered into seventeen thousand fragments, each containing only a single emotion divorced from context.",
+        "type": "causal",
+        "difficulty": "hard"
+    },
+    {
+        "question": "How many years of service does the most experienced Keeper have, and which vault do they oversee?",
+        "answer": "Keeper Thornwick has sixty-three years of service and oversees the Cobalt Chamber.",
+        "type": "factual",
+        "difficulty": "medium"
+    },
+    {
+        "question": "What is the maximum time difference allowed between the two recitations during a secret extraction in the Vermillion Sanctum?",
+        "answer": "The two voices must complete their recitations within three heartbeats of each other.",
+        "type": "factual",
+        "difficulty": "medium"
+    },
+    {
+        "question": "Which Keeper has recorded the fewest extraction failures, and why might this be misleading about their competence?",
+        "answer": "Callendra has the fewest failures (thirty-eight), but this is misleading because she has the shortest tenure (twenty-nine years) and her failures carry higher stakes—a split secret can start wars.",
+        "type": "inference",
+        "difficulty": "hard"
+    },
+    {
+        "question": "What two contradictory truths did the Verath diplomat receive, and who was responsible for both?",
+        "answer": "One truth revealed the location of Verath's sunken treasury, and the other exposed that the treasury had been empty for decades. Both were caused by the grandmother, who had deposited both secrets and also looted the treasury herself.",
+        "type": "synthesis",
+        "difficulty": "hard"
+    },
+    {
+        "question": "What specific physical form do grief-memories take in the Cobalt Chamber?",
+        "answer": "Grief-memories form as hollow spheres.",
+        "type": "factual",
+        "difficulty": "easy"
+    },
+    {
+        "question": "If a joy-memory is thirty-five years old, does it require the tears of the original memory-holder for extraction?",
+        "answer": "No, only memories older than forty years become unstable and require the tears of the original memory-holder.",
+        "type": "inference",
+        "difficulty": "hard"
+    },
+    {
+        "question": "What practice led to the complication in the Verath diplomat's extraction, and what is its current status?",
+        "answer": "The grandmother had deposited two secrets simultaneously. This practice is now forbidden.",
+        "type": "causal",
+        "difficulty": "medium"
+    },
+    {
+        "question": "How many light-catches are there in the Cobalt Chamber ceiling, and how many must be covered for proper shadow-breathing?",
+        "answer": "There are seven light-catches in total, and exactly four must be covered for proper shadow-breathing.",
+        "type": "factual",
+        "difficulty": "medium"
+    },
+    {
+        "question": "What happens to a secret-memory if the two recitations are not synchronized within the required time?",
+        "answer": "The secret splits into two half-truths, each believing itself complete.",
+        "type": "conditional",
+        "difficulty": "medium"
+    },
+    {
+        "question": "Comparing all three Keepers' failure counts, what is the total number of extraction failures recorded?",
+        "answer": "The total is 1,357 failures: Ysolde has 412, Thornwick has 907, and Callendra has 38.",
+        "type": "calculation",
+        "difficulty": "hard"
+    }
+]

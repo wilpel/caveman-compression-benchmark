@@ -1,0 +1,74 @@
+[
+  {
+    "question": "What does the `-max-text-size` flag control in this program?",
+    "answer": "The `-max-text-size` flag sets the maximum size of an attribute or text in megabytes.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which function is responsible for writing the modified JUnit XML back to a file?",
+    "answer": "The `streamXML` function is responsible for writing the modified JUnit XML to a writer.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How does `pruneStringIfNeeded` shorten a string that exceeds the maximum allowed size?",
+    "answer": "It keeps the first half and the last half of the string (based on `maxBytes/2`), and replaces the middle with the literal `\"[...clipped...]\"`.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In `pruneTESTS`, how is the top-level test case name and classname derived from the suite name?",
+    "answer": "A regular expression `^(.*?)/([^/]+)/?$` is applied to the suite name, then `updatedTestcase.Classname` is set to `match[1]` and `updatedTestcase.Name` is set to `match[2]`.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why does `pruneXML` move some failure text into `SystemOut` for a test case?",
+    "answer": "Because in Go unit tests the entire test output becomes the failure message and can be large, the code moves the full text to `SystemOut` and keeps only lines that are not from klog in the failure message.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is the effect on the test suites if `-prune-tests` is set to true when running this program?",
+    "answer": "If `-prune-tests` is true, `pruneTESTS` is called, which condenses the JUnit XML so that package names become the top-level identifier with nesting under that and replaces each suite's test cases with a single aggregated top-level test case, keeping only suites with updated test cases in the result.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What does the program print before processing each JUnit XML file?",
+    "answer": "It prints \"processing junit xml file : %s\\n\" with the file path substituted for %s.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which package provides the `JUnitTestSuites` and related types used in this program?",
+    "answer": "They are provided by the `k8s.io/kubernetes/third_party/forked/gotestsum/junitxml` package.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How does `fetchXML` obtain a `JUnitTestSuites` value from an `io.Reader`?",
+    "answer": "It creates an XML decoder with `xml.NewDecoder(xmlReader)`, calls `decoder.Decode(&suites)` into a `junitxml.JUnitTestSuites` variable, and returns a pointer to that variable.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How does `streamXML` ensure the XML output is properly formatted before returning?",
+    "answer": "It writes an XML header, creates an `xml.Encoder`, sets indentation with `encoder.Indent(\"\", \"\\t\")`, encodes the `JUnitTestSuites` value, and then calls `encoder.Flush()`.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why does `pruneXML` only move failure contents into `SystemOut` when `testcase.SystemOut` is empty?",
+    "answer": "Because the code checks `if testcase.SystemOut == \"\"` before building a buffer and updating `testcase.SystemOut`, so this behavior only occurs when `SystemOut` is initially empty.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is the consequence in `pruneXML` when the buffer built from non-klog log entries is shorter than the original failure contents?",
+    "answer": "If `buf.Len() < len(testcase.Failure.Contents)`, `testcase.SystemOut` is set to the original `Failure.Contents`, `testcase.SystemOut` may be clipped with `pruneStringIfNeeded`, and `testcase.Failure.Contents` is replaced with the buffer string.",
+    "type": "consequence",
+    "difficulty": "hard"
+  }
+]

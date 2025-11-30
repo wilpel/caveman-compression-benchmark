@@ -1,0 +1,74 @@
+[
+  {
+    "question": "What are decorators in TypeScript and what are they used for?",
+    "answer": "Decorators in TypeScript are functions prefixed with the `@` symbol that allow you to modify or enhance classes and their members at design time. They are used to add metadata or wrap existing functionality.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In the provided example, what does the `@LogExecutionTime` decorator do when applied to the `multiply` method?",
+    "answer": "When applied to the `multiply` method, the `@LogExecutionTime` decorator measures the execution time of the method using `performance.now()` and logs how long the method took to execute before returning the result.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What three parameters does the `LogExecutionTime` method decorator receive, and what does each represent?",
+    "answer": "The `LogExecutionTime` decorator receives `target`, `propertyName`, and `descriptor`. The `target` is the class prototype, `propertyName` is the name of the method being decorated, and `descriptor` is the property descriptor that contains the method's metadata.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How does the `LogExecutionTime` decorator modify the original method’s behavior in the example?",
+    "answer": "Inside the decorator, a reference to the original method is stored, and then the method is overridden with a new function that measures execution time, logs it, and then returns the original method’s result.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "According to the text, why can decorators help code adhere to the DRY (Don't Repeat Yourself) principle?",
+    "answer": "By leveraging decorators, you can write cleaner, more maintainable code that adheres to the DRY principle because they let you enhance functionality like logging or validation without repeating the same logic across multiple methods.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Based on the described real-world use case, what kinds of application behavior can method decorators help monitor, and for what purpose?",
+    "answer": "Method decorators can be used to log API call durations or track user interactions in a web application, helping developers identify bottlenecks and optimize performance effectively.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "According to the text, to which kinds of class elements can decorators be applied in TypeScript?",
+    "answer": "Decorators can be applied to classes, methods, accessor properties, and class properties.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In the example, what does the `multiply` method return after performing its simulated time-consuming operation?",
+    "answer": "The `multiply` method returns the product of `a * b`.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In the `LogExecutionTime` decorator, which function is used to measure the start and end times of the method execution?",
+    "answer": "The decorator uses `performance.now()` to measure the start and end times.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How does the `LogExecutionTime` decorator ensure that the original method logic is still executed?",
+    "answer": "It stores a reference to the original method and then calls `originalMethod.apply(this, args)` inside the new function.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why does the example include a `for` loop inside the `multiply` method, and how is this related to the decorator’s purpose?",
+    "answer": "The `for` loop simulates a time-consuming operation so that the `LogExecutionTime` decorator can measure and log how long the method takes to execute.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Based on the text, how do decorators contribute to writing cleaner, more maintainable TypeScript code?",
+    "answer": "By allowing you to enhance functionality like logging, monitoring, validation, or access control without altering core method logic, decorators help keep code DRY and more readable.",
+    "type": "consequence",
+    "difficulty": "hard"
+  }
+]

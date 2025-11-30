@@ -1,0 +1,74 @@
+[
+  {
+    "question": "At approximately what rate does the submersible descend through the water column?",
+    "answer": "It descends at roughly 100 feet per minute.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is the only visual connection to the outside world from inside the titanium sphere?",
+    "answer": "A conical window of acrylic plastic seven inches thick serves as the only visual connection to the outside world.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Why does the submersible rely on its external lights after about 3,000 feet of depth?",
+    "answer": "Because complete darkness envelops the sphere at around 3,000 feet, making the submersible dependent on its external lights.",
+    "type": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How does the geometric design of the titanium sphere help it withstand the extreme pressure at great depths?",
+    "answer": "The sphere's geometric design distributes the crushing pressure evenly across its surface.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What consequence would the pressure at 20,000 feet have on an unprotected human body, according to the text?",
+    "answer": "The crushing weight at 20,000 feet would implode an unprotected human body instantly.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Based on the description in the text, how does life in the hadal zone obtain energy without relying on photosynthesis?",
+    "answer": "Bacterial mats in the hadal zone metabolize chemicals from hydrothermal vents rather than relying on photosynthesis.",
+    "type": "synthesis",
+    "difficulty": "hard"
+  },
+  {
+    "question": "When does the descent into the Mariana Trench begin, and why is that time chosen?",
+    "answer": "The descent into the Mariana Trench begins at dawn, when surface conditions are calmest.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Approximately how large is the titanium sphere that houses the crew during the mission?",
+    "answer": "The titanium sphere is barely seven feet in diameter.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What happens to the ambient light and the submersible’s dependence on equipment around 3,000 feet of depth?",
+    "answer": "Around 3,000 feet, complete darkness envelops the sphere, and you become dependent on the submersible's external lights.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is marine snow composed of, according to the description in the text?",
+    "answer": "Marine snow is composed of dead plankton, fecal matter, and organic detritus.",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why do the submersible’s internal heaters run constantly during the descent?",
+    "answer": "They work constantly to prevent condensation from forming on sensitive electronics.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How is the landscape of the trench floor characterized when the submersible reaches the bottom?",
+    "answer": "The floor of the trench is described as a complex terrain of ridges and valleys that looks more alien than anything science fiction has imagined, yet is still inhabited by life.",
+    "type": "synthesis",
+    "difficulty": "hard"
+  }
+]

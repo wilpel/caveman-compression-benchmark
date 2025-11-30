@@ -1,0 +1,74 @@
+[
+  {
+    "question": "What additional factor beyond the traditional fire triangle is mentioned as important for sustaining wildfire combustion?",
+    "answer": "Wildfire behavior adds a fourth dimension—the chain reaction of free radicals that propagate combustion.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "During what time of day does the text say fire intensity is typically at its maximum?",
+    "answer": "Fire intensity is typically at its maximum between 2-6 PM.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How does slope influence the speed of wildfire spread according to the text?",
+    "answer": "Slope dramatically accelerates fire spread because flames and hot gases naturally rise, so uphill fire spread can be 10-20 times faster than on flat ground.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How does wind contribute to wildfires jumping highways, rivers, and fire breaks?",
+    "answer": "Wind lofts embers that can travel miles ahead of the fire front to establish new ignitions, which is how wildfires can jump highways, rivers, and even fire breaks.",
+    "type": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why do relative humidity levels below 30% create extremely high fire danger even without long-term drought?",
+    "answer": "Dead fuels like fallen branches equilibrate with atmospheric humidity, so relative humidity below 30% creates extremely high fire danger regardless of long-term drought status.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Why does the focus in the wildland-urban interface sometimes shift entirely to evacuation instead of direct fire suppression?",
+    "answer": "Once fire intensity exceeds certain thresholds, direct suppression becomes impossible and the focus shifts entirely to evacuation and letting the fire burn until conditions moderate.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "According to the text, around what temperature range does adjacent fuel typically need to reach before volatile gases within wood ignite?",
+    "answer": "Adjacent fuel typically needs to reach an ignition temperature around 400–500°F before the volatile gases within the wood ignite.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What three main environmental factors does the text say interact to control how forest fires spread?",
+    "answer": "Forest fires spread through a complex interaction of fuel availability, weather conditions, and topography.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How do flames preheat adjacent fuel before it ignites, according to the description in the text?",
+    "answer": "Flames preheat adjacent fuel through radiation and convection until it reaches ignition temperature.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is meant by the ladder fuel concept, and how does it change the type of fire in a forest?",
+    "answer": "The ladder fuel concept describes how fire transitions from surface fuels like grass and pine needles up into the forest canopy through intermediate shrubs and lower tree branches, creating crown fires.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why do certain fire retardants work by interrupting a chemical chain rather than just cooling or smothering the fire?",
+    "answer": "Certain fire retardants work by interrupting the chemical chain because wildfire behavior adds a fourth dimension—the chain reaction of free radicals that propagate combustion—beyond just fuel, oxygen, and heat.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Why can indirect attack strategies, which involve building fire lines away from the active fire edge and burning out fuel, be safer and effective according to the text?",
+    "answer": "Indirect attack strategies are safer because the lines are built away from the active fire edge where conditions are safer, and they are effective because burning out the fuel between the line and the main fire eliminates fuel that would otherwise feed the advancing flames.",
+    "type": "consequence",
+    "difficulty": "hard"
+  }
+]

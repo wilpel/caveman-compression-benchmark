@@ -1,0 +1,74 @@
+[
+  {
+    "question": "What is transfer learning (TL) in machine learning?",
+    "answer": "Transfer learning (TL) is a technique in machine learning (ML) in which knowledge learned from a task is re-used in order to boost performance on a related task.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In the given example, what prior knowledge is used to help recognize trucks?",
+    "answer": "Knowledge gained while learning to recognize cars is used when trying to recognize trucks.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How is transfer learning related to the psychological literature mentioned in the text?",
+    "answer": "This topic is related to the psychological literature on transfer of learning, although practical ties between the two fields are limited.",
+    "type": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "question": "According to the text, in what way does transfer learning aim to boost performance on a task?",
+    "answer": "It re-uses knowledge learned from a task in order to boost performance on a related task.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Based on the text, why might reusing information from previously learned tasks be valuable for new tasks?",
+    "answer": "Reusing or transferring information from previously learned tasks to new tasks has the potential to significantly improve learning efficiency.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What potential consequence of applying transfer learning is explicitly mentioned in the text?",
+    "answer": "It has the potential to significantly improve learning efficiency.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In the context of machine learning, what is the main purpose of re-using knowledge from a previous task?",
+    "answer": "The main purpose is to boost performance on a related task.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "According to the text, in what broad field is transfer learning described as a technique?",
+    "answer": "Transfer learning is described as a technique in machine learning.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In the example provided, which two types of objects are mentioned to illustrate transfer learning in image classification?",
+    "answer": "Cars and trucks are mentioned to illustrate transfer learning in image classification.",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How does the text describe the relationship between transfer learning and the psychological literature on transfer of learning?",
+    "answer": "The text says the topic is related to the psychological literature on transfer of learning, although practical ties between the two fields are limited.",
+    "type": "synthesis",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Based on the text, what is being transferred when using transfer learning between tasks?",
+    "answer": "Knowledge learned from a task is being re-used or transferred to a related task.",
+    "type": "process",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What benefit does the text suggest might result from reusing information from previously learned tasks for new tasks?",
+    "answer": "It has the potential to significantly improve learning efficiency.",
+    "type": "consequence",
+    "difficulty": "hard"
+  }
+]

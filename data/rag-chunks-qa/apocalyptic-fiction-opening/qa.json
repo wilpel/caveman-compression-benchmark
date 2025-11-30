@@ -1,0 +1,74 @@
+[
+  {
+    "question": "At what exact time did the sirens start sounding?",
+    "answer": "The sirens started at 3:17 PM on a Tuesday afternoon.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Where was Maya when the ballistic missile alert appeared on her phone?",
+    "answer": "Maya was in the supermarket, in the cereal aisle, arguing with a clerk about an expired coupon.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What message did Maya’s phone display when it emitted the emergency tone?",
+    "answer": "The message said: \"BALLISTIC MISSILE THREAT INBOUND. SEEK IMMEDIATE SHELTER. THIS IS NOT A DRILL.\"",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How did the people in the supermarket react immediately after the alert appeared?",
+    "answer": "The store erupted into chaos as people ran in every direction, some toward exits, others toward basements, and parents screamed for children.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Based on the text, why was any response to the incoming warheads impossible?",
+    "answer": "By the time anyone understood what the alert actually meant, the first warheads were already descending through the stratosphere at speeds that made response impossible.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "According to the passage, what two thoughts about her daughter go through Maya’s mind as the brightness grows on the horizon?",
+    "answer": "She thinks of her daughter at school fifteen miles away, too far to reach, and wonders if \"don't forget your lunch\" would really be the final words between them.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What was Maya doing in the supermarket just before her phone emitted the emergency tone?",
+    "answer": "She was arguing with a clerk about an expired coupon.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How had people previously encountered the horrible tone that Maya’s phone made?",
+    "answer": "Everyone had heard it in tests but never in reality.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How did some parents in the supermarket react when the alert appeared?",
+    "answer": "Parents were screaming for children.",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What visual detail in the supermarket emphasizes Maya’s sense of shock and slowed perception?",
+    "answer": "She watched a box of cornflakes tumble in slow motion to the floor.",
+    "type": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "question": "According to the passage, what were most people thinking about when the sirens started, and how does this contrast with what was actually happening?",
+    "answer": "Most people were thinking about afternoon coffee rather than the end of civilization, which contrasts everyday concerns with the imminent destruction from incoming warheads.",
+    "type": "synthesis",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What detail about the growing brightness on the horizon suggests the scale or nature of the impending disaster?",
+    "answer": "It is described as a brightness growing on the horizon like a second sun being born.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  }
+]

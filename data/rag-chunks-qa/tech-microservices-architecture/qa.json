@@ -1,0 +1,74 @@
+[
+  {
+    "question": "What is a microservices architecture, according to the text?",
+    "answer": "Microservices architecture is an architectural style that structures an application as a collection of loosely coupled, independently deployable services, each focused on a specific business capability.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How does microservices architecture contrast with a traditional monolithic architecture?",
+    "answer": "In microservices architecture, the application is composed of loosely coupled, independently deployable services, whereas in a traditional monolithic architecture all components are tightly integrated into a single codebase.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How does an API Gateway interact with microservices and clients in this architecture?",
+    "answer": "The API Gateway acts as an entry point for client requests, routes those requests to the appropriate microservice, can aggregate responses from multiple services, handles authentication, and acts as a façade to simplify the client interface.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How does a service registry and discovery mechanism support communication between microservices?",
+    "answer": "When a service starts, it registers itself with the service registry, which maintains a list of service instances and their locations, and other services query this registry to dynamically discover and communicate with them.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why can microservices architecture lead to better resource utilization and cost-effectiveness, based on the text?",
+    "answer": "Because microservices can be scaled independently, only services experiencing high demand need to be scaled out, enabling targeted scaling that can lead to better resource utilization and cost-effectiveness.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What consequence does the text mention regarding the complexity introduced by microservices architecture?",
+    "answer": "The text states that microservices architecture introduces complexity in terms of service coordination, data management, and monitoring, which necessitates a robust infrastructure to support its components and interactions.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "According to the text, what is the role of an API Gateway in a microservices architecture?",
+    "answer": "The API Gateway is an entry point for client requests that routes requests to the appropriate microservice, handles authentication, and can aggregate responses from multiple services, acting as a façade to simplify the client interface.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is meant by 'database per service' in the context of microservices architecture?",
+    "answer": "‘Database per service’ means each microservice typically manages its own database to ensure data encapsulation and independence, allowing services to evolve independently without being constrained by a single database schema.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How does asynchronous communication between microservices work, based on the description in the text?",
+    "answer": "Asynchronous communication uses messaging queues or event streams, where services publish and subscribe to events so that, for example, when a user registers, the user service publishes an event to a message broker and other services like notification and analytics react to that event independently.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How do containerization and orchestration tools support microservices according to the text?",
+    "answer": "Microservices are deployed in containers for consistency and isolation, and orchestration tools manage the deployment, scaling, and operation of these containers, automating tasks such as load balancing and service discovery.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why does the text state that microservices architecture supports resilience and fault isolation?",
+    "answer": "The text explains that if one service fails, it does not necessarily bring down the entire application, allowing other services to continue functioning, which supports resilience and fault isolation.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "According to the text, what trade-off do organizations face when adopting microservices architecture?",
+    "answer": "The text states that while microservices architecture offers flexibility, scalability, and resilience and enables agile development and quick response to changing business requirements, it also introduces complexity in service coordination, data management, and monitoring, requiring a robust infrastructure to support its components and interactions.",
+    "type": "consequence",
+    "difficulty": "hard"
+  }
+]

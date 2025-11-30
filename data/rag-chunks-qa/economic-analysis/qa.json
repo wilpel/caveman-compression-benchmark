@@ -1,0 +1,74 @@
+[
+  {
+    "question": "According to the text, can the current inflation spike be attributed to a single cause?",
+    "answer": "No, the current inflation spike cannot be attributed to a single cause but represents a confluence of several factors.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What role did government stimulus payments play in the inflation described in the text?",
+    "answer": "Governments distributed stimulus payments that increased consumer purchasing power and shifted demand from services to goods.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How did the Federal Reserve's actions during 2021 contribute to inflation, according to the passage?",
+    "answer": "By maintaining near-zero interest rates and continuing quantitative easing throughout 2021, the Federal Reserve added enormous liquidity to the financial system, which meant too much money chasing too few goods once economies reopened.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How did labor shortages contribute to higher consumer prices in certain sectors?",
+    "answer": "Labor shortages led to wage increases as workers reassessed their priorities, and businesses passed these higher wages along to consumers through higher prices, creating a wage-price spiral in sectors like hospitality and retail.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why did supply chain disruptions and expansionary monetary policy together create inflationary pressure after economies reopened?",
+    "answer": "Supply chain disruptions reduced supply, while expansionary monetary policy and stimulus payments increased liquidity and purchasing power, so there was too much money chasing too few goods once economies reopened.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Based on the text, how did energy price volatility affect the broader economy?",
+    "answer": "Energy price volatility rippled through the entire economy because energy costs factor into virtually every product's price from manufacturing to transportation.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "According to the passage, what happened to consumer demand patterns during the pandemic?",
+    "answer": "Consumer demand shifted from services to goods.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What specific sectors are mentioned as experiencing a wage-price spiral?",
+    "answer": "Hospitality and retail.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How did factory shutdowns during COVID-19 contribute to supply chain problems, according to the text?",
+    "answer": "When COVID-19 shut down factories worldwide, it created bottlenecks in everything from semiconductors to shipping containers, reducing supply.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How did businesses respond to wage increases caused by labor shortages, as described in the passage?",
+    "answer": "Businesses passed along the wage increases to consumers through higher prices.",
+    "type": "consequence",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why did the Federal Reserve’s actions that prevented a deflationary spiral during lockdowns later contribute to inflation once economies reopened?",
+    "answer": "Because maintaining near-zero interest rates and continuing quantitative easing added enormous liquidity, which meant too much money chasing too few goods once economies reopened.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "According to the passage, how did underinvestment in fossil fuel production during the green transition interact with geopolitical events to influence prices across the economy?",
+    "answer": "Underinvestment in fossil fuel production during the green transition, combined with energy price volatility partly driven by the Ukraine conflict, rippled through the entire economy since energy costs factor into virtually every product's price from manufacturing to transportation.",
+    "type": "synthesis",
+    "difficulty": "hard"
+  }
+]

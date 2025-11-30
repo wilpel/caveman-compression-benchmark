@@ -1,0 +1,45 @@
+### Introduction to Decorators in TypeScript
+
+Decorators in TypeScript are a powerful feature that allows you to modify or enhance classes and their members (properties or methods) at design time. They are essentially functions that are prefixed with the `@` symbol and are used to add metadata or wrap existing functionality. Decorators can be applied to classes, methods, accessor properties, and class properties, making them a versatile tool in object-oriented programming.
+
+### Practical Code Example
+
+Here’s a simple example that demonstrates how to create a method decorator that logs the execution time of a method:
+
+```typescript
+function LogExecutionTime(target: any, propertyName: string, descriptor: PropertyDescriptor) {
+    const originalMethod = descriptor.value;
+
+    descriptor.value = function(...args: any[]) {
+        const start = performance.now();
+        const result = originalMethod.apply(this, args);
+        const end = performance.now();
+        console.log(`${propertyName} executed in ${end - start} ms`);
+        return result;
+    };
+}
+
+class MathOperations {
+    @LogExecutionTime
+    public multiply(a: number, b: number): number {
+        // Simulate a time-consuming operation
+        for (let i = 0; i < 1e6; i++) {}
+        return a * b;
+    }
+}
+
+const mathOps = new MathOperations();
+mathOps.multiply(5, 10);  // Logs execution time of the multiply method
+```
+
+### Explanation of How It Works
+
+In the example above, the `LogExecutionTime` function is a method decorator. When applied to the `multiply` method, it takes three parameters: `target`, `propertyName`, and `descriptor`. The `target` is the class prototype, `propertyName` is the name of the method being decorated, and `descriptor` is the property descriptor that contains the method's metadata.
+
+Inside the decorator, we first store a reference to the original method. We then override that method with a new function that measures the execution time using `performance.now()`. After executing the original method, we log the time taken before returning the result. This allows us to seamlessly enhance the `multiply` method without altering its core functionality.
+
+### Real-World Use Case
+
+A common real-world use case for decorators is in logging and monitoring application performance. For example, in a web application, you might use method decorators to log API call durations or to track user interactions, helping developers identify bottlenecks and optimize performance effectively. Decorators can also be used for dependency injection, validation, and access control, making them a fundamental part of many frameworks, such as Angular.
+
+By leveraging decorators, you can write cleaner, more maintainable code that adheres to the DRY (Don't Repeat Yourself) principle, enhancing both functionality and readability within your TypeScript applications.

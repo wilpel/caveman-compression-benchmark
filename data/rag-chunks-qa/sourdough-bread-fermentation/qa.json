@@ -1,0 +1,74 @@
+[
+  {
+    "question": "How long does it typically take for a sourdough starter from scratch to establish a stable microbial community?",
+    "answer": "It typically takes 7–14 days for a stable microbial community to establish itself in a sourdough starter.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What internal temperature should sourdough bread reach to be considered properly done?",
+    "answer": "The internal temperature should reach 205–210°F for proper doneness.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "During bulk fermentation at room temperature, how much should the dough increase in volume and what quality should it have when gently shaken?",
+    "answer": "During bulk fermentation at room temperature, the dough should increase by roughly 50% and have a jiggly, aerated quality when you gently shake the container.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How and how often are stretch and folds performed during bulk fermentation, and what two main purposes do they serve?",
+    "answer": "Stretch and folds are performed every 30 minutes for the first 2–3 hours by pulling the dough from the edges and folding it over itself, which strengthens the gluten network and degasses the dough just enough to redistribute yeast and equalize fermentation without deflating it completely.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why is scoring the dough before baking important, and what cutting angle helps create the dramatic 'ear'?",
+    "answer": "Scoring the dough creates a weak point where steam can escape in a controlled manner, preventing random blowouts, and cutting at a shallow 30-degree angle rather than straight down helps create the dramatic 'ear' by allowing the flap of dough to lift as oven spring pushes the loaf upward.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What happens if you slice sourdough bread too early instead of waiting at least one hour after baking, according to the text?",
+    "answer": "If you slice the bread too early, steam that would otherwise be reabsorbed is released, resulting in a gummy texture that ruins an otherwise perfect loaf.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What visual signs indicate that a sourdough starter has become active after feeding?",
+    "answer": "The starter becomes active when it shows consistent doubling in volume within 4–8 hours of feeding, has a pleasant sour smell, and displays bubbles throughout the mixture and clinging to the sides of the jar.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Compared to commercial yeast dough, how does sourdough fermentation speed differ during bulk fermentation?",
+    "answer": "The bulk fermentation phase for sourdough requires understanding that sourdough ferments much slower than commercial yeast dough.",
+    "type": "reasoning",
+    "difficulty": "easy"
+  },
+  {
+    "question": "During cold final proofing in the refrigerator, how do yeast and bacteria behave differently according to the text?",
+    "answer": "During cold fermentation in the refrigerator, yeast activity is slowed while bacteria continue producing complex flavor compounds.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What specific texture and behavior are you looking for in the dough at the end of bulk fermentation when you gently shake the container?",
+    "answer": "You are looking for the dough to have a jiggly, aerated quality when you gently shake the container.",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why does baking sourdough in a preheated Dutch oven help with oven spring and crust development, according to the text?",
+    "answer": "Baking in a preheated Dutch oven traps steam released from the dough itself, keeping the crust flexible during the first 20 minutes when maximum expansion occurs, and then removing the lid for the final 20–30 minutes allows the crust to dry and caramelize into a mahogany color and shattering texture.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is the described effect of discarding half the starter and replenishing it with fresh flour and water daily during the first 7–14 days?",
+    "answer": "Discarding half and replenishing with fresh flour and water daily continues until a stable microbial community establishes itself over 7–14 days.",
+    "type": "process",
+    "difficulty": "hard"
+  }
+]

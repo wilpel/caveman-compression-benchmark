@@ -1,0 +1,74 @@
+[
+    {
+        "question": "How many heartbeats must a Voidtouched weaver stop their heart for, and what happens with the wrong number?",
+        "answer": "Precisely two beats. Three beats causes permanent death. One beat yields only surface silence, useless for weaving.",
+        "type": "conditional",
+        "difficulty": "hard"
+    },
+    {
+        "question": "What specific sequence must the Stillmakers follow when extinguishing the seventeen candles?",
+        "answer": "Begin with the northeastern candle, proceed counterclockwise, skip every third candle until only five remain, then reverse direction.",
+        "type": "process",
+        "difficulty": "hard"
+    },
+    {
+        "question": "What kind of silence produces fabric that makes the wearer invisible, and to whom?",
+        "answer": "The silence of a secret kept for exactly twenty years. It renders the wearer invisible to anyone who has lied within the past day.",
+        "type": "factual",
+        "difficulty": "hard"
+    },
+    {
+        "question": "Why does Brother Caestus consider his deafness an advantage?",
+        "answer": "He now perceives pure silence without auditory distraction, which helps his work as a Stillmaker.",
+        "type": "inference",
+        "difficulty": "medium"
+    },
+    {
+        "question": "How many weavers are in the monastery total, and how are they divided among the three orders?",
+        "answer": "Forty-three weavers total. The text specifies the Voidtouched number only seven, but doesn't give exact numbers for Hushborn and Stillmakers.",
+        "type": "factual",
+        "difficulty": "medium"
+    },
+    {
+        "question": "Why does the Voidtouched leadership change each lunar month?",
+        "answer": "To prevent any single weaver from accumulating too much void-silence in their body.",
+        "type": "causal",
+        "difficulty": "medium"
+    },
+    {
+        "question": "What is anti-silence, and what causes it?",
+        "answer": "Anti-silence is a sound that grows louder when you try to ignore it. It's produced when a Stillmaker makes an error in the candle-extinguishing sequence.",
+        "type": "causal",
+        "difficulty": "medium"
+    },
+    {
+        "question": "What does Sister Meravel consider her finest acquisition, and how many silences has she collected total?",
+        "answer": "She considers the silence of a bell that chose never to ring her finest acquisition. She has collected over three thousand silences in her forty-seven years of service.",
+        "type": "factual",
+        "difficulty": "medium"
+    },
+    {
+        "question": "Who can see void-cloth, and why?",
+        "answer": "Only those who have themselves died and returned can see it, because the fabric exists partially outside reality.",
+        "type": "causal",
+        "difficulty": "hard"
+    },
+    {
+        "question": "How many terminal pauses were required for the battlefield tapestry, and what unexpected effect did it have?",
+        "answer": "Six hundred and twelve terminal pauses over nine weeks by nineteen weavers. It silenced not just sound but intention, leaving soldiers unable to remember why they had come to fight.",
+        "type": "factual",
+        "difficulty": "hard"
+    },
+    {
+        "question": "What currency do the Resurrection Orders use to purchase void-cloth?",
+        "answer": "Memories willingly surrendered, not gold.",
+        "type": "factual",
+        "difficulty": "easy"
+    },
+    {
+        "question": "At what hour after loss must grief silence be collected, and what is it used for?",
+        "answer": "In the third hour after loss. It creates shrouds that comfort the dying.",
+        "type": "factual",
+        "difficulty": "medium"
+    }
+]

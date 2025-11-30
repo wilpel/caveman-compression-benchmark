@@ -1,0 +1,74 @@
+[
+  {
+    "question": "What key advantage does LiDAR provide for self-driving cars, and in what weather conditions does it struggle?",
+    "answer": "LiDAR creates precise 3D point clouds that are excellent for determining exact distances and detecting object shapes even in darkness, but it struggles with rain and fog where water droplets scatter the laser light and create false positives that appear as solid obstacles.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How does radar complement camera and LiDAR systems in adverse weather conditions?",
+    "answer": "Radar penetrates weather conditions that defeat optical systems and provides excellent velocity measurements through Doppler shift, making it ideal for detecting vehicles in rain or fog and predicting their trajectories.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How does the sensor fusion algorithm adjust the weighting of sensors under different environmental conditions?",
+    "answer": "The sensor fusion algorithm weights each sensor's confidence based on environmental conditions, relying more heavily on radar and downweighting camera data on a foggy night, while on a clear sunny day cameras become the primary sensor and LiDAR provides precise depth information to resolve ambiguities.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What role does semantic segmentation play in understanding the driving environment?",
+    "answer": "The semantic segmentation network classifies every pixel in camera images into categories like road, sidewalk, vehicle, pedestrian, bicycle, sky, and vegetation, creating a detailed understanding of the drivable surface and potential hazards, with uncertainty estimates that indicate when it encounters something outside its training distribution.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why do safety architectures maintain larger following distances and delay proceeding on green lights?",
+    "answer": "Safety architectures implement defensive driving behaviors that assume other road users might behave unpredictably, so they maintain larger following distances than human drivers typically use and do not proceed on green lights until confirming cross-traffic has actually stopped.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "According to the text, why is large-scale simulation necessary for validating self-driving systems, even if a system drives safely 99.9% of the time?",
+    "answer": "The validation challenge is immense because dangerous scenarios are rare by definition—a system that drives 99.9% safely still fails once in every thousand trips—so companies test using simulation environments that can run millions of virtual miles including edge cases that any individual vehicle rarely sees.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is the main purpose of sensor fusion in self-driving cars as described in the text?",
+    "answer": "Sensor fusion combines data streams from redundant sensors into a coherent understanding of the world that is more reliable than any single sensor could provide.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What specific weakness of camera systems is related to adversarial examples?",
+    "answer": "Camera systems can be fooled by adversarial examples—patterns that look normal to humans but cause classification algorithms to misidentify objects with high confidence.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How does radar’s strength in measuring velocity benefit autonomous vehicles in poor weather conditions?",
+    "answer": "Radar provides excellent velocity measurements through Doppler shift, making it ideal for detecting vehicles in rain or fog and predicting their trajectories.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How does the system maintain continuous tracking of objects that become temporarily occluded?",
+    "answer": "The system maintains persistent identities for detected objects, predicts where they should reappear, and matches that prediction against sensor observations to keep tracking them through complex traffic scenarios.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why does the semantic segmentation network provide uncertainty estimates, and how should the vehicle respond when uncertainty is high?",
+    "answer": "Its uncertainty estimates indicate when the network encounters something outside its training distribution, and in those cases it should defer to more conservative behaviors.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How do the different planning components (route planner, behavioral planner, local planner, and low-level controller) work together to control the vehicle?",
+    "answer": "The route planner determines the overall path from origin to destination using map data, the behavioral planner decides high-level actions like lane changes or turns, the local planner generates smooth trajectories considering vehicle dynamics and safety constraints, and the low-level controller translates those trajectories into specific steering, acceleration, and braking commands at 100Hz update rates.",
+    "type": "synthesis",
+    "difficulty": "hard"
+  }
+]

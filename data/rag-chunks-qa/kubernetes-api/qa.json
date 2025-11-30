@@ -1,0 +1,74 @@
+[
+  {
+    "question": "What does the `x-kubernetes-group-version-kind` vendor extension represent in the Kubernetes OpenAPI specification?",
+    "answer": "The `x-kubernetes-group-version-kind` extension is used on operations and definitions that are associated with a Kubernetes resource.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Where is the OpenAPI specification for the Kubernetes API located according to the content?",
+    "answer": "It is located in a folder that contains an OpenAPI specification for the Kubernetes API.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "According to the example, what values are set for `group`, `version`, and `kind` in `x-kubernetes-group-version-kind` for the Pod GET operation?",
+    "answer": "In the example, `group` is an empty string, `version` is `v1`, and `kind` is `Pod`.",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the purpose of the `x-kubernetes-action` extension on operations and definitions?",
+    "answer": "The `x-kubernetes-action` extension is used on operations and definitions that are associated with a Kubernetes resource to indicate the action, such as `get`, `list`, `put`, `patch`, `post`, `delete`, `deletecollection`, `watch`, `watchlist`, `proxy`, or `connect`.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Based on the text, how would you identify that an operation in the OpenAPI spec corresponds to a specific Kubernetes resource type?",
+    "answer": "You would look for the `x-kubernetes-group-version-kind` extension on the operation or definition, which specifies the group, version, and kind of the associated Kubernetes resource.",
+    "type": "process",
+    "difficulty": "hard"
+  },
+  {
+    "question": "According to the content, where should you look for more information about `x-kubernetes-patch-strategy` and `x-kubernetes-patch-merge-key`?",
+    "answer": "For more information about PatchStrategy and PatchMergeKey, you should see the document on strategic-merge-patch at the provided link.",
+    "type": "factual",
+    "difficulty": "hard"
+  },
+  {
+    "question": "According to the content, what does the `kubernetes-api` folder contain?",
+    "answer": "It contains an OpenAPI specification for the Kubernetes API.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What are the names of the two patch-related vendor extensions mentioned in the content?",
+    "answer": "The two patch-related vendor extensions are `x-kubernetes-patch-strategy` and `x-kubernetes-patch-merge-key`.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In the example given, under which HTTP method is `x-kubernetes-group-version-kind` shown for the Pod resource?",
+    "answer": "It is shown under the `get` method.",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "According to the content, to what kind of objects may the `x-kubernetes-action` extension be applied?",
+    "answer": "It may be applied to operations and definitions.",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Based on the example path `/api/v1/namespaces/{namespace}/pods/{name}`, what does the presence of `x-kubernetes-group-version-kind` on the `get` operation indicate about that operation?",
+    "answer": "It indicates that the `get` operation is associated with a Kubernetes resource of group `\"\"`, version `\"v1\"`, and kind `\"Pod\"`.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "According to the content, what relationship is implied between operations/definitions and Kubernetes resources when they include `x-kubernetes-action`?",
+    "answer": "The content states that operations and definitions may have `x-kubernetes-action` if they are associated with a Kubernetes resource.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "question": "Where should the barbell be positioned relative to your foot at the start of the deadlift?",
+    "answer": "The barbell should be over your midfoot.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which major muscle groups are specifically mentioned as part of the posterior chain working during the deadlift?",
+    "answer": "The glutes, hamstrings, and lower back are mentioned as the posterior chain muscles working during the deadlift.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How should your hips and knees move as you initiate the lift in the deadlift?",
+    "answer": "As you initiate the lift, your hips and knees extend simultaneously in a coordinated motion.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the correct sequence of movements when lowering the weight in the deadlift?",
+    "answer": "When lowering the weight, you push your hips back first while maintaining tension and control as you hinge at the hips, then bend your knees to return the bar to the floor with the same straight bar path used coming up.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why should you avoid hyperextending your lower back at the top of the deadlift movement?",
+    "answer": "You should avoid hyperextending your lower back because it would shift tension to your spine rather than your muscles.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How does engaging your lats and maintaining a straight bar path affect the barbell’s movement during the deadlift?",
+    "answer": "Engaging your lats keeps the bar close to your body so it travels in a straight vertical line, scraping up your shins and thighs.",
+    "type": "synthesis",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How far apart should your feet be in the setup position for the deadlift?",
+    "answer": "Your feet should be hip-width apart in the setup position for the deadlift.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Where should you grip the bar relative to your legs when setting up for the deadlift?",
+    "answer": "You should grip the bar just outside your legs.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What part of your body should you drive through as you initiate the deadlift?",
+    "answer": "You should drive through your heels as you initiate the deadlift.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How should your spine be positioned while lifting the bar during the deadlift?",
+    "answer": "You should maintain a neutral spine while lifting the bar.",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What role does your core play during the deadlift according to the description?",
+    "answer": "Your core works to stabilize your torso and prevent rounding.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "During the lowering phase of the deadlift, which movement should happen first and why is it important?",
+    "answer": "You should push your hips back first, which helps maintain tension and control as you hinge at the hips before bending your knees.",
+    "type": "process",
+    "difficulty": "hard"
+  }
+]

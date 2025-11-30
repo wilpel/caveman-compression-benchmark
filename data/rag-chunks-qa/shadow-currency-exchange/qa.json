@@ -1,0 +1,62 @@
+[
+    {
+        "question": "How many vestras does a healthy adult human cast, and how do children's shadows compare in value?",
+        "answer": "A healthy adult casts approximately 847 vestras at optimal trading hour. Children's shadows trade at 1.4 times adult rates due to their superior clarity.",
+        "type": "factual",
+        "difficulty": "medium"
+    },
+    {
+        "question": "What happened to Master Broker Thessaly's shadow, and why did this make her more trusted?",
+        "answer": "She lost her shadow in a deal gone wrong during her third year. This paradoxically made her the Exchange's most trusted arbiter because she cannot personally profit from shadow transactions.",
+        "type": "causal",
+        "difficulty": "medium"
+    },
+    {
+        "question": "What are the three standard payment options for one vestra?",
+        "answer": "Three memories of moderate emotional significance, one hour of skilled labor performed without awareness of time passing, or the naming rights to an unborn child.",
+        "type": "factual",
+        "difficulty": "hard"
+    },
+    {
+        "question": "What is the penalty progression for shadow theft?",
+        "answer": "First offense: permanent loss of right hand's shadow, creating visible asymmetry. Second offense: complete shadow extraction, becoming a 'brightwalker' who cannot enter buildings where shadows pool in corners.",
+        "type": "process",
+        "difficulty": "hard"
+    },
+    {
+        "question": "What is required to become a Shadow Warden, and how many exist?",
+        "answer": "The Exchange employs nineteen Shadow Wardens who can detect stolen shadows. They must have voluntarily surrendered at least 200 vestras of their own shadow to see the characteristic flicker of stolen shadows.",
+        "type": "conditional",
+        "difficulty": "hard"
+    },
+    {
+        "question": "What makes Grade Three shadows particularly valuable, and what extraction process do they require?",
+        "answer": "Grade Three shadows come from artists who abandoned their craft and carry residual creative potential. Extraction requires seventeen days of moonlight exposure.",
+        "type": "factual",
+        "difficulty": "hard"
+    },
+    {
+        "question": "What is the standard measurement for one vestra?",
+        "answer": "The shadow cast by a standard iron sphere (precisely 7.3 centimeters in diameter) at noon on the spring equinox.",
+        "type": "factual",
+        "difficulty": "medium"
+    },
+    {
+        "question": "What did Mordecai discover about eclipse shadows, and how much is stored?",
+        "answer": "He discovered that shadows cast during solar eclipses contain fragments of future events. The Exchange stores 847,000 vestras in temperature-controlled vaults at exactly 3 degrees below ambient darkness.",
+        "type": "factual",
+        "difficulty": "medium"
+    },
+    {
+        "question": "What was the highest single-shadow sale in Exchange history?",
+        "answer": "A 93-year-old grandmother's shadow sold for 12,000 vestras, brokered by Thessaly. Elderly shadows carry premium value for their accumulated memory-weight.",
+        "type": "factual",
+        "difficulty": "medium"
+    },
+    {
+        "question": "What are Grade One and Grade Seven shadows used for?",
+        "answer": "Grade One shadows (from those who have never lied) yield fabric that reveals truth when worn. Grade Seven shadows (from convicted murderers) serve industrial purposes, primarily as binding agents in construction for structural stability.",
+        "type": "factual",
+        "difficulty": "medium"
+    }
+]

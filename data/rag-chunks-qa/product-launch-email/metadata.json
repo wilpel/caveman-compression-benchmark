@@ -1,0 +1,22 @@
+{
+  "primary_category": "news",
+  "tags": [
+    "product-launch",
+    "SaaS",
+    "project-management",
+    "collaboration",
+    "AI-features",
+    "notifications",
+    "integrations",
+    "beta-testing",
+    "task-management"
+  ],
+  "domain": "cs",
+  "content_type": "article",
+  "technical_level": "beginner",
+  "estimated_reading_time_minutes": 1,
+  "word_count": 176,
+  "filename": "product-launch-email.txt",
+  "topic": "product-launch-email",
+  "content_length_chars": 1154
+}

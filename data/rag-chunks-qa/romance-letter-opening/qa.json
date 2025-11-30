@@ -1,0 +1,74 @@
+[
+  {
+    "question": "At what exact time did Dr. Amara Okonkwo discover the letter?",
+    "answer": "She discovered the letter at exactly 7:15 AM on Valentine's Day.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How many love letters did Amara find in the locked box?",
+    "answer": "The box contained 67 love letters.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What did the final paragraph of Eleanor's letter say about future healers?",
+    "answer": "It said: \"I am leaving this letter because I believe that someday, love like ours won't need to hide, and the healer who finds this will live in a world where she can love freely—and when that day comes, please know that your freedom was built on the quiet courage of people like us who loved anyway.\"",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How long had Eleanor and Katherine's relationship been hidden?",
+    "answer": "They had hidden their romance for 23 years behind the facade of being merely colleagues and roommates.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Based on the passage, what evidence suggests the hospital might have a continuing connection to this story?",
+    "answer": "One woman in the photograph bore an uncanny resemblance to Dr. Sarah Chen, the current Chief of Surgery, who had mentioned her grandmother worked at St. Catherine's but never discussed details, suggesting a family connection to Katherine Chen.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What does the passage suggest about the symbolic significance of finding the letters on Valentine's Day?",
+    "answer": "The discovery on Valentine's Day creates a poignant connection between past and present love, showing that love that had to hide in 1952 can be celebrated openly in the present, fulfilling Eleanor's hope for future healers who can love freely.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "To whom was the discovered letter originally addressed?",
+    "answer": "It was addressed to \"The Future Healer Who Finds This.\"",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What position did Dr. Eleanor Ashford hold at St. Catherine's Hospital?",
+    "answer": "She was the hospital's first female surgeon.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What role did Dr. Katherine Chen have at the hospital, according to the letter?",
+    "answer": "She was the hospital's head of anesthesiology.",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Where exactly did Amara find the small locked box mentioned in the letter?",
+    "answer": "In third floor, supply closet B, behind the shelf marked \"Surgical Gloves Size 7.\"",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "According to Eleanor's letter, what belief motivated her to leave it hidden for a future healer?",
+    "answer": "She believed that someday love like hers and Katherine's wouldn't need to hide and that the healer who found it would live in a world where she could love freely.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What discovery made the contents of the photograph particularly significant to Amara in relation to the present-day hospital staff?",
+    "answer": "Amara realized that one of the women in the photograph resembled Dr. Sarah Chen, the current Chief of Surgery, who had said her grandmother worked at St. Catherine's decades ago.",
+    "type": "consequence",
+    "difficulty": "hard"
+  }
+]

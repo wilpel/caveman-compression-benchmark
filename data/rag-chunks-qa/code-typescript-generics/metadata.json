@@ -1,0 +1,18 @@
+{
+  "primary_category": "tutorial",
+  "tags": [
+    "TypeScript",
+    "generics",
+    "programming",
+    "code-example",
+    "type-safety"
+  ],
+  "domain": "cs",
+  "content_type": "tutorial",
+  "technical_level": "beginner",
+  "estimated_reading_time_minutes": 2,
+  "word_count": 210,
+  "filename": "code-typescript-generics.txt",
+  "topic": "code-typescript-generics",
+  "content_length_chars": 2986
+}

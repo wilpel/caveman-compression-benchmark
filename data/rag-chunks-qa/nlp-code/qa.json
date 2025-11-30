@@ -1,0 +1,74 @@
+[
+  {
+    "question": "What are the two main modes supported by this script?",
+    "answer": "The script supports two modes: 'compress' and 'decompress'.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How does the script estimate the token count for a given text?",
+    "answer": "It estimates token count as characters divided by 4, using `len(text.strip()) // 4`.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What does the `compress_text` function remove from sentences to achieve compression?",
+    "answer": "It removes punctuation (with some exceptions), stop words, auxiliary verbs, determiners, certain adverbs like 'very' and 'really', and some coordinating conjunctions such as 'and' and 'or'.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How does the script choose which spaCy model to load for a given language code?",
+    "answer": "It looks up the language code in a dictionary of specific model names and, if not found, defaults to 'xx_ent_wiki_sm' as a multilingual fallback.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why might the script print a warning saying a model is not found and then use the multilingual model instead?",
+    "answer": "Because when it tries to load the language-specific spaCy model and an `OSError` occurs, it falls back to loading 'xx_ent_wiki_sm', printing a warning that the original model was not found.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What happens if no spaCy models can be loaded at all, and what is the consequence for the program?",
+    "answer": "If both the language-specific model and 'xx_ent_wiki_sm' fail to load with `OSError`, the script prints an error message instructing how to install a model and then exits with `sys.exit(1)`, causing the program to terminate.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What does the script print and do if spaCy is not installed when it starts?",
+    "answer": "It prints an error message telling the user to install spaCy with `pip install spacy` and to download models with `python -m spacy download en_core_web_sm` and `python -m spacy download xx_ent_wiki_sm  # for other languages`, then exits with status 1.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How can a user specify the language to use when compressing text with this script?",
+    "answer": "The user can pass a language code using the `-l` or `--lang` argument, such as `-l es`.",
+    "type": "process",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which part of the code ensures that spaCy language models are not reloaded multiple times for the same language?",
+    "answer": "The `_nlp_models` dictionary is used as a cache in `get_nlp_model`, and if the language key already exists, the cached model is returned instead of loading it again.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In the `compress_text` function, under what condition are adverbs removed from the output?",
+    "answer": "Adverbs are removed when `token.pos_ == 'ADV'` and the lowercase token text is in a specific set of words such as 'very', 'really', 'quite', 'extremely', and similar listed terms.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Based on the script, why might the compressed output contain periods even if the original text did not explicitly end each sentence with one?",
+    "answer": "Because for each sentence, if any tokens are kept, the script joins them with spaces and then appends a period to form the compressed sentence.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How does the script compute and present compression statistics after running in `compress` mode, and what consequence does this have if the original text is empty?",
+    "answer": "It estimates token counts for the original and compressed texts using `count_tokens`, computes a percentage reduction as `((orig_tokens - comp_tokens) / orig_tokens * 100)` if `orig_tokens > 0` else 0, and prints characters, token estimates, and reduction; if the original text is empty, the reduction is set to 0.",
+    "type": "consequence",
+    "difficulty": "hard"
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "primary_category": "tutorial",
+  "tags": [
+    "java",
+    "lambda-expressions",
+    "functional-programming",
+    "java-8",
+    "streams",
+    "code-example"
+  ],
+  "domain": "cs",
+  "content_type": "tutorial",
+  "technical_level": "beginner",
+  "estimated_reading_time_minutes": 2,
+  "word_count": 210,
+  "filename": "code-java-lambda-expressions.txt",
+  "topic": "code-java-lambda-expressions",
+  "content_length_chars": 2389
+}

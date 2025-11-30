@@ -1,0 +1,74 @@
+[
+  {
+    "question": "What were the exact words in the last text the narrator received from their sister?",
+    "answer": "The last text from the sister read \"behind you\".",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How long before the events of the story did the sister die in a car accident?",
+    "answer": "She died in a car accident six months ago.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Where was the narrator when they received the messages from their sister?",
+    "answer": "They were alone in their apartment, with the doors locked and curtains drawn.",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "From what position was the photo that showed the narrator at their desk apparently taken?",
+    "answer": "It was taken from an angle that could only be from directly behind where the narrator was sitting.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What disturbing detail did the narrator notice when they zoomed in on the photo?",
+    "answer": "They saw their own terrified face reflected in the dark window, and behind their reflection was their sister's face with her eyes completely black.",
+    "type": "factual",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What happened immediately after the final message that said \"I came back for you\" was received?",
+    "answer": "Every light in the narrator's apartment went out simultaneously.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What time did the narrator receive the last text from their sister?",
+    "answer": "They received the last text from their sister at 3:47 AM.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What two things did the narrator do to secure their apartment before turning around?",
+    "answer": "The narrator had locked the doors and drawn the curtains.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What did the narrator initially see when they turned around to face the room behind them?",
+    "answer": "They saw nothing there except shadows and furniture.",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How could the narrator tell that the photo was taken from directly behind them?",
+    "answer": "The photo showed them sitting at their desk from an angle that could only be from directly behind where they were sitting.",
+    "type": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Where in the photo did the narrator notice their sister’s face, and how did it appear?",
+    "answer": "They saw their sister’s face behind their own reflection in the dark window in the background, and her eyes were completely black.",
+    "type": "factual",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What physical reaction did the narrator have while opening and zooming in on the image, and what does this indicate based on the text?",
+    "answer": "Their hand shook as they opened the image and zoomed in, indicating they were terrified.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  }
+]

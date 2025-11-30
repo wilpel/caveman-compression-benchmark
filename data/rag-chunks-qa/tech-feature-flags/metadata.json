@@ -1,0 +1,19 @@
+{
+  "primary_category": "guide",
+  "tags": [
+    "feature flags",
+    "feature toggles",
+    "software development",
+    "rollouts",
+    "A/B testing",
+    "production"
+  ],
+  "domain": "cs",
+  "content_type": "guide",
+  "technical_level": "beginner",
+  "estimated_reading_time_minutes": 4,
+  "word_count": 750,
+  "filename": "tech-feature-flags.txt",
+  "topic": "tech-feature-flags",
+  "content_length_chars": 4954
+}

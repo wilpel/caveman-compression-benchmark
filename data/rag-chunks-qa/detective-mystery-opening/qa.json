@@ -1,0 +1,74 @@
+[
+  {
+    "question": "At what exact time did Detective Chen find the body?",
+    "answer": "Detective Chen found the body at exactly 2:47 AM.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What was unusual about Marcus Rothwell's attire when he was found?",
+    "answer": "His shoes were missing despite the rest of his formal attire being intact.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What message was written on the note found inside the stolen pocket watch?",
+    "answer": "The note read \"The Gallery knows\" in distinctive purple ink.",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How many people did security footage show entering the elevator to the penthouse between 11 PM and midnight?",
+    "answer": "Security footage showed three individuals entering the elevator: Elena Vasquez at 11:12 PM, Patricia Rothwell at 11:34 PM, and an unidentified person in staff uniform at 11:58 PM.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Based on the evidence, what suggests Marcus Rothwell was alive but incapacitated before he died?",
+    "answer": "The unusual bruising on his wrists consistent with being restrained and the traces of a powerful sedative in his system suggest he was alive but incapacitated before death.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What detail about the body's position suggested it had been manipulated after death?",
+    "answer": "The body was positioned on the Italian marble floor in a way that suggested the victim had been moved after death.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What was Marcus Rothwell’s occupation?",
+    "answer": "He was a 52-year-old art dealer.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Where in the hotel was Marcus Rothwell’s body discovered?",
+    "answer": "In the penthouse suite of the Meridian Hotel.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What detail about the ink used in the handwritten note made it distinctive?",
+    "answer": "The note was written in distinctive purple ink.",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How did the medical examiner describe the bruising on Marcus Rothwell’s wrists?",
+    "answer": "The medical examiner noted unusual bruising on the victim's wrists consistent with being restrained.",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What aspect of Marcus Rothwell’s professional reputation is mentioned as questionable?",
+    "answer": "He was known for his questionable provenance documentation.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which piece of evidence connected the crime scene to a prior theft at the Metropolitan Museum?",
+    "answer": "The rare 18th-century pocket watch found in Rothwell's jacket that had been reported stolen from the Metropolitan Museum exactly seven days prior.",
+    "type": "synthesis",
+    "difficulty": "hard"
+  }
+]

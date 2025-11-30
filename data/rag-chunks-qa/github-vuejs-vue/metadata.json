@@ -1,0 +1,22 @@
+{
+  "primary_category": "news",
+  "tags": [
+    "vue",
+    "vuejs",
+    "vue-2",
+    "end-of-life",
+    "frontend",
+    "javascript",
+    "framework",
+    "migration",
+    "software-maintenance"
+  ],
+  "domain": "cs",
+  "content_type": "announcement",
+  "technical_level": "intermediate",
+  "estimated_reading_time_minutes": 1,
+  "word_count": 170,
+  "filename": "github-vuejs-vue.txt",
+  "topic": "github-vuejs-vue",
+  "content_length_chars": 2000
+}

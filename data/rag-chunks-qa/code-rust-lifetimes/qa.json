@@ -1,0 +1,74 @@
+[
+  {
+    "question": "What do lifetimes in Rust help ensure about references?",
+    "answer": "In Rust, lifetimes are a way to ensure that references are valid as long as they are being used.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What does the `longest` function in the example return?",
+    "answer": "The `longest` function returns the longest string slice from two string slices.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In the `longest` function, what does the lifetime parameter `'a` indicate about the output?",
+    "answer": "The lifetime parameter `'a` indicates that the function's output will be valid for the same lifetime as that of the input references `s1` and `s2`.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "According to the text, how does the Rust compiler use lifetime information in the `longest` function?",
+    "answer": "The compiler uses this lifetime information to ensure that the returned reference doesn't point to data that may be dropped or go out of scope.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why would returning a reference from `longest` be a problem if `s1` or `s2` went out of scope after the function ends?",
+    "answer": "If `s1` or `s2` were to go out of scope after the function ends, the reference returned by `longest` would be invalid, leading to a compile-time error.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In the real-world use case described, how do lifetimes contribute to a web server handling multiple requests?",
+    "answer": "By using lifetimes, a developer can manage references to user sessions or request data safely, ensuring that the server does not attempt to access invalid memory while processing concurrent requests.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "According to the text, why can Rust ensure memory safety without needing a garbage collector?",
+    "answer": "Because lifetimes ensure that references are valid as long as they are being used, which helps the compiler enforce memory safety without needing a garbage collector.",
+    "type": "reasoning",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In the provided code example, what does the `main` function print?",
+    "answer": "It prints: `The longest string is: World!`",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is the purpose of lifetimes in Rust as described in the text?",
+    "answer": "Lifetimes are a way to ensure that references are valid as long as they are being used, preventing dangling references and helping the compiler enforce memory safety.",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In the `longest` function, what relationship does the text describe between the returned reference and the input references `s1` and `s2`?",
+    "answer": "The text states that the function's output will be valid for the same lifetime as that of the input references `s1` and `s2`, so the returned reference will not outlive either of the input references.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "According to the text, what problem do lifetimes help avoid when managing references in data structures for a web server?",
+    "answer": "They help ensure that the server does not attempt to access invalid memory while processing concurrent requests.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Based on the description in the text, how do lifetimes contribute to both the safety and performance of an application like a web server?",
+    "answer": "By using lifetimes to manage references to user sessions or request data safely, a developer ensures that the server does not access invalid memory while processing concurrent requests, which enhances both the safety and performance of the application.",
+    "type": "synthesis",
+    "difficulty": "hard"
+  }
+]

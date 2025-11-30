@@ -1,0 +1,74 @@
+[
+  {
+    "question": "For how long did the Nakamoto Building's quantum firewall go offline?",
+    "answer": "The firewall went offline for exactly 47 seconds at 11:23 PM on December 21st, 2089.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What was the estimated black market value of the biotechnology patents?",
+    "answer": "The patents were worth an estimated 3.2 billion credits on the black market.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What message did Dr. Kenji Tanaka leave embedded in the file structure?",
+    "answer": "The message read: \"If you're reading this, you got past my security. Take CHRYSALIS to the Open Medicine Collective. The patents include a kill switch I designed—anyone who tries to monetize this data will find it automatically releases into public domain. Use it to help people, not to get rich.\"",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How was Zara's cyberdeck modified beyond standard specifications?",
+    "answer": "Her Kusanagi X7 was modified with illegal neural lace interfaces that let her process data at 847% above baseline human capacity.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Based on the passage, what ethical dilemma does Zara face?",
+    "answer": "Zara must choose between selling CHRYSALIS to the Yakuza to guarantee her brother Miguel's lung transplants but keep the data locked away, or honoring Tanaka's wishes by giving it to the Open Medicine Collective to help millions including her brother, but not guaranteeing his treatment.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What does the passage suggest about Dr. Tanaka's motivation for sabotaging his own company?",
+    "answer": "Tanaka deliberately created the security breach and designed a kill switch to prevent monetization, suggesting he believed Nakamoto's monopoly on life-saving organ technology was ethically wrong and wanted the patents released to help people rather than generate corporate profits.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What was the codename of the data package Zara was trying to steal?",
+    "answer": "The data package was codenamed \"CHRYSALIS.\"",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What was Zara's internal core temperature during the hack?",
+    "answer": "Her internal monitoring showed her core temperature at 39.2 degrees Celsius and climbing.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Why did Zara plan for this heist to be her last job?",
+    "answer": "She had promised her brother Miguel that this would be the last job before she could afford the lung transplants he needed after working in toxic recycling plants.",
+    "type": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How did the neural lace interfaces in Zara's cyberdeck affect her data processing ability?",
+    "answer": "They let her process data at 847% above baseline human capacity.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What consequence did Dr. Tanaka build into CHRYSALIS for anyone who tried to monetize the data?",
+    "answer": "He designed a kill switch so that anyone who tried to monetize the data would find it automatically released into the public domain.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "According to the passage, what are the two conflicting outcomes Zara must choose between regarding CHRYSALIS?",
+    "answer": "She must choose between honoring Tanaka's wishes by taking CHRYSALIS to the Open Medicine Collective to help millions of people like Miguel, or selling it to her Yakuza buyers to guarantee her brother's treatment but keeping the data locked away from those who needed it most.",
+    "type": "synthesis",
+    "difficulty": "hard"
+  }
+]

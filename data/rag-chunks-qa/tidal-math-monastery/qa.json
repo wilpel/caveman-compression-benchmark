@@ -1,0 +1,74 @@
+[
+  {
+    "question": "Where is the tidal-math monastery located, and what happens to it at high tide?",
+    "answer": "It stands on the tidal flats of Kesh and rises twice a day, then vanishes at high tide.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What do the monks in rust-colored robes use to calculate tide tables?",
+    "answer": "They calculate tide tables by hand, tracing numbers into wet clay tablets.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How do the monks use the monastery’s bell to anticipate the next tidal surge?",
+    "answer": "The hollow prism bell hums when wind passes through it at a particular speed, and its pitch tells the monks how long they have before the next tidal surge.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How is teaching conducted on the tidal flats when the tide recedes?",
+    "answer": "When the tide recedes and the flats become a giant slate, monks draw logarithmic spirals with driftwood, pace them to test proportion, and students memorize equations using tide mnemonics.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why do the monks periodically sand one nickel plate clean in their library?",
+    "answer": "Once a month, the prior selects one plate to be sanded clean to make room for new work, and the lost knowledge becomes part of the tidal archive, which they call \"giving back to motion.\"",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is the consequence of pilgrims’ glass-sphere offerings and the monks’ tide calculators not being durable?",
+    "answer": "The monks study the bubbles in the glass spheres to refine friction constants and give pilgrims palm-sized tide calculators whose strings are ruined by salt, so none of the devices survive long, but the practice of giving and studying them endures.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What physical feature of the region are the monks trying to model in relation to lunar cycles?",
+    "answer": "They aim to model the resonance between lunar cycles and the region’s singing sands.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What material do the monks use for their tide-table calculations, and what eventually happens to it?",
+    "answer": "They trace numbers into wet clay tablets, which dissolve when the sea returns.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How do the walkways of the monastery relate to the tides, according to the description?",
+    "answer": "The walkways are aligned to tidal harmonics.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How do students use the receding tidal flats to test mathematical proportions?",
+    "answer": "They draw logarithmic spirals with driftwood on the flats and then pace them to test proportion.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why is sunlight necessary for reading the monastery’s library plates?",
+    "answer": "Because the nickel plates’ engravings are legible only when angled toward the horizon in sunlight.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How does the monks’ practice of sanding one nickel plate clean each month relate to their idea of a “tidal archive”?",
+    "answer": "Sanding a plate clean causes that knowledge to be lost, and they regard this lost knowledge as becoming part of the tidal archive, which they call “giving back to motion.”",
+    "type": "synthesis",
+    "difficulty": "hard"
+  }
+]

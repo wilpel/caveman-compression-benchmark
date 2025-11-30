@@ -1,0 +1,21 @@
+{
+  "primary_category": "code",
+  "tags": [
+    "go",
+    "golang",
+    "kubernetes",
+    "cli",
+    "xml",
+    "junit",
+    "testing",
+    "open-source-license"
+  ],
+  "domain": "cs",
+  "content_type": "code-example",
+  "technical_level": "advanced",
+  "estimated_reading_time_minutes": 1,
+  "word_count": 180,
+  "filename": "go-code.txt",
+  "topic": "go-code",
+  "content_length_chars": 6760
+}

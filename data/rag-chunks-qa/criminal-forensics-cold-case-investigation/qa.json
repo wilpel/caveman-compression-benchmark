@@ -1,0 +1,74 @@
+[
+  {
+    "question": "Why did advances in DNA analysis make it possible to reopen the Riverside County case after 23 years?",
+    "answer": "Because advances in DNA analysis now allow extracting usable profiles from degraded samples that 1990s technology deemed insufficient, specifically touch DNA from the partial fingerprint on the victim's car door handle.",
+    "type": "reasoning",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What was the main problem with how physical evidence was handled in the original investigation?",
+    "answer": "Physical evidence was collected without proper chain of custody documentation.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is the first major step in modern cold case methodology described in the text?",
+    "answer": "It begins with complete digitization of all case files, including handwritten notes, crime scene photographs, and witness interviews.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How does geographic profiling software help investigators in this case context?",
+    "answer": "It analyzes the locations of the victim's last known movements, the crime scene, and the disposal site to generate probability maps of where the offender likely lived or worked.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why did the combination of different types of evidence make the prosecutor confident enough to bring charges?",
+    "answer": "Because the combination of DNA, fibers, geographic profiling, and behavioral indicators created a circumstantial case strong enough that the prosecutor felt confident bringing charges.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What specific sequence of steps did forensic genealogists and investigators follow after finding a partial DNA match in genealogy databases?",
+    "answer": "First, the crime scene DNA profile was uploaded to genealogy databases and showed a partial match with a distant cousin. Forensic genealogists then built a family tree working backward through census records, birth certificates, and marriage licenses to identify individuals who could be the source of the crime scene DNA. After identifying three possible suspects through genealogy, investigators conducted covert DNA collection by retrieving discarded coffee cups and cigarette butts from public spaces.",
+    "type": "process",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What specific type of DNA was extracted from the partial fingerprint on the victim's car door handle?",
+    "answer": "Touch DNA was extracted from the partial fingerprint found on the victim's car door handle.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What common investigative flaw did the original investigators exhibit regarding their primary suspect?",
+    "answer": "They developed tunnel vision on a primary suspect who had a solid alibi and spent more effort trying to break that alibi than considering alternative scenarios.",
+    "type": "reasoning",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Why is complete digitization of all case files emphasized in modern cold case methodology?",
+    "answer": "Because often the crucial detail was observed and documented but lost in hundreds of pages of paper files that no single investigator read comprehensively.",
+    "type": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "question": "According to the text, what pattern of offender behavior underlies the use of geographic profiling software?",
+    "answer": "It is based on research showing that most criminals operate within familiar areas but maintain a buffer zone around their home to avoid recognition.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What specific behaviors did the suspect display during initial contact that investigators interpreted as red flags?",
+    "answer": "He recalled unusual specific details about the crime from news coverage despite claiming minimal memory of the period, he volunteered alibis before being asked, and his body language showed micro-expressions of fear and self-soothing gestures like touching his neck and face.",
+    "type": "factual",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How did investigators obtain confirmatory DNA from the three genealogy-identified suspects without their knowledge, and what legal rationale is mentioned in the text?",
+    "answer": "They conducted covert DNA collection by retrieving discarded coffee cups and cigarette butts from public spaces, a practice courts have consistently upheld because there's no reasonable expectation of privacy in trash abandoned in public.",
+    "type": "process",
+    "difficulty": "hard"
+  }
+]

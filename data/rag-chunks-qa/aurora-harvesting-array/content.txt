@@ -1,0 +1,9 @@
+The Aurora Harvesting Array spans four kilometers across the Nunatai Ridge, catching charged particles with ribbon-thin copper sails. Each sail is anchored to basalt fins drilled into permafrost. When geomagnetic winds flare, the sails ripple like loose pages, channeling current into buried capacitors cooled by meltwater. The installation powers the nearby research cabins and a remote beacon library.
+
+Engineers rotate the sails every fifteen hours using hand cranks connected to planetary gears. The goal is to maintain a forty-two degree offset to the solar wind’s predicted angle. Crews log the adjustments in grease pencil on aluminum tags clipped to the mast heads; these tags are archived monthly in a crate known as the "sky ledger."
+
+Energy capture is treated as a fishery. Each storm is scored for catch quality: amplitude, duration, and purity of the captured charge. Purity matters because dust accumulation introduces noise into stored signals. Volunteers brush the sails with antistatic birch brooms at dusk whenever the auroral forecast turns pale green.
+
+In winter, the Array doubles as a navigation aid. The capacitors drive a line of low-frequency lights that blink in a pattern matching the ridge’s contour. Sled teams memorize the pattern as a safety chant: "Long-short-short, long-short-long" for the sections near crevasses.
+
+The Array’s first recorded overload happened during the Red Curtain Event twelve years ago. Capacitors filled within forty-seven minutes, forcing engineers to bleed energy through ice trenches. The melted channels remain visible from the air, forming a permanent scar on the ridge, reminding crews that aurora is both harvest and hazard.

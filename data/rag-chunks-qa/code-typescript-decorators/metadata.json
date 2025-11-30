@@ -1,0 +1,18 @@
+{
+  "primary_category": "tutorial",
+  "tags": [
+    "TypeScript",
+    "decorators",
+    "programming",
+    "method decorator",
+    "code example"
+  ],
+  "domain": "cs",
+  "content_type": "tutorial",
+  "technical_level": "intermediate",
+  "estimated_reading_time_minutes": 2,
+  "word_count": 170,
+  "filename": "code-typescript-decorators.txt",
+  "topic": "code-typescript-decorators",
+  "content_length_chars": 2861
+}

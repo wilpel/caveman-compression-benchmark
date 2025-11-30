@@ -1,0 +1,62 @@
+[
+    {
+        "question": "What are the borrowing rules for each level range?",
+        "answer": "Levels 1-4: borrowed for 14 days. Levels 5-8: never leave building, read in supervised chambers up to 6 hours. Levels 9-13: read only with two certified Witness Librarians. Levels 14-17: read only by Orveth who transcribes sanitized summaries.",
+        "type": "process",
+        "difficulty": "hard"
+    },
+    {
+        "question": "What do the three chain colors indicate for unnamed category books?",
+        "answer": "Gold chains: books that rewrite themselves when unobserved. Silver chains: books that consume other texts left nearby. Iron chains: books written in languages that exist only while being read.",
+        "type": "factual",
+        "difficulty": "hard"
+    },
+    {
+        "question": "What happened to Chief Librarian Orveth's left eye and what can it do now?",
+        "answer": "He lost it in a reading accident on Level Twelve. It was replaced with a crystalline prosthetic that allows him to see text that has been deliberately obscured.",
+        "type": "factual",
+        "difficulty": "medium"
+    },
+    {
+        "question": "What is the rejection rate on Level Nine and what happens to rejected readers?",
+        "answer": "The rejection rate averages thirty-four percent. Rejected readers are banned from the library for exactly one year.",
+        "type": "factual",
+        "difficulty": "medium"
+    },
+    {
+        "question": "What is the sealed book between Levels Sixteen and Seventeen, and what have previous attempts to destroy it resulted in?",
+        "answer": "It's a book donated in 1847 containing the library's true name. Opening it would make the structure conscious (forbidden by the Founders' Charter). Three previous Chief Librarians who tried to destroy it vanished, leaving only their eyeglasses behind.",
+        "type": "factual",
+        "difficulty": "hard"
+    },
+    {
+        "question": "Why are three categories of books unnamed?",
+        "answer": "Speaking their names aloud causes the books within to become aware of the speaker.",
+        "type": "causal",
+        "difficulty": "medium"
+    },
+    {
+        "question": "How do new books get classified upon arrival?",
+        "answer": "They arrive through the Donation Shaft, falling past seventeen classification spirits who assess danger level and direct each book to the appropriate floor.",
+        "type": "process",
+        "difficulty": "medium"
+    },
+    {
+        "question": "How many levels has Orveth sealed and how long has he managed the library?",
+        "answer": "He has personally sealed three levels that became too hazardous. He has managed the collection for fifty-two years.",
+        "type": "factual",
+        "difficulty": "medium"
+    },
+    {
+        "question": "What is special about Level Nine books?",
+        "answer": "They remember being read and may refuse to open for readers they dislike.",
+        "type": "factual",
+        "difficulty": "easy"
+    },
+    {
+        "question": "How many distinct categories does the classification system use?",
+        "answer": "Seventeen distinct categories, though three remain unnamed.",
+        "type": "factual",
+        "difficulty": "easy"
+    }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "question": "What is the purpose of generics in TypeScript as described in the text?",
+    "answer": "Generics in TypeScript provide a way to create reusable components that can work with a variety of data types without sacrificing type safety.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In the `getFirstElement` example, what type does TypeScript infer for `firstNumber` when called with `numberArray`?",
+    "answer": "TypeScript infers that the type of `firstNumber` is `number`.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How does the generic type parameter `<T>` in `getFirstElement<T>(items: T[]): T | undefined` determine the type it represents?",
+    "answer": "The generic type parameter `<T>` acts as a placeholder for any type that will be passed in when the function is called, and TypeScript infers `T` from the type of the array passed to the function.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "According to the text, how does using generics affect type safety when writing reusable components?",
+    "answer": "By using generics, developers can write flexible code that can adapt to different types while maintaining clear and predictable behavior and type safety.",
+    "type": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why does the `Stack<T>` class make it easier to implement algorithms that require a stack data structure, based on the description?",
+    "answer": "Because you can create a stack that can hold any type of elements, simplifying the implementation of algorithms that require a stack data structure without needing to specify a type each time it is used.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What are the stated benefits of leveraging generics in the `Stack` example for overall code quality and reliability?",
+    "answer": "By leveraging generics, you write less code while still maintaining the integrity of your type system in TypeScript, resulting in cleaner, more maintainable code that is easier to understand and less prone to runtime errors.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In the `getFirstElement` function, what does the function return if the input array is empty?",
+    "answer": "It returns `undefined`.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "According to the text, what type is inferred for `firstMixed` when calling `getFirstElement` with `mixedArray`?",
+    "answer": "The type is `(number | string | boolean)`.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What role does the generic type parameter `<T>` play in the `getFirstElement` function, as described in the text?",
+    "answer": "It acts as a placeholder for any type that will be passed in when the function is called.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How does the `Stack<T>` class store its elements, based on the provided implementation?",
+    "answer": "It stores its elements in a private array `items` of type `T[]`.",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why does the text say that generics can be constrained, and what is the intended benefit of such constraints?",
+    "answer": "Generics can be constrained to ensure that only certain types can be used, which enhances type safety and usability.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Based on the description, how do generics help the `Stack<T>` class remain versatile while still maintaining type integrity?",
+    "answer": "The `Stack` class can handle any data type by using a generic type parameter, allowing it to be reused for different types while still maintaining the integrity of the TypeScript type system.",
+    "type": "synthesis",
+    "difficulty": "hard"
+  }
+]

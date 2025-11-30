@@ -1,0 +1,74 @@
+[
+  {
+    "question": "In the context of this tutorial, what are decorators in Python?",
+    "answer": "Decorators in Python are higher-order functions that modify the behavior of other functions, operating on the principle that functions are first-class objects that can be passed around, returned from other functions, and assigned to variables just like any other data type.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is the purpose of using *args and **kwargs in a wrapper function within a decorator?",
+    "answer": "The wrapper function pattern typically uses *args and **kwargs to accept arbitrary positional and keyword arguments, allowing the decorator to work with any function signature.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What does writing @timer above a function definition do, according to the text?",
+    "answer": "When you write @timer above a function definition, Python is syntactic sugar for writing my_function = timer(my_function), meaning the decorator executes at function definition time and replaces the original function with the enhanced version.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why should a decorator’s wrapper function use functools.wraps(func)?",
+    "answer": "It should use functools.wraps(func) to preserve the original function's metadata like its name and docstring that would otherwise be lost when wrapping.",
+    "type": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How does a parametrized decorator like @repeat(times=3) work, based on the description?",
+    "answer": "Parametrized decorators themselves return decorator functions, so repeat is not the decorator itself but a factory function that takes parameters and generates the actual decorator, creating a three-level nesting of functions.",
+    "type": "process",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Why might you use a class-based decorator instead of a simple function-based decorator, according to the text?",
+    "answer": "Class-based decorators use the __call__ method to make a class instance callable like a function, which is useful when your decorator needs to maintain state across multiple invocations or provides additional methods beyond simple wrapping.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "According to the text, what does it mean that functions in Python are first-class objects?",
+    "answer": "It means they can be passed around, returned from other functions, and assigned to variables just like any other data type.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What role does the @ symbol syntax play in using decorators, as described in the text?",
+    "answer": "The @ symbol syntax makes the complex behavior of decorators elegantly readable by allowing you to place a decorator above a function definition instead of writing the equivalent function assignment manually.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Why does the text describe parametrized decorators as potentially \"mind-bending\"?",
+    "answer": "Because they create a three-level nesting of functions where a factory function takes parameters and generates the actual decorator.",
+    "type": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How does the wrapper function pattern allow a decorator to work with any function signature, according to the text?",
+    "answer": "By using *args and **kwargs to accept arbitrary positional and keyword arguments.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Based on the text, what is the consequence of decorators executing at function definition time for how they affect functions?",
+    "answer": "They replace the original function with the enhanced version at definition time, which is why decorators can fundamentally alter how functions behave without changing their source code.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "According to the description, why are decorators particularly useful for handling cross-cutting concerns in applications like web frameworks?",
+    "answer": "Because they transform cross-cutting concerns into reusable, composable function modifiers that keep business logic clean and focused.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  }
+]

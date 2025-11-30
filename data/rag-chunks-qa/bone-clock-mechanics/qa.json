@@ -1,0 +1,62 @@
+[
+    {
+        "question": "How long does a femur last in the clock's hour mechanism, and when will the current vertebrae need replacement?",
+        "answer": "A femur lasts approximately eleven years. The current vertebrae (from donors who died between 1687 and 1702) will need replacement within six years.",
+        "type": "factual",
+        "difficulty": "medium"
+    },
+    {
+        "question": "What specific requirement must donors meet for their vertebrae to be used in the minute hand?",
+        "answer": "They must have died at exactly midnight, as bones from midnight-deaths carry an intrinsic connection to the turning of days. The clock uses thirty-three such vertebrae.",
+        "type": "conditional",
+        "difficulty": "hard"
+    },
+    {
+        "question": "What caused the clock to gain the power to enforce time rather than merely track it?",
+        "answer": "In 1743, a gear made from the femur of a temporal mage locked into place, and the guild has been unable to remove it without risking catastrophic temporal collapse.",
+        "type": "causal",
+        "difficulty": "hard"
+    },
+    {
+        "question": "How does the clock respond to the city's emotional state, and what was the extreme example of this?",
+        "answer": "It runs faster during joy (gaining up to seven minutes per day during festivals) and slower during mourning. During the great plague of 1891, it stopped for sixteen days, trapping citizens in a single endless frozen moment.",
+        "type": "inference",
+        "difficulty": "hard"
+    },
+    {
+        "question": "What sacrifice did Mechanic Aldris make, and how long had she served the clock?",
+        "answer": "She sacrificed her own bones to restart the clock after the 1891 plague stoppage, adding herself to the clock after sixty-two years of service.",
+        "type": "factual",
+        "difficulty": "medium"
+    },
+    {
+        "question": "Describe the skull at the clock's central hub and its origin.",
+        "answer": "It's the skull of Horologist Maevin, the original designer, modified with seventeen additional eye sockets each housing a different gemstone for tracking celestial movements. He volunteered his head while still alive.",
+        "type": "factual",
+        "difficulty": "medium"
+    },
+    {
+        "question": "What is required for calibration, and how often does it occur?",
+        "answer": "Calibration occurs every ninety-one days and requires the blood of someone born during a leap year, applied to the central hub skull.",
+        "type": "process",
+        "difficulty": "medium"
+    },
+    {
+        "question": "What modification did Master Mechanic Verreth make to herself and why?",
+        "answer": "At age forty, she replaced her own left hand with a bone-gear assembly to better feel the clock's rhythms. She has served the clock for thirty-eight years.",
+        "type": "factual",
+        "difficulty": "medium"
+    },
+    {
+        "question": "How tall is the clock and what is it constructed from?",
+        "answer": "The clock stands nineteen meters tall and is constructed entirely from the bones of volunteers who willed their remains to the Timekeepers' Guild.",
+        "type": "factual",
+        "difficulty": "easy"
+    },
+    {
+        "question": "Who discovered the clock's emotional responsiveness and when?",
+        "answer": "Apprentice Jorun discovered last autumn that the clock has developed preferences and responds to the city's emotional state.",
+        "type": "factual",
+        "difficulty": "easy"
+    }
+]

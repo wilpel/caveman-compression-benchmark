@@ -1,0 +1,74 @@
+[
+  {
+    "question": "What feature introduced in C++11 is the main topic of the provided content?",
+    "answer": "The main topic is move semantics, a feature introduced in C++11.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In the example code, what does the `DynamicArray` class manage?",
+    "answer": "In the example, the `DynamicArray` class manages a dynamic array of integers.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How does the move constructor of `DynamicArray` leave the moved-from object in a valid state?",
+    "answer": "The move constructor sets `other.size` to 0 and `other.data` to `nullptr`, leaving the moved-from object in a safe but empty state.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What happens to the internal pointer `data` when `std::move(arr1)` is used to initialize `arr2`?",
+    "answer": "The internal pointer `data` of `arr1` is transferred to `arr2`.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why can move semantics lead to performance improvements according to the text?",
+    "answer": "Move semantics can lead to performance improvements because resources are \"moved\" rather than copied, preventing unnecessary deep copying, especially with temporary objects or large data structures.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Based on the content, why are move semantics particularly useful when returning a large vector from a function?",
+    "answer": "They are useful because move semantics enables the vector's data to be moved rather than copied, significantly reducing overhead and improving efficiency.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which header is included in the example specifically to use `std::move`?",
+    "answer": "The example includes the `<utility>` header specifically for `std::move`.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In the example, what message is printed when a `DynamicArray` object is constructed with a given size?",
+    "answer": "It prints: \"Constructing array of size \" followed by the size.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "According to the text, in what situations can move semantics lead to significant performance improvements?",
+    "answer": "Move semantics can lead to significant performance improvements in contexts involving temporary objects or large data structures.",
+    "type": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What does the move constructor of `DynamicArray` do to the `other` object’s `size` and `data` members after transferring ownership?",
+    "answer": "It sets `other.size` to 0 and `other.data` to `nullptr`.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How does the move constructor of `DynamicArray` obtain the resource it will manage from the `other` object?",
+    "answer": "In the move constructor’s member initializer list, it initializes `data` with `other.data`, thereby transferring the internal pointer from `other` to the new object.",
+    "type": "process",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Based on the content, why is leaving the moved-from `DynamicArray` object in a safe but empty state important?",
+    "answer": "Leaving the moved-from object in a safe but empty state is important because it keeps the object valid while preventing unnecessary deep copying of the array, which contributes to performance gains.",
+    "type": "consequence",
+    "difficulty": "hard"
+  }
+]

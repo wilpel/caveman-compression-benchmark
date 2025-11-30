@@ -1,0 +1,20 @@
+{
+  "primary_category": "documentation",
+  "tags": [
+    "API",
+    "authentication",
+    "authorization",
+    "API keys",
+    "HTTP headers",
+    "curl",
+    "OpenAI"
+  ],
+  "domain": "cs",
+  "content_type": "documentation",
+  "technical_level": "intermediate",
+  "estimated_reading_time_minutes": 1,
+  "word_count": 180,
+  "filename": "technical-docs.txt",
+  "topic": "technical-docs",
+  "content_length_chars": 4517
+}

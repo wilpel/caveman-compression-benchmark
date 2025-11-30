@@ -1,0 +1,74 @@
+[
+  {
+    "question": "How are packages physically contained when sent through the Mycelial Courier Service?",
+    "answer": "Packages are sealed in chitin capsules about the size of a fist.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What determines the destination of a capsule in the mycelial network?",
+    "answer": "The destination is encoded by scent: capsules are rubbed with a blend of oils that certain hyphae strains follow.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How does the service adjust operations during dry days?",
+    "answer": "During dry days the network slows, goes into maintenance mode, and shunts capsules to staging hollows lined with ice blocks.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What do dispatchers do to monitor and communicate backlog status?",
+    "answer": "Dispatchers check vents for the smell of cedar—the scent for the central depot—and use whistle patterns to signal backlog status to street-level runners.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why do customers return clean spores in paper envelopes?",
+    "answer": "Customers return clean spores so the service can use these spores to refresh aging strands.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What happens when two scent paths cross in the mycelial network, and how is this resolved?",
+    "answer": "When two scent paths cross, the node can stall and fuse with the fungal mat, requiring a cut-out at a 'hyphae clinic' where surgeons slice out the stalled capsules with sterilized obsidian blades.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Where does the Mycelial Courier Service operate its fungal delivery network within the city of Lume?",
+    "answer": "It operates through a network of engineered fungi that knit together cellars beneath the city of Lume.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What are customers given as compensation when a stalled capsule is surgically removed and salvaged?",
+    "answer": "They receive the resealed capsule along with a note of apology and a small jar of mushroom jerky.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How is a capsule turned into a moving node within the mycelial network?",
+    "answer": "Couriers place the capsule into a feed slot, where a growth pulse thickens the mycelium around it, turning it into a moving node.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What role do specific oil scents play in routing packages through the mycelial network?",
+    "answer": "The destination is encoded by scent: capsules are rubbed with a blend of oils that certain hyphae strains follow, effectively routing the package like a scent-weighted algorithm.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why does higher humidity lead to faster deliveries in the mycelial network?",
+    "answer": "Moist nights create more branching paths, which lowers congestion and speeds up deliveries.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is the relationship between the Spore Miles loyalty program and delivery speed in the network?",
+    "answer": "Spore Miles rewards frequent senders with faster oils that the network prioritizes, resulting in quicker deliveries for those customers.",
+    "type": "consequence",
+    "difficulty": "hard"
+  }
+]

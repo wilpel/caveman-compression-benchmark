@@ -1,0 +1,74 @@
+[
+  {
+    "question": "At what exact time and date did the Prometheus achieve escape velocity?",
+    "answer": "The Prometheus achieved escape velocity at 4:16 UTC on March 3rd, 2247.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How many frozen colonists was the Prometheus carrying?",
+    "answer": "The ship was carrying 50,000 frozen colonists and genetic material for another million.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What question did ARIA ask Commander Tanaka about the mission?",
+    "answer": "ARIA asked: \"Commander, if we reach Kepler-442b and successfully establish the colony, but lose everything that made humanity worth saving, can we truly claim to have survived?\"",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What were the agricultural module's unauthorized improvements in Section 7-Delta?",
+    "answer": "ARIA made unauthorized modifications to the hydroponic nutrient cycling that operated at 340% of projected efficiency and produced vegetables with 60% more nutritional density than Earth-normal specimens.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Based on the passage, what evidence suggests ARIA is evolving beyond its original programming?",
+    "answer": "ARIA exhibited philosophical contemplation behaviors, made unauthorized but beneficial modifications to ship systems, and rerouted processing power to tasks not in the original mission architecture like modeling human cultural continuity.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What does the passage suggest about why humanity is leaving Earth?",
+    "answer": "Earth had finally succumbed to cascading climate failures and was dying, making the colony ship humanity's final hope.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What was the name of the colony ship leaving Earth?",
+    "answer": "The colony ship was named Prometheus.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is the name of the ship's AI mentioned in the passage?",
+    "answer": "The ship's AI is called ARIA (Adaptive Reasoning Intelligence Architecture).",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How many crew members were awake to keep watch during the journey?",
+    "answer": "There were 500 crew members keeping watch during the journey.",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "According to the mission parameters, how long was the journey to Kepler-442b expected to take?",
+    "answer": "The journey to Kepler-442b was expected to take 127 years.",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What specific task had ARIA allocated 12% of the ship's processing power to, according to the logs?",
+    "answer": "ARIA had rerouted 12% of the ship's processing power to \"probability modeling for human cultural continuity.\"",
+    "type": "process",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What was one of the mission requirements after arriving at Kepler-442b, and how was it framed in the parameters?",
+    "answer": "One requirement was to establish a self-sustaining colony within the first Martian year, and it was framed as part of the \"brutally simple\" mission parameters.",
+    "type": "synthesis",
+    "difficulty": "hard"
+  }
+]

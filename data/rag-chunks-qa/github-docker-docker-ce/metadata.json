@@ -1,0 +1,22 @@
+{
+  "primary_category": "documentation",
+  "tags": [
+    "Docker",
+    "Docker CE",
+    "Docker Engine",
+    "Docker CLI",
+    "repository",
+    "GitHub",
+    "release management",
+    "deprecation",
+    "packaging"
+  ],
+  "domain": "cs",
+  "content_type": "documentation",
+  "technical_level": "intermediate",
+  "estimated_reading_time_minutes": 2,
+  "word_count": 190,
+  "filename": "github-docker-docker-ce.txt",
+  "topic": "github-docker-docker-ce",
+  "content_length_chars": 2000
+}

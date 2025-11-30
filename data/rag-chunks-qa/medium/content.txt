@@ -1,0 +1,93 @@
+The Problem: LLMs Waste Context on Language, Not Meaning
+Large Language Models (LLMs) like GPT, Claude, and Gemini can hold breathtaking amounts of information — but they waste most of it on style, not substance.
+
+When we prompt an LLM, we fill the context window with redundant linguistic material: articles, connectives, and filler phrases that make text readable to humans but predictable to machines. Every “the”, “in order to”, or “therefore” burns tokens the model didn’t need in the first place.
+
+Think about it: when you tell someone “I’m going to the store because we need milk,” the word “because” doesn’t add information — it just makes the relationship explicit. An LLM already understands causal relationships from sequence alone. The word is linguistic decoration, not semantic content.
+
+In short: we’re paying for words the model already knows.
+
+Example:
+
+Original (24 tokens):
+In order to optimize the database query performance, we should
+consider implementing an index on the most frequently accessed columns.
+
+Caveman (16 tokens):
+Need fast queries. Check which columns used most. Add index to those columns.
+
+That’s a 33% token reduction, with no semantic loss.
+
+The LLM can easily reconstruct full grammar because that’s what it was trained to do. What matters — and what must be preserved — are the facts.
+
+The Hidden Cost of Verbosity
+Let’s quantify what this means in practice. If you’re using a model with a 128K token context window:
+
+At normal verbosity: ~80,000 tokens of actual semantic content
+With Caveman Compression: ~120,000 tokens of semantic content
+That’s 50% more information in the same space. Or, looked at another way: you could handle the same workload with a smaller, cheaper model.
+
+For enterprises processing millions of API calls daily, this translates to real cost savings but the benefits go beyond cost. More context means better reasoning, fewer chunking problems, and the ability to tackle more complex tasks in a single pass.
+Caveman Compression is a lossless semantic compression method for LLM contexts. It removes predictable grammar while preserving the unpredictable, factual content that defines meaning.
+
+In other words, Caveman is how an AI would write if it didn’t have to impress anyone.
+
+The principle is simple:
+
+LLMs can predict grammar but not invent facts.
+
+So we cut what they can predict, and keep what they can’t.
+
+The Core Insight
+Modern LLMs are trained on trillions of tokens. They’ve seen virtually every grammatical pattern, every common phrase structure, every transition word in existence. When you write “however” or “in addition,” you’re not telling the model anything new — you’re just following human writing conventions.
+
+But when you write “Stockholm” or “42%” or “PostgreSQL,” you’re providing specific, unpredictable information. The model can’t guess your database choice or your company’s location. These are the irreducible facts that matter.
+
+Caveman Compression exploits this asymmetry. It’s designed around a fundamental question: What would this sentence look like if we removed everything the model could reconstruct on its own?
+
+Compressed:
+Company medium-large. Location Stockholm. Team size 40.
+
+Decompressed:
+The company is medium to large-sized, located in Stockholm, with approximately 40 team members.
+
+The decompressed version restores grammar naturally — because the facts were preserved. The model does not hallucinate new ones; it only rehydrates the existing information.
+
+The Philosophy: Writing for the Model, Not for the Human
+We’ve been training models to read and write like us — verbose, nuanced, human. But machines don’t need that. They need structured meaning density.
+
+A Paradigm Shift in Prompting
+For years, prompt engineering has focused on how to communicate with AI in natural language. We’ve developed elaborate techniques: few-shot examples, chain-of-thought prompting, role-playing scenarios. All of these work within the paradigm of human-style language.
+
+Caveman Compression represents a shift in how we think about prompting: Instead of “how to say it nicely,” we focus on “how to say it efficiently.”
+
+This isn’t about making prompts harder to read for humans — it’s about recognizing that AI-to-AI communication (or human-to-AI when efficiency matters) doesn’t need the same linguistic overhead as human-to-human communication.
+
+Think of it like this: when developers write code, they don’t use natural language. They use programming languages optimized for expressing logic clearly and efficiently. Caveman is similar — it’s a semi-formal language optimized for semantic clarity and token efficiency.
+
+The Language Spectrum
+Natural language exists on a spectrum:
+
+Literary prose: Optimized for beauty, emotion, artistry
+Conversational speech: Optimized for social bonding, mutual understanding
+Technical writing: Optimized for precision and completeness
+Telegraphic communication: Optimized for speed (think: text messages)
+Caveman Compression: Optimized for semantic density and machine interpretation
+Formal logic: Optimized for mathematical proof
+Caveman sits between telegraphic communication and formal logic. It’s readable enough for humans to audit and understand, but structured enough for machines to process efficiently.
+
+In a way, Caveman is a language designed for LLM cognition — halfway between natural language and logic notation. It’s readable enough for humans, but optimized for semantic preservation and token economy.
+
+Use Cases: Where Caveman Shines
+RAG (Retrieval-Augmented Generation)
+Compress your document chunks before embedding. Store dense semantic content in your vector database.
+
+The agent doesn’t need to decompress — LLMs understand Caveman natively.
+
+Example: Documentation Compression
+
+Original (97 tokens):
+The PostgreSQL database connection can be configured using environment variables. You need to set POSTGRES_HOST to specify the hostname, POSTGRES_PORT for the port number (typically 5432), POSTGRES_USER for the username, and POSTGRES_PASSWORD for the password. Additionally, you should configure connection pooling using POSTGRES_POOL_SIZE to prevent running out of connections under high load. The default pool size is 10, but for production environments, we recommend increasing this to at least 20.
+
+Caveman (71 tokens):
+PostgreSQL connection uses environment variables. Set POSTGRES_HOST for hostname. Set POSTGRES_PORT for port. Default port 5432. Set POSTGRES_USER for username. Set POSTGRES_PASSWORD for password. Configure connection pooling via POSTGRES_POOL_SIZE. Prevents connection exhaustion under high load. Default pool size 10. Production recommended 20 minimum.

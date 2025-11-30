@@ -1,0 +1,74 @@
+[
+  {
+    "question": "What provides up to 90% of a coral's energy in the reef ecosystem?",
+    "answer": "Zooxanthellae algae living within the coral tissues provide up to 90% of the coral's energy through photosynthesis.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What material do corals secrete to build the reef structure?",
+    "answer": "Corals secrete calcium carbonate exoskeletons to build the reef structure.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How do parrotfish contribute to the formation of tropical beach sand according to the text?",
+    "answer": "Parrotfish constantly scrape the reef with their fused teeth, then digest and excrete coral skeleton fragments, producing the fine white sand that makes tropical beaches.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What happens at cleaning stations on the reef, and why do larger fish visit them?",
+    "answer": "At cleaning stations, cleaner wrasses and shrimp remove parasites and dead skin from larger fish, and larger fish visit regularly to receive this cleaning service.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Based on the text, why does overfishing herbivorous fish threaten coral recruits?",
+    "answer": "Overfishing herbivorous fish allows algae overgrowth, and this algae can smother coral recruits.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What are two different ways that changing ocean conditions described in the text make it harder for corals to maintain healthy reefs?",
+    "answer": "Ocean acidification from dissolved CO2 makes it harder for corals to build their skeletons, and warming waters cause bleaching and allow coral diseases to spread more rapidly.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What comparison does the text use to describe the biodiversity of coral reefs relative to their small area on the ocean floor?",
+    "answer": "The text says their biodiversity rivals rainforests even though they occupy less than 1% of the ocean floor.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "According to the text, what proportion of marine species are supported by coral reef ecosystems?",
+    "answer": "Coral reef ecosystems support over 25% of all marine species.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How do coral polyps and zooxanthellae algae interact to form the foundation of the reef ecosystem?",
+    "answer": "Coral polyps live in symbiotic partnership with zooxanthellae algae that reside within their tissues and produce up to 90% of the coral’s energy through photosynthesis, forming the foundation for the reef’s biodiversity.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How does the three-dimensional architecture of the reef contribute to the lives of different species, according to the text?",
+    "answer": "The complex three-dimensional architecture creates countless niches where species find shelter, breeding grounds, and hunting territories.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why does the text describe cleaning stations as 'micro-economies' within the reef ecosystem?",
+    "answer": "They are described as micro-economies because cleaner wrasses and shrimp establish territories and advertise their services, while larger fish regularly visit to have parasites and dead skin removed in a mutualistic relationship.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What sequence of events does the text describe when coral bleaching is prolonged, and what visible change marks this process?",
+    "answer": "Stress causes corals to expel their zooxanthellae, leaving the white calcium carbonate skeleton visible through their translucent tissues and depriving them of their primary energy source; if this bleaching is extended, it leads to starvation and death, resulting in a graveyard reef of algae-covered skeletons.",
+    "type": "consequence",
+    "difficulty": "hard"
+  }
+]

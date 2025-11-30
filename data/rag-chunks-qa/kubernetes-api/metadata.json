@@ -1,0 +1,19 @@
+{
+  "primary_category": "documentation",
+  "tags": [
+    "kubernetes",
+    "openapi",
+    "api-specification",
+    "vendor-extensions",
+    "kubernetes-resources",
+    "swagger"
+  ],
+  "domain": "cs",
+  "content_type": "documentation",
+  "technical_level": "advanced",
+  "estimated_reading_time_minutes": 2,
+  "word_count": 220,
+  "filename": "kubernetes-api.txt",
+  "topic": "kubernetes-api",
+  "content_length_chars": 1707
+}

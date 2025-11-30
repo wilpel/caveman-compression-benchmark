@@ -1,0 +1,22 @@
+{
+  "primary_category": "academic",
+  "tags": [
+    "neuroscience",
+    "music",
+    "fMRI",
+    "emotion",
+    "reward-system",
+    "predictive-processing",
+    "individual-differences",
+    "personality",
+    "musical-training"
+  ],
+  "domain": "neuroscience",
+  "content_type": "research",
+  "technical_level": "advanced",
+  "estimated_reading_time_minutes": 1,
+  "word_count": 150,
+  "filename": "academic-abstract.txt",
+  "topic": "academic-abstract",
+  "content_length_chars": 1408
+}

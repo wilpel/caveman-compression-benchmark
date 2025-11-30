@@ -1,0 +1,22 @@
+{
+  "primary_category": "technical",
+  "tags": [
+    "load balancing",
+    "networking",
+    "servers",
+    "round robin",
+    "least connections",
+    "ip hashing",
+    "dynamic load balancing",
+    "traffic distribution",
+    "system reliability"
+  ],
+  "domain": "cs",
+  "content_type": "article",
+  "technical_level": "intermediate",
+  "estimated_reading_time_minutes": 6,
+  "word_count": 1500,
+  "filename": "tech-load-balancing-strategies.txt",
+  "topic": "tech-load-balancing-strategies",
+  "content_length_chars": 5622
+}

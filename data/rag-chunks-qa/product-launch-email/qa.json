@@ -1,0 +1,74 @@
+[
+  {
+    "question": "When does TaskFlow 3.0 launch?",
+    "answer": "TaskFlow 3.0 launches next Tuesday.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How many users participated in the beta testing of TaskFlow 3.0?",
+    "answer": "Over 2,000 users participated in the beta testing.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What does the new AI-powered dependency mapper do to help teams?",
+    "answer": "The new AI-powered dependency mapper automatically identifies task relationships and potential bottlenecks by analyzing your team's work patterns, communication patterns, and historical project data to suggest optimal task sequences.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How has the notification system been improved in TaskFlow 3.0?",
+    "answer": "The notification system has been rebuilt using a priority algorithm that learns which updates you actually care about, reducing notification noise by an average of 73% while ensuring you never miss critical deadlines.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why are existing customers receiving three months of the premium tier?",
+    "answer": "Existing customers will automatically receive three months of the premium tier as a thank you for their continued support.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What benefit does the two-way sync in the integration marketplace provide for users' data?",
+    "answer": "The two-way sync keeps data consistent across platforms without manual updates.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How long did the intensive development and beta testing for TaskFlow 3.0 take?",
+    "answer": "It took six months of intensive development and beta testing.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What types of patterns does the AI-powered dependency mapper analyze?",
+    "answer": "It analyzes your team's work patterns, communication patterns, and historical project data.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How does TaskFlow 3.0 help reduce notification noise while keeping users informed?",
+    "answer": "It uses a priority algorithm that learns which updates you actually care about, reducing notification noise by an average of 73% while ensuring you never miss critical deadlines.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What specific benefit do the new integration marketplace connections provide for data consistency?",
+    "answer": "The native connections include two-way sync that keeps your data consistent across platforms without manual updates.",
+    "type": "consequence",
+    "difficulty": "medium"
+  },
+  {
+    "question": "On what condition is the early access pricing of 40% off available, and to whom?",
+    "answer": "It is available to the first 500 companies who upgrade before launch day.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How does the AI-powered dependency mapper aim to improve collaboration on complex projects for distributed teams?",
+    "answer": "By automatically identifying task relationships and potential bottlenecks and suggesting optimal task sequences, it helps distributed teams collaborate more effectively on complex projects.",
+    "type": "synthesis",
+    "difficulty": "hard"
+  }
+]

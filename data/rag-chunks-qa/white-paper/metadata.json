@@ -1,0 +1,21 @@
+{
+  "primary_category": "academic",
+  "tags": [
+    "retrieval-augmented generation",
+    "RAG",
+    "information retrieval",
+    "logical reasoning",
+    "graph-based methods",
+    "LLM",
+    "natural language processing",
+    "multi-hop reasoning"
+  ],
+  "domain": "cs",
+  "content_type": "research",
+  "technical_level": "advanced",
+  "estimated_reading_time_minutes": 10,
+  "word_count": 2500,
+  "filename": "white-paper.txt",
+  "topic": "white-paper",
+  "content_length_chars": 9943
+}

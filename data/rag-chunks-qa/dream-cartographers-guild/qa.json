@@ -1,0 +1,74 @@
+[
+    {
+        "question": "What is the exact dosage of midnight lotus extract required for half-sleep, and what happens with incorrect amounts?",
+        "answer": "Exactly three drops mixed with honey from dark-kept hives. Four drops traps the cartographer in the dream being mapped. Two drops produces mere drowsiness, insufficient for accurate readings.",
+        "type": "conditional",
+        "difficulty": "hard"
+    },
+    {
+        "question": "Why does Thornside district require two mappers instead of one?",
+        "answer": "Because the district sits atop a buried temple where an old god of duality once slept, requiring one mapper for nightmares and one for pleasant dreams, working in opposition.",
+        "type": "causal",
+        "difficulty": "medium"
+    },
+    {
+        "question": "How was Mapper Callum rescued after being trapped in a dream, and how long was he lost?",
+        "answer": "He was lost for eleven weeks and was only retrieved when the merchant whose dream he was trapped in died of unrelated causes, causing the dream to collapse.",
+        "type": "factual",
+        "difficulty": "hard"
+    },
+    {
+        "question": "What are the three dream depths, their time ranges, and how they appear on maps?",
+        "answer": "Surface dreams (first two hours) appear as silver threads. Mid-dreams (hours two through five) manifest as copper channels. Deep dreams (beyond five hours) burn as gold rivers.",
+        "type": "factual",
+        "difficulty": "medium"
+    },
+    {
+        "question": "What happens if regular ink is used to trace deep dreams, and how many guild halls have been destroyed this way?",
+        "answer": "The map catches fire. Three guild halls have burned this way.",
+        "type": "conditional",
+        "difficulty": "medium"
+    },
+    {
+        "question": "After how many repetitions must a recurring dream be reported, and to whom?",
+        "answer": "Any dream that repeats more than seven times must be reported to the Council of Oneiromancers.",
+        "type": "factual",
+        "difficulty": "easy"
+    },
+    {
+        "question": "What was unique about the dream Mapper Thessaly discovered in Millbrook, and what did it represent?",
+        "answer": "It had repeated two hundred and thirty-one times across nineteen different dreamers. The Council determined it was a memory belonging to the city itself, dreaming of the river that flowed through Millbrook before it was diverted four centuries ago.",
+        "type": "synthesis",
+        "difficulty": "hard"
+    },
+    {
+        "question": "What are the two components of the cleansing ritual between dream mappings?",
+        "answer": "Burning juniper and speaking the names of both dreamers backward.",
+        "type": "factual",
+        "difficulty": "medium"
+    },
+    {
+        "question": "What is the contagion radius of hybrid dreams created by cross-contamination?",
+        "answer": "The contagious hybrid dreams spread to anyone who sleeps within fifty paces of either original dreamer.",
+        "type": "factual",
+        "difficulty": "medium"
+    },
+    {
+        "question": "Who caused the Yvenholm Plague of Shared Nightmares, and what specific error did they make?",
+        "answer": "Mapper Orvun caused it by skipping the cleansing ritual between mapping a butcher and a priest in 1723.",
+        "type": "factual",
+        "difficulty": "easy"
+    },
+    {
+        "question": "How many mappers work under Master Cartographer Essren, and how does the Thornside assignment affect this count?",
+        "answer": "Seven mappers total, each assigned to a different district. However, Thornside requires two of those seven to work together in opposition, meaning only six districts are covered if counting Thornside as one.",
+        "type": "inference",
+        "difficulty": "hard"
+    },
+    {
+        "question": "What special material is required to trace deep dreams, and when must it be harvested?",
+        "answer": "Special ink made from crushed morning-glory petals harvested before sunrise.",
+        "type": "factual",
+        "difficulty": "medium"
+    }
+]

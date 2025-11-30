@@ -1,0 +1,74 @@
+[
+  {
+    "question": "According to the document, where should someone new to Redis start?",
+    "answer": "Someone new to Redis should start with the sections “What is Redis” and “Getting Started.”",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What link does the document provide for detailed Redis documentation?",
+    "answer": "For detailed documentation, the document points to redis.io/docs.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which section should you jump to if you are ready to build Redis from source?",
+    "answer": "You should jump to the “Build Redis from Source” section.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "If you want to contribute to Redis, which resources does the document tell you to see?",
+    "answer": "The document says to see the “Code contributions” section and CONTRIBUTING.md.",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Based on the table of contents, which operating systems have specific subsections for building and running Redis with all data structures?",
+    "answer": "There are specific subsections for Ubuntu 20.04 (Focal), Ubuntu 22.04 (Jammy), Ubuntu 24.04 (Noble), and Debian 11 (Bullseye) / 12 (Bookworm).",
+    "type": "synthesis",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How does the document position itself for different types of users, such as beginners, contributors, and those building from source?",
+    "answer": "The document serves as both a quick start guide to Redis and a detailed resource for building it from source, directs new users to “What is Redis” and “Getting Started,” guides those ready to build to “Build Redis from Source,” and points potential contributors to the “Code contributions” section and CONTRIBUTING.md.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What two main purposes does this document serve with respect to Redis?",
+    "answer": "It serves as both a quick start guide to Redis and a detailed resource for building it from source.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which section should you navigate to for more detailed Redis documentation, according to the document?",
+    "answer": "You should navigate to redis.io/docs for detailed documentation.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is the suggested starting point in the document for someone who is new to Redis?",
+    "answer": "Someone new to Redis is advised to start with the sections “What is Redis” and “Getting Started.”",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "According to the table of contents, which section would you consult to learn about ways to use Redis through different tools or interfaces?",
+    "answer": "You would consult the “Getting started” section and its subsections: “Redis starter projects,” “Using Redis with client libraries,” “Using Redis with redis-cli,” and “Using Redis with Redis Insight.”",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Based on the table of contents, what topics are grouped under understanding Redis itself rather than using or building it?",
+    "answer": "The topics are “What is Redis?,” “Key use cases,” “Why choose Redis?,” and “What is Redis Open Source?”",
+    "type": "synthesis",
+    "difficulty": "hard"
+  },
+  {
+    "question": "From the structure of the table of contents, what can you infer about how the document balances conceptual information versus practical steps?",
+    "answer": "The document includes conceptual sections like “What is Redis?,” “Key use cases,” and “Why choose Redis?” alongside practical sections like “Getting started” and “Build Redis from source,” indicating it balances understanding Redis with learning how to use and build it.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  }
+]

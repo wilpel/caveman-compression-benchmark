@@ -1,0 +1,74 @@
+[
+  {
+    "question": "Where is the Sandstorm Data Center located relative to the Yaro desert?",
+    "answer": "It sits half-buried at the edge of the Yaro desert.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is the primary challenge for the Sandstorm Data Center?",
+    "answer": "Dust management is the primary challenge.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How do the fabric lungs indicate that they need to be replaced?",
+    "answer": "The fabric lungs inflate when clean and collapse as they clog, signaling that they need to be swapped.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What triggers a camelback shuttle launch for data redundancy?",
+    "answer": "Any drop in satellite link longer than three hours triggers a shuttle launch.",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why do engineers schedule heavy compute jobs during the windy season?",
+    "answer": "Because sandstorms cause 'storm-cooling,' where wind-driven sand cools the clay vaults, making it an ideal time for heavy compute jobs.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What consequence did the blackout of Year 19 have on the desert facility?",
+    "answer": "The incident cemented trust in the storm-cooling model and led to the expansion of the desert facility.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What material are the vault walls made of in which the server racks are housed?",
+    "answer": "The server racks are housed in clay vaults with porous walls.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How often do technicians replace the fabric lungs on the intake vents?",
+    "answer": "Technicians swap the fabric lungs every forty hours of operation.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What happens to the used fabric lungs after they are removed from the intake vents?",
+    "answer": "The used fabric lungs are sealed in resin for transport to the glassmakers’ guild, which repurposes the dust for silica bricks.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How do the kite turbines protect themselves when wind rises beyond safe limits?",
+    "answer": "When the wind rises beyond safe limits, the sand cogs lock, and the kite reels down into a trench, letting sand bury it temporarily until conditions improve.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What incentive do couriers receive for operating the camelback shuttles?",
+    "answer": "Couriers earn wind maps collected from the server logs, which predict storm timing for caravan routes.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How did the week-long storm during the blackout of Year 19 affect the operators’ behavior inside the data center?",
+    "answer": "During the blackout of Year 19, operators slept in the clay vaults, listening to sand scrape the walls like rain.",
+    "type": "consequence",
+    "difficulty": "hard"
+  }
+]

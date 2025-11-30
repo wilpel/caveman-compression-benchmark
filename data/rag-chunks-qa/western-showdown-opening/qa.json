@@ -1,0 +1,74 @@
+[
+  {
+    "question": "What was the exact date and time when Sheriff Ada Morgan faced the Dalton gang?",
+    "answer": "She faced them at high noon on August 12th, 1887.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How much money had the Dalton gang stolen from the Southern Pacific Railway?",
+    "answer": "They had robbed $47,000 in gold certificates.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What did Reverend Walsh say about why he stayed on the church steps?",
+    "answer": "He said \"Someone needs to bear witness to what happens when the law meets blood.\"",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What was Thomas Dalton's relationship to Sheriff Ada Morgan?",
+    "answer": "Thomas was Ada's brother-in-law, married to her sister Catherine for six years before he fell in with his cousins and their outlaw ways.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Based on the passage, what impossible dilemma does Ada face?",
+    "answer": "Ada must choose between upholding the law by arresting or killing the Daltons (including her brother-in-law Thomas) or honoring her sister's request to give Thomas a chance to surrender peacefully, balancing duty against family loyalty.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What does the passage suggest about the town's response to the confrontation?",
+    "answer": "Despite the town having grown to 1,247 residents from the silver strike, everyone except Doc Harrison and Reverend Walsh abandoned the street, suggesting the townspeople prioritize self-preservation over supporting their sheriff.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which town is Sheriff Ada Morgan standing in during the confrontation with the Dalton gang?",
+    "answer": "She is standing in the town of Redemption, Arizona.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How many members of the Dalton gang have bounties on their heads, according to the telegram?",
+    "answer": "All five members of the Dalton gang have bounties on their heads.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What specific preparations did Sheriff Ada Morgan make before the Daltons arrived in town?",
+    "answer": "She loaded her Winchester Model 1873 with seven rounds, checked her Colt Peacemaker twice, and positioned Deputy Miller on the roof of the saloon with a Sharps rifle.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why had wanted posters of the Dalton gang been plastered on every building in the territory for three days?",
+    "answer": "Because the Dalton gang had robbed the Southern Pacific Railway and killed two guards, and the authorities were actively seeking them.",
+    "type": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How did Sheriff Ada Morgan’s family connection to Thomas Dalton become a complication in her situation?",
+    "answer": "Thomas Dalton was her brother-in-law and her sister Catherine had written to Ada three weeks earlier, begging her to give Thomas a chance to surrender peacefully instead of facing death, which made Ada’s duty as sheriff conflict with her family ties.",
+    "type": "synthesis",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Based on the description of the street and the named characters, what does the scene suggest about who is willing to remain outside as the Daltons arrive?",
+    "answer": "The scene suggests that only Doc Harrison, ready with his medical bag, and Reverend Walsh, who insists on bearing witness, are willing to remain outside, while all other townspeople have cleared the street.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "question": "In the sonata form described, what are the three main sections and what is the basic role of each?",
+    "answer": "The three main sections are the exposition, which presents two contrasting themes in different keys; the development, which fragments and recombines those themes through various keys creating tension and drama; and the recapitulation, which returns both themes in the home key providing resolution and symmetry.",
+    "type": "process",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How does the text describe the emotional associations of major and minor keys?",
+    "answer": "Major keys convey stability, brightness, and resolution, while minor keys suggest darkness, tension, or melancholy.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "According to the text, how did Beethoven's approach to sonata form differ from Mozart's?",
+    "answer": "Mozart's approach emphasizes elegance and proportion, with perfectly balanced themes and development sections that feel like logical conversations, while Beethoven extended development sections to dwarf the exposition, introduced themes that seem to fight each other, and added codas that function almost as secondary development sections rather than polite closing gestures.",
+    "type": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What role does orchestration play in how a theme is perceived, according to the passage?",
+    "answer": "Orchestration transforms how we perceive identical melodies, so that a theme can sound ethereal and delicate on solo flute, pastoral on oboe, noble on French horn, or powerful when played in unison by the full string section, which is why great composers must also be masters of instrumentation.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How does the passage describe the relationship between performance nuances (like ritardando, accelerando, crescendo, and articulation) and the uniqueness of live performances?",
+    "answer": "The passage states that changes of tempo, volume, and articulation add expressive dimensions that notation can only approximate, which is why no two performances of the same piece are identical and why recordings can never fully replace live performance where performers make split-second interpretive decisions.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What progression in the symphony genre is outlined in the text, from Haydn to Mahler, and what larger transformation of the genre does this illustrate?",
+    "answer": "The text describes the symphony evolving from Haydn's compact three-movement works through Beethoven's expanded four-movement architecture to Mahler's massive symphonies requiring 100+ musicians and lasting over 90 minutes, incorporating voices, choirs, and philosophical programs, thereby transforming the genre from aristocratic entertainment into a profound statement about human experience.",
+    "type": "synthesis",
+    "difficulty": "hard"
+  },
+  {
+    "question": "According to the passage, how does Beethoven treat codas in comparison to traditional 'polite closing gestures'?",
+    "answer": "The passage says that Beethoven adds codas that become almost secondary development sections rather than polite closing gestures.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is one way the passage says composers manipulate the usual emotional associations of major and minor keys?",
+    "answer": "The passage says composers manipulate these associations by borrowing chords from parallel keys.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How does the passage describe the difference in character when the same theme is played by solo flute versus full string section?",
+    "answer": "The passage states that a theme presented by solo flute has an ethereal, delicate quality, while it becomes powerful when the full string section plays in unison.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "According to the text, what dual role does each note play in Bach's fugues?",
+    "answer": "The passage says that every note serves both a melodic function within its line and a harmonic function within the vertical sonority.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Based on the passage, why can diminished seventh chords act as 'dramatic wildcards' in harmonic progressions?",
+    "answer": "They are described as dramatic wildcards because they can resolve in multiple directions.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "According to the passage, how did Romantic composers transform both orchestral forces and the emotional scope of music compared to the Classical period?",
+    "answer": "The passage says Romantic composers wrote music of unprecedented emotional intensity and expanded orchestras to include dozens of new instruments, moving beyond the Classical period's emphasis on clarity, balanced phrases, and transparent textures.",
+    "type": "synthesis",
+    "difficulty": "hard"
+  }
+]

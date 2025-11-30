@@ -1,0 +1,74 @@
+[
+  {
+    "question": "What is the purpose of the bloom phase in the pour-over coffee method?",
+    "answer": "The bloom phase is used to release trapped carbon dioxide gases from the coffee grounds.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is the ideal water temperature range mentioned for brewing pour-over coffee?",
+    "answer": "The ideal water temperature range is 195–205°F.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In what sequence are flavor compounds extracted from the coffee grounds during brewing?",
+    "answer": "First the lighter acids and floral notes, then the sugars and body compounds, and finally the heavier bitter molecules if extraction continues too long.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How should water be poured during the pour-over method to maintain even extraction?",
+    "answer": "Water should be poured in slow, circular motions to maintain an even extraction across all the grounds while controlling the flow rate.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why is the 195–205°F water temperature considered ideal for extraction in the pour-over method?",
+    "answer": "It creates enough energy to break molecular bonds and dissolve flavor compounds without scorching the grounds or extracting harsh tannins that create astringency.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What flavor balance does the optimal three to four minute brew time aim to achieve in the final cup?",
+    "answer": "It aims to capture the bright, complex flavors from the early extraction phase and the sweet, full body from the middle phase while stopping before the bitter compounds dominate, creating a clean cup that expresses the bean's true character.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "During the bloom phase of the pour-over method, how much water should be used relative to the weight of the coffee grounds?",
+    "answer": "You should pour twice the weight of water as coffee grounds.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is the total brew time mentioned for achieving optimal flavor balance in pour-over coffee?",
+    "answer": "The total brew time should be three to four minutes.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What happens to the coffee grounds during the bloom phase when hot water is first poured on them?",
+    "answer": "The bloom phase releases trapped carbon dioxide gases from the coffee grounds.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How does pouring water in slow, circular motions affect extraction during the pour-over process?",
+    "answer": "Pouring in slow, circular motions maintains an even extraction across all the grounds while controlling the flow rate.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "According to the text, what happens if extraction continues too long during pour-over brewing?",
+    "answer": "If extraction continues too long, the heavier bitter molecules are extracted.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How does stopping the pour-over extraction before the bitter compounds dominate affect the final cup of coffee?",
+    "answer": "It creates a clean cup that captures bright, complex flavors and a sweet, full body while expressing the bean's true character.",
+    "type": "consequence",
+    "difficulty": "hard"
+  }
+]

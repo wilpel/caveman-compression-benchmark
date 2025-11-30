@@ -1,0 +1,74 @@
+[
+  {
+    "question": "What is the actively maintained repository for the latest version of Vue?",
+    "answer": "The actively maintained repository for the latest version of Vue is vuejs/core.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "When did Vue 2 reach End of Life?",
+    "answer": "Vue 2 reached End of Life on December 31st, 2023.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "If you are starting a new project, which version of Vue should you use according to the text?",
+    "answer": "If you are starting a new project, you should start with the latest version of Vue (3.x).",
+    "type": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Despite reaching End of Life, where is Vue 2 still available?",
+    "answer": "Vue 2 is still available on all existing distribution channels, including CDNs, package managers, and GitHub.",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why might a current Vue 2 user consult the v3 migration guide mentioned in the text?",
+    "answer": "They might consult the v3 migration guide because current Vue 2 users are strongly recommended to upgrade.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What option does the text suggest for users who must stay on Vue 2 but have compliance or security requirements about unmaintained software?",
+    "answer": "The text suggests checking out Vue 2 NES for users who must stay on Vue 2 but have compliance or security requirements about unmaintained software.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What does the text say about the activity status of the Vue 2 repository?",
+    "answer": "It says that you are looking at the now inactive repository for Vue 2.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "According to the text, what is the recommended Vue version for starting a new project?",
+    "answer": "The text recommends starting with the latest version of Vue (3.x).",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What does the text say about whether Vue 2 still receives new features, updates, or fixes?",
+    "answer": "It says that Vue 2 no longer receives new features, updates, or fixes.",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How does the text describe the availability of Vue 2 after reaching End of Life?",
+    "answer": "It states that Vue 2 is still available on all existing distribution channels, including CDNs, package managers, and GitHub.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why does the text mention Vue 2 NES for some users?",
+    "answer": "It mentions Vue 2 NES for users who have to stay on Vue 2 but also have compliance or security requirements about unmaintained software.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What does the text acknowledge about current Vue 2 users in relation to upgrading?",
+    "answer": "The text acknowledges that not all current Vue 2 users have the bandwidth or incentive to upgrade.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  }
+]

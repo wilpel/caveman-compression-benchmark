@@ -1,0 +1,74 @@
+[
+  {
+    "question": "What physical medium does the Whispergraph protocol use to carry messages across the basalt cliffs?",
+    "answer": "It uses paired copper wires embedded in cliff seams to carry messages as pressure waves.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How do receivers decode Whispergraph messages?",
+    "answer": "Receivers decode the sequence by feeling vibrations through a glove lined with owl feathers.",
+    "type": "process",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How is the sender of a Whispergraph message identified at the beginning of each message?",
+    "answer": "Each message begins with a signature chord, a triad defined by spacing between wire plucks: long gap, short gap, silence, which identifies the sender.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What maintenance do the archivists perform on the wires during the low wind festival?",
+    "answer": "During the low wind festival, teams rappel down the cliff to reapply resin and retension the wires.",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why do Whispergraph messages rarely exceed thirty words?",
+    "answer": "Messages rarely exceed thirty words because the cliff amplifies echoes, which muddles long sequences.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What happens when an unrecognized signature chord is received on the Whispergraph?",
+    "answer": "The receiving station sends a \"stonefall\" warning of five rapid plucks, telling all stations to pause transmission and verify identities face-to-face at the cliff base.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What material are the plectrums made of in the Whispergraph messaging protocol?",
+    "answer": "The plectrums are made of bone.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is used to line the gloves that receivers wear to feel Whispergraph vibrations?",
+    "answer": "The gloves are lined with owl feathers.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How is the signature chord that begins each Whispergraph message structurally defined?",
+    "answer": "It is a triad defined by spacing between wire plucks: long gap, short gap, silence.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What specific maintenance actions are taken on the wires during the low wind festival?",
+    "answer": "During the low wind festival, teams rappel down the cliff to reapply resin and retension the wires.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why do the archivists coat the Whispergraph wires with resin harvested from cliff moss?",
+    "answer": "They coat the wires with resin to reduce noise by damping ambient tremors caused by nesting gulls and wind.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What happens to Whispergraph wire pairs after five years of use, and where are their replacements kept?",
+    "answer": "Each wire pair is retired after five years and replaced by spares stored in waxed crates in the lighthouse cellar.",
+    "type": "consequence",
+    "difficulty": "hard"
+  }
+]

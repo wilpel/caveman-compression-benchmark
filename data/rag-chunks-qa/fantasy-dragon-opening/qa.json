@@ -1,0 +1,74 @@
+[
+  {
+    "question": "How old was Therandax the Undying when she died?",
+    "answer": "Therandax was 1,847 years old.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How many books were in Therandax's hoard?",
+    "answer": "The hoard contained 3,476 books meticulously preserved through magic.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What did the final journal entry say about treasure?",
+    "answer": "The final entry read: \"treasure means nothing without someone to treasure it for.\"",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What did the obsidian statues in the sculpture garden represent?",
+    "answer": "The forty-seven obsidian statues depicted different humans who were not victims but friends that the dragon had loved over the centuries, immortalized because dragons remember everything but have no one to share memories with.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Based on the passage, what was the true cause of Therandax's death?",
+    "answer": "Therandax died from a combination of loneliness and starvation caused by ecological collapse, as the mountain goats she hunted dwindled to nothing.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What does the passage suggest about Therandax's true nature despite her fearsome reputation?",
+    "answer": "Despite being called \"the Undying\" and having a legendary hoard, Therandax was actually a scholar and someone capable of deep love and friendship, who treasured books and memories of loved ones over gold and jewels.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "On what kind of morning and in which season did the last dragon of the Crimson Peaks die?",
+    "answer": "She died on a Thursday morning in autumn when the leaves were turning copper and gold.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What was surprising about the nature of Therandax's legendary hoard according to the valley folk?",
+    "answer": "Her hoard, which was legendary among the valley folk, turned out to contain not gold or jewels but a collection of 3,476 books.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What made the title 'the Undying' grimly ironic for Therandax?",
+    "answer": "It was ironic because, despite being called 'the Undying,' she ultimately died.",
+    "type": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why were the obsidian statues in Therandax's lair particularly puzzling to the expedition team?",
+    "answer": "They were puzzling because the statues were intricate depictions of different humans in remarkable detail, and the team initially did not know who or what they represented.",
+    "type": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "question": "According to the journal, why did Therandax create obsidian statues of the humans she had known?",
+    "answer": "The journal revealed that the statues were people she had loved over the centuries, immortalized because dragons remember everything but have no one to share the memories with.",
+    "type": "process",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What contrast does Therandax draw between human achievements and what they have failed to learn in her final journal entry?",
+    "answer": "She notes that humanity has learned to fly without wings, speak across continents without magic, and cure plagues that once devastated kingdoms, yet they still have not learned that treasure means nothing without someone to treasure it for.",
+    "type": "synthesis",
+    "difficulty": "hard"
+  }
+]

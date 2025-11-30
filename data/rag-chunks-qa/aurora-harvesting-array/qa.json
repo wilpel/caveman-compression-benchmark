@@ -1,0 +1,74 @@
+[
+  {
+    "question": "What powers the nearby research cabins and the remote beacon library?",
+    "answer": "The Aurora Harvesting Array powers the nearby research cabins and a remote beacon library.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How long is the Aurora Harvesting Array, and where is it located?",
+    "answer": "It spans four kilometers across the Nunatai Ridge.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How do engineers maintain the desired angle of the sails relative to the solar wind?",
+    "answer": "Engineers rotate the sails every fifteen hours using hand cranks connected to planetary gears, aiming to maintain a forty-two degree offset to the solar wind’s predicted angle.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why does dust accumulation matter for the energy capture process?",
+    "answer": "Dust accumulation matters because it introduces noise into stored signals, affecting the purity of the captured charge.",
+    "type": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In what way is energy capture treated like a fishery at the Aurora Harvesting Array?",
+    "answer": "Energy capture is treated as a fishery because each storm is scored for catch quality, based on the amplitude, duration, and purity of the captured charge.",
+    "type": "synthesis",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What lasting consequence did the Red Curtain Event have on the Nunatai Ridge?",
+    "answer": "During the Red Curtain Event, engineers bled energy through ice trenches, and the melted channels remain visible from the air as a permanent scar on the ridge.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What physical structures anchor the Aurora Harvesting Array’s copper sails in place?",
+    "answer": "Each sail is anchored to basalt fins drilled into permafrost.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How are the adjustment records for the sails preserved over time?",
+    "answer": "Crews log the adjustments in grease pencil on aluminum tags clipped to the mast heads, and these tags are archived monthly in a crate known as the \"sky ledger.\"",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How often are the sails rotated, and what mechanism is used to rotate them?",
+    "answer": "Engineers rotate the sails every fifteen hours using hand cranks connected to planetary gears.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Under what specific condition do volunteers brush the sails with antistatic birch brooms?",
+    "answer": "Volunteers brush the sails with antistatic birch brooms at dusk whenever the auroral forecast turns pale green.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why is maintaining a forty-two degree offset to the solar wind’s predicted angle important for the Array’s operation?",
+    "answer": "The goal of rotating the sails is to maintain a forty-two degree offset to the solar wind’s predicted angle, which guides how the sails are positioned for energy capture.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How does the Array function as a safety aid for sled teams during winter?",
+    "answer": "In winter, the capacitors drive a line of low-frequency lights that blink in a pattern matching the ridge’s contour, and sled teams memorize the pattern as a safety chant, such as \"Long-short-short, long-short-long\" near crevasses.",
+    "type": "consequence",
+    "difficulty": "hard"
+  }
+]

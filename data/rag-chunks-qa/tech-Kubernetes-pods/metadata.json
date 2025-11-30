@@ -1,0 +1,19 @@
+{
+  "primary_category": "explanation",
+  "tags": [
+    "kubernetes",
+    "pods",
+    "containers",
+    "cloud-native",
+    "orchestration",
+    "devops"
+  ],
+  "domain": "cs",
+  "content_type": "article",
+  "technical_level": "beginner",
+  "estimated_reading_time_minutes": 4,
+  "word_count": 700,
+  "filename": "tech-Kubernetes-pods.txt",
+  "topic": "tech-Kubernetes-pods",
+  "content_length_chars": 5175
+}

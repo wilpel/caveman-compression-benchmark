@@ -1,0 +1,62 @@
+[
+    {
+        "question": "What fidelity percentage does each echo generation retain?",
+        "answer": "First-generation (within 1 hour): 91% fidelity. Second-generation (1-6 hours): 64% fidelity. Third-generation (6-24 hours): 31% fidelity with unique harmonic distortion.",
+        "type": "factual",
+        "difficulty": "hard"
+    },
+    {
+        "question": "What are ghost-sounds and who can detect them?",
+        "answer": "Echoes that decay beyond 24 hours become ghost-sounds, inaudible to normal hearing but detectable by those who have lost and regained their hearing at least twice.",
+        "type": "conditional",
+        "difficulty": "hard"
+    },
+    {
+        "question": "What modifications does Master Harvester Elspeth have, and what can she detect?",
+        "answer": "Her ears were surgically modified at age sixteen. She can detect echoes up to forty-three hours after their origin sounds.",
+        "type": "factual",
+        "difficulty": "medium"
+    },
+    {
+        "question": "How is an echo-net made, what does it cost, and how long does it last?",
+        "answer": "Woven from spider silk treated with concentrated attention (produced by monks meditating on a single sound for exactly 100 days). Costs approximately 3,400 trade-marks and lasts roughly seventeen harvests.",
+        "type": "factual",
+        "difficulty": "hard"
+    },
+    {
+        "question": "What are the storage requirements for echoes?",
+        "answer": "Vacuum-sealed ceramic jars at 4-7 degrees Celsius. Warmer causes fading; colder causes crystallization into permanent but unplayable form. The valley has 847 storage vaults with 2.3 million echo-unit capacity.",
+        "type": "process",
+        "difficulty": "hard"
+    },
+    {
+        "question": "When does the primary harvest occur and why?",
+        "answer": "During the three weeks following the autumn equinox, when sound travels seventeen percent further than during other seasons.",
+        "type": "causal",
+        "difficulty": "medium"
+    },
+    {
+        "question": "What are the eight cardinal echo types used for?",
+        "answer": "Thunder echoes power valley mills. Voice echoes serve as unforgeable legal testimony. Music echoes (from defunct instruments) go to Academy of Forgotten Arts for restoration. Silence echoes treat chronic noise-induced anxiety.",
+        "type": "factual",
+        "difficulty": "medium"
+    },
+    {
+        "question": "What is unusual about Harvester Tomás's recent capture?",
+        "answer": "He accidentally captured the echo of a word that had never been spoken aloud—a theoretical impossibility. Analysis suggests it contains a sound predating the valley by approximately 400 years.",
+        "type": "factual",
+        "difficulty": "medium"
+    },
+    {
+        "question": "How old is Elspeth's personal echo-net and how many echoes has it captured?",
+        "answer": "It was inherited from the valley's founder and is one hundred and forty-seven years old. It has captured over 12,000 echoes.",
+        "type": "factual",
+        "difficulty": "medium"
+    },
+    {
+        "question": "How long has Elspeth led the community?",
+        "answer": "Twenty-nine years.",
+        "type": "factual",
+        "difficulty": "easy"
+    }
+]

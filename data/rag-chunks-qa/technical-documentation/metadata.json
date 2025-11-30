@@ -1,0 +1,23 @@
+{
+  "primary_category": "technical",
+  "tags": [
+    "authentication",
+    "middleware",
+    "JWT",
+    "HTTP",
+    "security",
+    "token-validation",
+    "RS256",
+    "key-management",
+    "Redis",
+    "web-backend"
+  ],
+  "domain": "cs",
+  "content_type": "documentation",
+  "technical_level": "advanced",
+  "estimated_reading_time_minutes": 1,
+  "word_count": 150,
+  "filename": "technical-documentation.txt",
+  "topic": "technical-documentation",
+  "content_length_chars": 1329
+}

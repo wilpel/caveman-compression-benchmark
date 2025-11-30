@@ -1,0 +1,74 @@
+[
+  {
+    "question": "What minimum fire resistance should you have before fighting the Corrupted Ancient in the Shadowmere Depths?",
+    "answer": "You should ensure your fire resistance is above 75% through equipment or buff food.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "At what health percentage does the Corrupted Ancient transition from phase one to phase two?",
+    "answer": "It transitions to phase two when it reaches 60% health.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How are you warned about the Corrupted Ancient’s sweeping tail attack, and how much time do you have to react?",
+    "answer": "The sweeping tail attack is telegraphed with a ground tremor, giving you approximately 1.5 seconds to dodge roll.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What should you do immediately when the Corrupted Ancient summons shadow minions in phase two?",
+    "answer": "You should immediately switch to AOE attacks to clear them before they overwhelm you.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why is it important to save your ultimate ability for phase two of the Corrupted Ancient fight?",
+    "answer": "Because in phase two the boss summons shadow minions that keep spawning every 20 seconds, and saving your ultimate helps deal with these adds.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is the likely consequence of getting greedy for extra hits instead of only attacking during safe windows?",
+    "answer": "You will get caught in its combo chains and likely be one-shot even with full health.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How many Greater Healing Potions are recommended before attempting to defeat the Corrupted Ancient in the Shadowmere Depths?",
+    "answer": "At least 15 Greater Healing Potions are recommended.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "At what health percentage does phase three of the Corrupted Ancient fight begin?",
+    "answer": "Phase three begins at 30% health.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Where should you move after the Corrupted Ancient’s sweeping tail attack in phase one to safely land hits?",
+    "answer": "You should dodge roll toward its left side, where you have a three-second window to land attacks on its exposed underbelly.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How often do the shadow minions respawn during phase two of the Corrupted Ancient fight?",
+    "answer": "The adds will keep spawning every 20 seconds.",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What positioning is recommended during phase three when the Corrupted Ancient combines its tail sweep with frontal fire breath?",
+    "answer": "You should position yourself at the 4 o'clock position relative to its body where neither attack can reach you.",
+    "type": "process",
+    "difficulty": "hard"
+  },
+  {
+    "question": "According to the guide, what overall approach is described as the key to victory against the Corrupted Ancient?",
+    "answer": "The key to victory is patience—only attacking during the confirmed safe windows after each telegraphed attack and resisting the urge to go for extra hits.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  }
+]

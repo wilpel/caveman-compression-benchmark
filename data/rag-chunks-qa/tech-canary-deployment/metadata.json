@@ -1,0 +1,19 @@
+{
+  "primary_category": "tutorial",
+  "tags": [
+    "canary deployment",
+    "software deployment",
+    "release strategy",
+    "traffic routing",
+    "software engineering",
+    "gradual rollout"
+  ],
+  "domain": "cs",
+  "content_type": "tutorial",
+  "technical_level": "beginner",
+  "estimated_reading_time_minutes": 4,
+  "word_count": 750,
+  "filename": "tech-canary-deployment.txt",
+  "topic": "tech-canary-deployment",
+  "content_length_chars": 5184
+}

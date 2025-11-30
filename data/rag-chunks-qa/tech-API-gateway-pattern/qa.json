@@ -1,0 +1,74 @@
+[
+  {
+    "question": "What is the main role of an API Gateway in a microservices architecture?",
+    "answer": "An API Gateway serves as a single entry point for all client requests, routing them to the appropriate microservices, aggregating responses, and handling concerns such as authentication, logging, and rate limiting.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Name two popular API Gateway solutions mentioned in the content.",
+    "answer": "Two popular API Gateway solutions mentioned are Kong and AWS API Gateway.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "According to the guide, what should you do before implementing an API Gateway?",
+    "answer": "Before implementing an API Gateway, you should identify the microservices that will be part of your architecture, with each service responsible for a specific business capability.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How does the API Gateway simplify client interactions with multiple microservices?",
+    "answer": "It abstracts the complexities of service communication, allowing clients to interact with multiple services through a unified interface and a single endpoint instead of multiple microservices.",
+    "type": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why is implementing rate limiting at the API Gateway considered a best practice, based on the text?",
+    "answer": "Rate limiting is a best practice because it protects services from abuse by limiting the number of requests per client and controls the number of requests a client can make.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How do monitoring and logging at the API Gateway contribute to better observability, as described in the content?",
+    "answer": "Monitoring and logging capture metrics and logs, including request/response logging, metrics collection, and error tracking, which help track API usage and performance for better observability and troubleshooting.",
+    "type": "synthesis",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Besides acting as a single entry point, what are two additional responsibilities of an API Gateway mentioned in the guide?",
+    "answer": "It aggregates responses and handles concerns such as authentication, logging, and rate limiting.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is one example of a microservice that might exist in an architecture using an API Gateway, according to the guide?",
+    "answer": "One example is a user management service.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "According to the guide, what does configuring routing in an API Gateway typically involve?",
+    "answer": "It typically involves defining endpoints that map to specific service URLs.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What security measures does the guide recommend implementing at the API Gateway?",
+    "answer": "The guide recommends token-based authentication such as JWT or OAuth, IP whitelisting, and using HTTPS to encrypt traffic between clients and the gateway.",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why does the guide suggest using the circuit breaker pattern with an API Gateway?",
+    "answer": "To prevent cascading failures when a service is down.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How can caching at the API Gateway affect the performance and load on microservices, based on the best practices section?",
+    "answer": "Caching can reduce load on microservices and improve response times.",
+    "type": "consequence",
+    "difficulty": "hard"
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "primary_category": "tutorial",
+  "tags": [
+    "python",
+    "decorators",
+    "functions",
+    "higher-order functions",
+    "programming",
+    "syntax"
+  ],
+  "domain": "cs",
+  "content_type": "tutorial",
+  "technical_level": "intermediate",
+  "estimated_reading_time_minutes": 1,
+  "word_count": 150,
+  "filename": "python-decorators-tutorial.txt",
+  "topic": "python-decorators-tutorial",
+  "content_length_chars": 2302
+}

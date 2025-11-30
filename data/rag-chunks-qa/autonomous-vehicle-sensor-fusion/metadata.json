@@ -1,0 +1,20 @@
+{
+  "primary_category": "explanation",
+  "tags": [
+    "self-driving-cars",
+    "sensor-fusion",
+    "lidar",
+    "radar",
+    "computer-vision",
+    "autonomous-vehicles",
+    "perception-systems"
+  ],
+  "domain": "engineering",
+  "content_type": "article",
+  "technical_level": "intermediate",
+  "estimated_reading_time_minutes": 3,
+  "word_count": 220,
+  "filename": "autonomous-vehicle-sensor-fusion.txt",
+  "topic": "autonomous-vehicle-sensor-fusion",
+  "content_length_chars": 4019
+}

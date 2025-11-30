@@ -1,0 +1,74 @@
+[
+    {
+        "question": "In what order must the calibration oils be applied, and why is this different from the beam's rotation order?",
+        "answer": "The oils must be applied in reverse order: western (silver), then northern (cobalt), then eastern (amber). This is the opposite of the beam's rotation order (eastern, northern, western). Applying them in rotation order causes the lens to show futures instead of guiding ships.",
+        "type": "process",
+        "difficulty": "hard"
+    },
+    {
+        "question": "How many years has Keeper Isolde served in village-time versus lighthouse-time?",
+        "answer": "She has served thirty-one years in lighthouse-time, but only fourteen years have passed in the village of Thornhaven.",
+        "type": "factual",
+        "difficulty": "medium"
+    },
+    {
+        "question": "Why did Captain Brenneth's fleet sink, and what specific misperception caused it?",
+        "answer": "He was carrying temporal cargo (prophecy-bones) which caused him to see the lighthouse colors inverted. He followed what he perceived as gold light (indicating safe western passage), but the lighthouse was actually showing violet, warning him away from the dangerous northern stream.",
+        "type": "causal",
+        "difficulty": "hard"
+    },
+    {
+        "question": "How many times did Keeper Harmond need to run the correct sequence to seal the temporal fracture, and how long did the fracture last?",
+        "answer": "He ran the correct sequence forty-three times consecutively, and the fracture lasted nine days.",
+        "type": "factual",
+        "difficulty": "medium"
+    },
+    {
+        "question": "How long must an apprentice serve before performing solo rotations, and how long in village-time would that be approximately?",
+        "answer": "An apprentice must serve until their eighteenth lighthouse-year. Since Maren's six lighthouse-years equal approximately two years and nine months in village-time, eighteen lighthouse-years would be approximately eight years and three months in village-time.",
+        "type": "calculation",
+        "difficulty": "hard"
+    },
+    {
+        "question": "What happens if the lighthouse beam rotation sequence is reversed?",
+        "answer": "It causes temporal fractures—pockets where time becomes liquid and drowns anyone caught within.",
+        "type": "conditional",
+        "difficulty": "medium"
+    },
+    {
+        "question": "What color does the lighthouse show for safe passage through each time-stream for normal ships?",
+        "answer": "Green for the eastern stream, violet for the northern stream, and gold for the western stream.",
+        "type": "factual",
+        "difficulty": "easy"
+    },
+    {
+        "question": "Why did Keeper Vaelith go mad, and for how long did she suffer?",
+        "answer": "She applied the calibration oils in rotation order instead of reverse order, causing the lens to show futures. She saw her own death for eleven months before it occurred.",
+        "type": "causal",
+        "difficulty": "hard"
+    },
+    {
+        "question": "At what rate does time flow in each of the three streams relative to standard time?",
+        "answer": "The eastern stream flows twice as fast as standard time, the western stream at half-speed, and the northern stream flows backward entirely.",
+        "type": "factual",
+        "difficulty": "medium"
+    },
+    {
+        "question": "Why did apprentice Dorvyn abandon his post, and how long had he served?",
+        "answer": "He abandoned during his fifteenth lighthouse-year after glimpsing the northern stream's terminus—the moment when time itself ends.",
+        "type": "causal",
+        "difficulty": "medium"
+    },
+    {
+        "question": "How many sailors died in the Fracture of 1847, and who was responsible?",
+        "answer": "Seventeen sailors died. Keeper Harmond, Isolde's predecessor, was responsible—he accidentally reversed the beam sequence during a storm.",
+        "type": "factual",
+        "difficulty": "easy"
+    },
+    {
+        "question": "When will apprentice Maren be permitted to touch the lens, given she has served six lighthouse-years?",
+        "answer": "She will be permitted at her twelfth lighthouse-year, so she needs six more lighthouse-years of service.",
+        "type": "calculation",
+        "difficulty": "medium"
+    }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "question": "What is a Kubernetes pod?",
+    "answer": "A pod is the smallest deployable unit in Kubernetes and represents a single instance of a running process in your cluster.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How can containers within the same Kubernetes pod communicate with each other?",
+    "answer": "Containers within the same pod can communicate with each other using localhost.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What are two ways Kubernetes helps ensure high availability of applications through pod management?",
+    "answer": "Kubernetes continuously monitors the health of pods and, if a pod fails or is terminated, it automatically restarts or replaces it.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How does Kubernetes support scaling applications using pods?",
+    "answer": "You can define a desired state, such as the number of replicas, in a deployment configuration, and Kubernetes will automatically manage the creation, deletion, and health-checking of the pods to meet that state.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why are pods particularly suited for microservices architectures, according to the text?",
+    "answer": "Pods are suited for microservices architectures because each microservice can run in its own pod, allowing for scalability, modularity, and easier management.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is one example from the text of multiple containers being grouped in a single pod, and why are they grouped together?",
+    "answer": "The text gives the example of a web server and a log collector being deployed in the same pod so they can work closely together, share resources such as storage volumes and network interfaces, and communicate more efficiently.",
+    "type": "synthesis",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What are the possible lifecycle phases a Kubernetes pod goes through, as described in the text?",
+    "answer": "A pod goes through the phases Pending, Running, Succeeded, Failed, and Unknown.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How does Kubernetes respond if a pod fails or is terminated?",
+    "answer": "If a pod fails or is terminated, Kubernetes automatically restarts it or replaces it.",
+    "type": "process",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How do containers in different pods communicate with each other, according to the text?",
+    "answer": "Containers in different pods communicate through the pod's IP address.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why is shared storage within a pod beneficial for certain applications?",
+    "answer": "Shared storage within a pod is beneficial for applications that require persistent storage, such as databases.",
+    "type": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "question": "According to the text, how do pods simplify application management for developers?",
+    "answer": "Pods simplify application management by abstracting the complexity of networking and storage and providing a unified model for deployment, so Kubernetes can take care of many operational tasks.",
+    "type": "synthesis",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In the real-world web application example, how might pods be organized, and what specific components are mentioned as running together?",
+    "answer": "In the example, there might be a separate pod for the front-end, back-end, and database, and a pod might run a Node.js application that serves the front-end and an accompanying Redis cache to improve performance.",
+    "type": "consequence",
+    "difficulty": "hard"
+  }
+]

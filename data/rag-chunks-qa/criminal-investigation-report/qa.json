@@ -1,0 +1,74 @@
+[
+  {
+    "question": "At approximately what time did the suspect enter the jewelry store?",
+    "answer": "The suspect entered the jewelry store at approximately 2:23 PM.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How many high-value watches did the suspect take from the opened display case?",
+    "answer": "He took six high-value watches.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What device was hidden in the ring box the suspect placed on the counter?",
+    "answer": "The ring box contained a Bluetooth jammer that disrupted the store's wireless alarm system.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How long did the suspect casually browse the display cases before requesting to examine the Rolex Submariner?",
+    "answer": "He casually browsed display cases for eight minutes.",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What evidence connects this robbery to an organized theft ring operating across three states?",
+    "answer": "DNA evidence from the ring box matched samples from a series of similar robberies across three states, connecting this incident to an organized theft ring.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Based on the traffic camera analysis and the abandoned stolen vehicle, what conclusion does the report draw about the planning level of this crime?",
+    "answer": "The report concludes that the trail going cold at the shopping center parking garage suggests a planned vehicle switch that indicates sophisticated premeditation.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Who was the employee that retrieved the key to the locked display case for the suspect?",
+    "answer": "The employee was Sarah Chen.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How many employees were present in the store when the suspect entered?",
+    "answer": "There were two employees present in the store.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What specific action did the accomplice Marcus Webb take to assist the suspect’s escape?",
+    "answer": "Marcus Webb propped open the emergency rear door to allow the suspect to exit.",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Where did traffic camera analysis last track the suspect vehicle before the trail went cold?",
+    "answer": "It was last tracked to a shopping center parking garage four blocks away.",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How did the Bluetooth jammer placed in the ring box affect the store’s security systems?",
+    "answer": "It disrupted the store's wireless alarm system.",
+    "type": "process",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What aspect of the suspect’s use of a stolen Honda Accord with false plates and a likely vehicle switch suggests sophisticated premeditation?",
+    "answer": "The use of a stolen car with false plates and the apparent planned vehicle switch in the parking garage indicate sophisticated premeditation.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  }
+]

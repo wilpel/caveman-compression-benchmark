@@ -1,0 +1,74 @@
+[
+  {
+    "question": "On what date did Margaret Chen fail to arrive at her shift at Providence Hospital?",
+    "answer": "On the morning of March 14th, 2019.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How far from her usual route destination was Margaret Chen’s car found, and in what condition were the keys?",
+    "answer": "Her car was found in a state park 40 miles away with the keys still in the ignition.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What did security footage show Margaret doing at 6:47 AM on the day she disappeared?",
+    "answer": "Security footage showed her filling up at a gas station she frequented, looking relaxed and checking her phone.",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What details about Margaret’s phone activity suggest that she vanished after arriving near the state park?",
+    "answer": "Her phone pinged off a cell tower near the state park at 7:23 AM, but there was no activity after that ping—no calls, no texts, no social media.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why did investigators find Margaret’s disappearance especially baffling based on her usual behavior?",
+    "answer": "Because she was a creature of habit with no history of impulsive behavior or personal crises.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What unresolved and later-developing aspects of Margaret’s case are highlighted three years after her disappearance?",
+    "answer": "Three years later, Margaret's case remains unsolved, but new evidence has emerged suggesting her disappearance might be connected to two other missing women who all shared one chilling detail initially dismissed as coincidence.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Where was Margaret Chen employed at the time of her disappearance?",
+    "answer": "She was employed at Providence Hospital.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How long had Margaret Chen been working her Tuesday shifts before the day she disappeared?",
+    "answer": "She had been working that Tuesday shift for the past seven years.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What items were found undisturbed in Margaret Chen’s purse when her car was discovered in the state park?",
+    "answer": "Her purse contained cash and credit cards that were untouched.",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What unusual clothing detail did investigators find inside Margaret’s car at the state park?",
+    "answer": "Her nurse's scrubs were found neatly folded on the back seat, apparently replaced by hiking clothes.",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Based on the description in the text, what aspect of Margaret’s behavior on the gas station footage contrasts with the sudden disappearance that followed?",
+    "answer": "She appeared relaxed and was casually checking her phone, which contrasts with the fact that the trail went cold immediately afterward.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How does the text describe the evolution of Margaret’s case three years after her disappearance, in relation to other missing women?",
+    "answer": "It says that three years later, her case remains unsolved, but new evidence suggests her disappearance might be connected to two other missing women who all shared one chilling detail initially dismissed as coincidence.",
+    "type": "synthesis",
+    "difficulty": "hard"
+  }
+]

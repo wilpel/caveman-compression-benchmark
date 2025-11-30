@@ -1,0 +1,74 @@
+[
+  {
+    "question": "What is the Subterranean Train Garden built inside?",
+    "answer": "It is built inside a retired metro tunnel beneath the city of Harlowe.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Where is the blue notebook that records how to adjust the groundwater clock?",
+    "answer": "The blue notebook is kept in Car 2.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How do gardeners adjust the timing of the groundwater clock’s irrigation system?",
+    "answer": "They adjust the timing by adding or removing ceramic tiles from the clay weights.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How does the chime above Track B help volunteers respond to rat activity?",
+    "answer": "It rings whenever rats run along the pipes, amplifying the sound so volunteers can respond.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why did swarms of pests become rare in the Subterranean Train Garden?",
+    "answer": "Swarms have been rare since the Garden Choir started practicing there, filling the space with long vowels that disturb gnawing insects.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What consequence did the garden’s role during the blackout have on its status in Harlowe?",
+    "answer": "Its use as a public cooling shelter during the blackout five summers ago cemented its status as Harlowe’s quietest civic utility.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What unusual flavors or characteristics do the garden’s tomatoes and mint have?",
+    "answer": "The garden produces pale tomatoes and mint that tastes of iron.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Where do mushrooms grow inside the Subterranean Train Garden’s tram cars?",
+    "answer": "Mushrooms grow along the old seat rails.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How do residents label compost parcels they send to the Subterranean Train Garden?",
+    "answer": "Residents address the boxes to plant nicknames, such as \"Old Sparrow\" for the fig tree and \"Rusty\" for the kale row.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What does the groundwater clock do as aquifer levels rise overnight?",
+    "answer": "As aquifer levels rise overnight, the clock’s clay weights lift, opening valves that mist the tram beds.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why does the city council route cool air from metro fans through the tunnel during heat waves?",
+    "answer": "Because the city council treats the Train Garden as infrastructure and uses it as a public cooling shelter during heat waves.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How did the garden’s use during the blackout five summers ago influence its role during later heat waves?",
+    "answer": "Its use as a public cooling shelter during the blackout helped cement its status as infrastructure, leading the city council to route cool air through the tunnel during heat waves.",
+    "type": "consequence",
+    "difficulty": "hard"
+  }
+]

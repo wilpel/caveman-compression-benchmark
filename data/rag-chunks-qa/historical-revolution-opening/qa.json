@@ -1,0 +1,74 @@
+[
+  {
+    "question": "At what exact time and date did Marie-Claire witness the bread riots?",
+    "answer": "Marie-Claire watched the bread riots at precisely 6:23 AM on July 14th, 1789.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How much did a four-pound loaf of bread cost the previous week?",
+    "answer": "A four-pound loaf cost sixteen sous, which was more than a day's wages for most laborers.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What were the opening words of Marie-Claire's famous pamphlet?",
+    "answer": "The pamphlet opened with: \"Today, we take not just a prison of stone, but break the invisible chains that have bound our minds for centuries.\"",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How many revolutionary organizers used Marie-Claire's apartment as a meeting point?",
+    "answer": "Her apartment served as a clandestine meeting point for a network of 47 revolutionary organizers who had been planning for eighteen months.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Based on the passage, what evidence did Marie-Claire possess that could damage the monarchy?",
+    "answer": "She had a complete list of aristocratic properties to be seized, detailed financial records proving royal embezzlement, and correspondence showing the King's advisors planned to use foreign mercenaries against French citizens.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What does the passage suggest made Marie-Claire's perspective historically significant?",
+    "answer": "Her perspective was unique because she was a secret correspondent for an underground newspaper writing as 'Citoyen Ombres,' positioned at the center of revolutionary planning, and would write the Revolution's most widely distributed pamphlet.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "From which location did Marie-Claire Beaumont watch the bread riots?",
+    "answer": "She watched them from her third-floor apartment on Rue Saint-Antoine.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What underground newspaper did Marie-Claire secretly write for?",
+    "answer": "She was a secret correspondent for the underground newspaper Le Moniteur du Peuple.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What pen name did Marie-Claire use as a correspondent, and what does it translate to in English?",
+    "answer": "She used the pen name \"Citoyen Ombres\" (Citizen Shadows).",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How long had the network of revolutionary organizers been planning the moment described in the passage?",
+    "answer": "They had been planning it for eighteen months.",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "According to the passage, what made the contents of Marie-Claire's hidden leather satchel potentially more explosive than gunpowder?",
+    "answer": "It contained a complete list of aristocratic properties to be seized, detailed financial records proving royal embezzlement, and correspondence about plans to use foreign mercenaries against French citizens.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What immediate impact did Marie-Claire's pamphlet have in Paris, as described in the passage?",
+    "answer": "It became the most widely distributed pamphlet of the Revolution, and its opening words were repeated in every tavern and salon in Paris within a week.",
+    "type": "consequence",
+    "difficulty": "hard"
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "question": "According to the text, what likely caused your partner's sudden emotional distance after meeting your family for the first time?",
+    "answer": "It likely stems from a triggering moment that reminded them of unresolved issues from their own family dynamics rather than anything specifically wrong with your relatives.",
+    "type": "reasoning",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How might someone from a chaotic or emotionally unavailable household feel when they experience warm, functional family interactions?",
+    "answer": "They can experience profound discomfort because it highlights what they missed and forces them to confront painful childhood experiences they've compartmentalized.",
+    "type": "process",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How might your partner interpret your mother's comment about 'finding someone who shares your values' if they already feel inadequate?",
+    "answer": "They could have interpreted it as subtle disapproval that confirmed their worst anxieties.",
+    "type": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What initial approach does the text suggest instead of immediately demanding an explanation from your partner?",
+    "answer": "It suggests creating space for them to process their feelings by acknowledging that family gatherings can be emotionally complex and expressing that you're ready to listen whenever they're ready to talk, without pressure or judgment.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "If your partner continues withdrawing after a week or two, what communication strategy does the text recommend you use to express how their distance is affecting you?",
+    "answer": "It recommends gently expressing how their distance is affecting you using 'I feel' statements rather than accusations.",
+    "type": "process",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What potential long-term outcome does the text warn about if the relational rupture is not addressed?",
+    "answer": "It warns that unaddressed relational ruptures tend to calcify into resentment if left untended.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "According to the text, what kind of childhood environments can make warm, functional family interactions feel profoundly uncomfortable?",
+    "answer": "People who grew up in chaotic or emotionally unavailable households can experience profound discomfort when confronted with warm, functional family interactions.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What does the text say your partner might have missed, which becomes highlighted when they see your warm, functional family?",
+    "answer": "It highlights what they missed from their own family dynamics.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How does the text suggest you frame your communication when you tell your partner how their distance is affecting you after a week or two?",
+    "answer": "It suggests gently expressing how their distance is affecting you using \"I feel\" statements rather than accusations.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What internal struggle might cause your partner to interpret your mother's supportive comment as subtle disapproval?",
+    "answer": "If your partner already struggles with feelings of inadequacy or fears they're not good enough for you, they could interpret it as subtle disapproval.",
+    "type": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why might a family gathering with warm interactions force your partner to confront painful childhood experiences they have compartmentalized?",
+    "answer": "Because warm, functional family interactions highlight what they missed and force them to confront painful childhood experiences they've compartmentalized.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "According to the text, what is the recommended course of action if emotional distance continues and you suspect a barrier has emerged in the relationship?",
+    "answer": "Consider suggesting couples counseling to work through whatever barrier has emerged.",
+    "type": "consequence",
+    "difficulty": "hard"
+  }
+]

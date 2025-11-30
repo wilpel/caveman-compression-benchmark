@@ -1,0 +1,19 @@
+{
+  "primary_category": "explanation",
+  "tags": [
+    "DevOps",
+    "software development",
+    "IT operations",
+    "continuous delivery",
+    "automation",
+    "software lifecycle"
+  ],
+  "domain": "cs",
+  "content_type": "article",
+  "technical_level": "intermediate",
+  "estimated_reading_time_minutes": 1,
+  "word_count": 78,
+  "filename": "wiki-devops.txt",
+  "topic": "wiki-devops",
+  "content_length_chars": 548
+}

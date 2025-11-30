@@ -1,0 +1,74 @@
+[
+  {
+    "question": "What phenomenon does this study investigate in relation to music?",
+    "answer": "The study investigates music-induced frisson, commonly known as \"chills\" or \"shivers down the spine.\"",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How many participants took part in the study?",
+    "answer": "There were 47 participants in the study.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which brain regions were found to be simultaneously activated during frisson experiences?",
+    "answer": "Frisson experiences correlated with simultaneous activation in the ventral striatum, anterior cingulate cortex, and supplementary motor area.",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How does musical training change the timing of brain activation related to frisson?",
+    "answer": "Trained musicians show earlier and more sustained activation patterns that begin during harmonic tension buildup rather than only at the resolution point.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Based on the study, why might theoretical musical knowledge enhance anticipatory pleasure?",
+    "answer": "Because trained musicians show activation beginning during harmonic tension buildup, the study implies that theoretical knowledge enhances predictive processing and anticipatory pleasure.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What potential applications do the findings suggest for conditions like anhedonia or emotional dysregulation?",
+    "answer": "The findings suggest potential therapeutic applications for conditions involving anhedonia or emotional dysregulation.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What neuroimaging method does the study use to map brain activity during music-induced frisson?",
+    "answer": "The study uses functional MRI to map brain activity.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How is music-induced frisson described in more common terms in the study?",
+    "answer": "It is described as \"chills\" or \"shivers down the spine.\"",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "According to the study, what does the simultaneous activation of the ventral striatum, anterior cingulate cortex, and supplementary motor area suggest?",
+    "answer": "It suggests an interaction between reward processing, emotional salience detection, and motor preparation systems.",
+    "type": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In what way do trained musicians’ brain activation patterns during frisson differ from those of untrained listeners?",
+    "answer": "Trained musicians show earlier and more sustained activation patterns that begin during harmonic tension buildup rather than only at the resolution point.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which personality traits were found to correlate with individual differences in the frequency of frisson experiences?",
+    "answer": "Openness to experience and trait absorption were found to correlate with frisson frequency.",
+    "type": "factual",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How do the findings relate to theories about what aesthetic chills represent?",
+    "answer": "They support theories that aesthetic chills represent a convergence of cognitive prediction, emotional intensity, and personal disposition.",
+    "type": "synthesis",
+    "difficulty": "hard"
+  }
+]

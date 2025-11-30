@@ -1,0 +1,74 @@
+[
+  {
+    "question": "Why did the restoration team decide to preserve the original timber roof trusses instead of replacing them with steel?",
+    "answer": "They preserved the original timber roof trusses because replacing them with steel would fundamentally alter the structure's historical character and the acoustic properties that define the space.",
+    "type": "reasoning",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What technology was used at the beginning of the project to create a precise three-dimensional record of the cathedral?",
+    "answer": "Laser scanning was used to capture every surface in three-dimensional point clouds accurate to millimeters, creating a permanent digital record before any physical work began.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How did conservators remove the black gypsum crust from the stone surfaces while avoiding damage to the original stone?",
+    "answer": "They used poultices and gentle abrasives in a delicate process that removed the thick black gypsum crust without damaging the original stone surface.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "According to the text, why was modern Portland cement rejected for repointing the mortar joints?",
+    "answer": "Modern Portland cement was rejected because it would be stronger than the original stone, causing spalling where thermal expansion and moisture migration would concentrate damage at the stone-mortar interface.",
+    "type": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What ethical options did conservators consider when large areas of the original fresco were found to be damaged beyond recovery after removing later overpainting?",
+    "answer": "They considered leaving obvious losses visible with blank plaster, filling them with a neutral tone that suggests missing content without faking it, or attempting reconstructive painting that matches the original style but can never be perfectly distinguished from authentic work.",
+    "type": "synthesis",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How did the project integrate modern climate control systems without visually compromising the cathedral’s historical aesthetics while maintaining its function as a place of worship?",
+    "answer": "The HVAC systems were designed to maintain stable temperature and humidity using under-pew supply ducts and return air paths hidden in original architectural features, avoiding visible modern vents that would mar the historical aesthetics while the building remained an active place of worship.",
+    "type": "process",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What did the laser scanning process reveal about the condition of the cathedral’s walls?",
+    "answer": "It revealed that the building had shifted significantly over centuries, with some walls leaning several degrees from vertical.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What guiding philosophical principles from the Venice Charter did the project follow?",
+    "answer": "The project followed principles of minimal intervention, reversibility where possible, and clear documentation of all modern additions.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How did conservators ensure that repointing work was faithful to the cathedral’s historical construction?",
+    "answer": "They analyzed the original mortar through microscopy and chemical testing, determined it used lime mortar with specific local sand, and then reproduced these historical materials for the repointing work.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How were modern structural reinforcements integrated to minimize their visual impact on the cathedral?",
+    "answer": "Structural reinforcement used stainless steel pins and anchors placed in carefully designed locations that would have minimal visual impact while providing necessary support for cracked vaults and leaning walls.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why did conservators need careful analysis after discovering that some walls were leaning several degrees from vertical?",
+    "answer": "They had to determine whether this leaning represented ongoing structural failure or stable settling that had reached equilibrium.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How did the project’s philosophy treat modifications from different historical periods in the cathedral?",
+    "answer": "It respected the building as a palimpsest, viewing each era’s modifications as historical evidence rather than corruptions to be erased in pursuit of an imagined original state.",
+    "type": "synthesis",
+    "difficulty": "hard"
+  }
+]

@@ -1,0 +1,29 @@
+[![codecov](https://codecov.io/github/redis/redis/graph/badge.svg?token=6bVHb5fRuz)](https://codecov.io/github/redis/redis)
+
+This document serves as both a quick start guide to Redis and a detailed resource for building it from source.
+
+- New to Redis? Start with [What is Redis](#what-is-redis) and [Getting Started](#getting-started)
+- Ready to build from source? Jump to [Build Redis from Source](#build-redis-from-source)
+- Want to contribute? See the [Code contributions](#code-contributions) section
+  and [CONTRIBUTING.md](./CONTRIBUTING.md)
+- Looking for detailed documentation? Navigate to [redis.io/docs](https://redis.io/docs/)
+
+## Table of contents
+
+- [What is Redis?](#what-is-redis)
+  - [Key use cases](#key-use-cases)
+- [Why choose Redis?](#why-choose-redis)
+- [What is Redis Open Source?](#what-is-redis-open-source)
+- [Getting started](#getting-started)
+  - [Redis starter projects](#redis-starter-projects)
+  - [Using Redis with client libraries](#using-redis-with-client-libraries)
+  - [Using Redis with redis-cli](#using-redis-with-redis-cli)
+  - [Using Redis with Redis Insight](#using-redis-with-redis-insight)
+- [Redis data types, processing engines, and capabilities](#redis-data-types-processing-engines-and-capabilities)
+- [Community](#community)
+- [Build Redis from source](#build-redis-from-source)
+  - [Build and run Redis with all data structures - Ubuntu 20.04 (Focal)](#build-and-run-redis-with-all-data-structures---ubuntu-2004-focal)
+  - [Build and run Redis with all data structures - Ubuntu 22.04 (Jammy)](#build-and-run-redis-with-all-data-structures---ubuntu-2204-jammy)
+  - [Build and run Redis with all data structures - Ubuntu 24.04 (Noble)](#build-and-run-redis-with-all-data-structures---ubuntu-2404-noble)
+  - [Build and run Redis with all data structures - Debian 11 (Bullseye) / 12 (Bookworm)](#build-and-run-redis-with-all-data-structures---debian-11-bullseye--12-bookworm)
+  - [Build and run Redis with all data structures - AlmaLinux 8.10 / Rocky Linu

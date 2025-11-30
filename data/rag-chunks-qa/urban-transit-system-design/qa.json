@@ -1,0 +1,74 @@
+[
+  {
+    "question": "According to the text, why does frequency matter more than coverage in mass transit networks?",
+    "answer": "Because a bus that arrives every 8 minutes and can be caught without checking a schedule is far more useful than one that comes every 40 minutes, which requires precise timing and creates catastrophic delays if you miss it.",
+    "type": "reasoning",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What walking distance does transit-oriented development focus on around stations?",
+    "answer": "It places high-density mixed-use buildings within a quarter-mile walking radius of stations.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How does a grid pattern of perpendicular routes improve destination accessibility compared to a hub-and-spoke system?",
+    "answer": "Each new line in a grid doesn’t just serve its own corridor but exponentially increases destination accessibility by offering transfer connections, unlike hub-and-spoke systems that force riders to backtrack downtown even for crosstown trips that should be direct.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why does traditional bus fare collection at the front door create delays at busy stops?",
+    "answer": "Because the driver collects fares, verifies transfers, and makes change, which can consume 30 seconds per passenger and create 5-minute delays at busy stops.",
+    "type": "consequence",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the 'last mile problem' as described in the text, and how does it affect the preference for driving?",
+    "answer": "It is the issue that transit works when both origin and destination are near stations, but trips needing a bus connection at both ends take so long that driving becomes overwhelmingly preferable.",
+    "type": "synthesis",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How do smartphone data improve modern transit planning compared to relying on surveys, according to the text?",
+    "answer": "Smartphone data reveal that people’s stated preferences about where they’d use transit often differ from their revealed preferences in movement data, allowing evidence-based route optimization that serves where people actually go rather than where planners assume they should go.",
+    "type": "process",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Why does the text say people won't abandon cars unless transit offers comparable convenience?",
+    "answer": "Because people won't give up cars unless the alternative offers comparable convenience, such as frequent service that can be used without checking a schedule.",
+    "type": "reasoning",
+    "difficulty": "easy"
+  },
+  {
+    "question": "According to the text, what kind of buildings are placed near stations in transit-oriented development?",
+    "answer": "High-density mixed-use buildings are placed within a quarter-mile walking radius of stations.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How do signal priority systems make transit more competitive with car travel times?",
+    "answer": "Signal priority systems give buses and light rail early green lights or extended green phases, saving minutes at signals and making transit competitive with car travel times.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What problem does boarding only at the front door with driver fare collection create at busy stops?",
+    "answer": "It can consume 30 seconds per passenger and create 5-minute delays at busy stops.",
+    "type": "consequence",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why does the text argue that networks designed solely for downtown commuters are inequitable?",
+    "answer": "Because they ignore the complex cross-town trips that working-class residents make to multiple jobs, childcare, and shopping, failing to provide true transit justice.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "According to the text, how do bike share programs, scooters, and ride-hailing integration relate to the 'last mile problem'?",
+    "answer": "They have become essential supplements rather than competitors, helping address the 'last mile problem' for trips that would otherwise require slow bus connections at both ends.",
+    "type": "synthesis",
+    "difficulty": "hard"
+  }
+]

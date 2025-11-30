@@ -1,0 +1,74 @@
+[
+  {
+    "question": "What is a distributed transaction?",
+    "answer": "A distributed transaction is a type of transaction that involves multiple, separate data sources or systems and spans multiple databases, potentially across different network locations.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is the role of the transaction manager in distributed transactions?",
+    "answer": "The transaction manager oversees the entire transaction process and coordinates the different participants in the transaction across various systems or databases.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How does the prepare phase of the Two-Phase Commit Protocol (2PC) work in distributed transactions?",
+    "answer": "In the prepare phase, the transaction manager sends a prepare request to all participating systems, asking them to prepare the transaction for completion. Each participant performs necessary checks and locks the resources but does not commit the changes yet, then responds with a \"yes\" or \"no\" based on their readiness.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What happens if any participant responds negatively during the Two-Phase Commit Protocol?",
+    "answer": "If any participant responds negatively, the transaction manager sends a rollback request, and all participants revert to their original state.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why are distributed transactions important in a microservices architecture?",
+    "answer": "In a microservices architecture, distributed transactions are important because they ensure that a series of operations across multiple microservices can be completed as a single, reliable transaction.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "According to the text, what potential problem in e-commerce can distributed transactions help prevent, and how?",
+    "answer": "In e-commerce, distributed transactions can help prevent overselling products by ensuring that inventory checks and related operations across several systems are coordinated so that inventory levels remain accurate and the checkout experience is smooth.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How does a distributed transaction differ from a local transaction according to the text?",
+    "answer": "A distributed transaction involves multiple, separate data sources or systems and can span multiple databases across different network locations, while a local transaction is confined to a single database or data store.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What role does network communication play in distributed transactions?",
+    "answer": "Distributed transactions rely on robust network communication protocols to ensure that all systems can communicate effectively and consistently throughout the transaction lifecycle.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What conditions must be met for the commit phase of the Two-Phase Commit Protocol (2PC) to proceed?",
+    "answer": "The commit phase proceeds if all participants respond affirmatively to the prepare request, after which the transaction manager sends a commit request and all participants finalize the transaction by committing their changes.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why are distributed transactions important for applications that handle large volumes of transactions, such as banking systems or e-commerce platforms?",
+    "answer": "By distributing transactions across multiple databases, organizations can enhance performance and scalability, which is particularly important for applications that handle large volumes of transactions, such as banking systems or e-commerce platforms.",
+    "type": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How do distributed transactions help maintain data integrity in a business environment?",
+    "answer": "They help maintain consistent states across different databases, preventing data discrepancies that can occur when transactions are split across systems.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Based on the text, why will the importance of distributed transactions likely grow as businesses adopt cloud-based solutions and microservices architectures?",
+    "answer": "The text states that as businesses increasingly adopt cloud-based solutions and microservices architectures, the importance of distributed transactions will only grow because they provide a framework for ensuring data integrity and consistency across multiple systems in these environments.",
+    "type": "synthesis",
+    "difficulty": "hard"
+  }
+]

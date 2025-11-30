@@ -1,0 +1,74 @@
+[
+  {
+    "question": "How long had the Blackwood Estate stood empty when Emma received the inheritance notice?",
+    "answer": "The Blackwood Estate had stood empty for exactly 73 years.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What was the estimated value of the fortune Emma would inherit?",
+    "answer": "The fortune was estimated at 4.7 million dollars.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What did Constance Blackwood's diary entry say about the house?",
+    "answer": "The entry read: \"The house doesn't want to hurt anyone—it simply refuses to forget what happened in the conservatory on March 3rd, 1923, and it will keep asking until someone finally listens and understands.\"",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "During what time period had all previous heirs disappeared on the second night?",
+    "answer": "Previous heirs disappeared between the hours of 2:00 AM and 2:47 AM on the second night.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Based on the passage, what pattern suggests the house is trying to communicate rather than harm?",
+    "answer": "The house exhibits phenomena (doors opening, temperature drops, lavender scent) but Constance's diary explicitly states the house doesn't want to hurt anyone, it just refuses to forget and keeps asking until someone listens and understands what happened in the conservatory.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What symbolic detail about previous heirs' disappearances suggests a ritualistic element?",
+    "answer": "The victims left behind only their shoes arranged in a perfect circle in the master bedroom, suggesting a ritualistic or supernatural pattern rather than random violence.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "On what date did Emma Hartley receive the inheritance notice about the Blackwood Estate?",
+    "answer": "She received the inheritance notice on October 31st, 2023.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What specific condition did the attorney's letter state Emma must fulfill to claim her inheritance?",
+    "answer": "She must spend three consecutive nights in the house between November 15th and November 18th to claim her inheritance.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What items did Emma bring with her when she arrived at the Blackwood Estate?",
+    "answer": "She arrived with her laptop, a week's worth of supplies, and a rationalist's conviction that ghosts were merely psychological projections.",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How many instances of strange phenomena had Emma documented by 11:00 PM on November 15th, and what were the general types of these occurrences?",
+    "answer": "By 11:00 PM she had documented fourteen instances, including doors opening by themselves, temperatures dropping by 30 degrees Fahrenheit in specific rooms, and an overwhelming scent of lavender in the conservatory.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "According to the passage, when and by whom was the condition about spending three nights in the house written into the will?",
+    "answer": "The condition was written into the will by her great-grandmother Constance Blackwood in 1950.",
+    "type": "factual",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What does Constance Blackwood's diary suggest the house is trying to do regarding the events of March 3rd, 1923?",
+    "answer": "The diary says the house \"simply refuses to forget what happened in the conservatory on March 3rd, 1923, and it will keep asking until someone finally listens and understands,\" suggesting it is trying to have someone listen to and understand what happened.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  }
+]

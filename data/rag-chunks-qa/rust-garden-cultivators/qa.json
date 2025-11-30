@@ -1,0 +1,62 @@
+[
+    {
+        "question": "What are the First, Seventh, and Seventeenth Principles of rust cultivation?",
+        "answer": "First: No iron may enter without being blessed by someone who lost something to rust. Seventh: All cultivation water must have passed through at least three abandoned buildings. Seventeenth: No cultivator may speak 'new' within garden boundaries, as the concept inhibits oxidation.",
+        "type": "factual",
+        "difficulty": "hard"
+    },
+    {
+        "question": "What are the four garden zones and what does each produce?",
+        "answer": "Gentle Decay: ornamental rust on thin iron sheets. Deep Corruption (Senior Cultivators only): structural rust for aging architecture. Accelerated: rapid-growth rust achieving 20 years of natural oxidation in 3 weeks. Forbidden (Brennis only): living rust that spreads after original metal degrades.",
+        "type": "factual",
+        "difficulty": "hard"
+    },
+    {
+        "question": "What is the pricing structure for rust?",
+        "answer": "Base-grade: 12 trade-marks per square centimeter. Premium blue-green patina (copper contamination): up to 340 trade-marks. Weeping rust: up to 2,100 trade-marks per square centimeter, with only fourteen verified specimens existing.",
+        "type": "factual",
+        "difficulty": "hard"
+    },
+    {
+        "question": "What is the tool progression for apprentices?",
+        "answer": "First three years: only wooden and ceramic implements. Year four: first bronze tool. After year seven: stainless steel (only if they've grown at least ninety distinct rust patterns).",
+        "type": "process",
+        "difficulty": "hard"
+    },
+    {
+        "question": "What emotional element affects oxidation and by how much?",
+        "answer": "Ambient regret accelerates certain oxidation patterns by up to forty percent.",
+        "type": "factual",
+        "difficulty": "medium"
+    },
+    {
+        "question": "What makes 'weeping rust' special?",
+        "answer": "It produces liquid iron oxide under specific humidity conditions. Only fourteen verified specimens exist, and it can sell for up to 2,100 trade-marks per square centimeter.",
+        "type": "factual",
+        "difficulty": "medium"
+    },
+    {
+        "question": "How large are the gardens and how many rust varieties do they contain?",
+        "answer": "Forty-seven hectares containing over 800 distinct rust varieties.",
+        "type": "factual",
+        "difficulty": "easy"
+    },
+    {
+        "question": "Why must cultivators use non-rusting materials?",
+        "answer": "To avoid contaminating their gardens, yet they must understand rust intimately—creating a paradox resolved through the apprentice tool progression.",
+        "type": "causal",
+        "difficulty": "medium"
+    },
+    {
+        "question": "When were the Seventeen Principles established and by whom?",
+        "answer": "In 1756 by founder Magistra Corren.",
+        "type": "factual",
+        "difficulty": "easy"
+    },
+    {
+        "question": "What is Brennis's current experimental project?",
+        "answer": "Cultivating rust in zero-gravity conditions using a sealed chamber. Early results show gravity-free rust forms in spiraling patterns never observed on Earth's surface.",
+        "type": "factual",
+        "difficulty": "medium"
+    }
+]

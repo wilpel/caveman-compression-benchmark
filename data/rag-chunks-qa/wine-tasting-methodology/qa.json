@@ -1,0 +1,74 @@
+[
+  {
+    "question": "In a proper wine evaluation, what three visual aspects are assessed first?",
+    "answer": "You observe the wine's color, clarity, and viscosity.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What are the optimal serving temperature ranges mentioned for red and white wines during serious tasting?",
+    "answer": "The optimal temperature is 60–65°F for reds and 45–50°F for whites.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How are 'legs' or 'tears' used in visual assessment, according to the text?",
+    "answer": "They are formations of wine clinging to the glass that indicate alcohol content and glycerol levels.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What are the three distinct inhalation approaches used during aromatic analysis?",
+    "answer": "A quick sniff to capture fleeting top notes, a deep inhalation to detect mid-palate characteristics, and breathing with your mouth slightly open to allow retronasal olfaction.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "According to the text, what happens to a full-bodied red wine if it is served too warm versus too cold?",
+    "answer": "If served too warm, it will emphasize alcohol burn and make tannins seem harsh, while if served too cold, it will mute aromatics and make the wine taste thin and simple.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How does the example of a great Burgundy illustrate the concept of complexity in wine tasting?",
+    "answer": "It may show red cherry on the nose but evolve into forest floor and black tea on the palate, with silky tannins and bright acidity creating tension, and a finish that brings back cherry notes with subtle mushroom earthiness that wasn't apparent initially.",
+    "type": "synthesis",
+    "difficulty": "hard"
+  },
+  {
+    "question": "During visual assessment, at what angle should you hold the glass and against what kind of background?",
+    "answer": "You should hold the glass at a 45-degree angle against a white background.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What do the formations called 'legs' or 'tears' indicate during wine evaluation?",
+    "answer": "They indicate alcohol content and glycerol levels.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What are you assessing on the palate when considering the 'finish' of a wine, and how long should it persist in quality wines?",
+    "answer": "You are assessing how long the flavors persist and develop, and in quality wines the finish should persist for 10–15 seconds.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "According to the text, how does retronasal olfaction occur during aromatic analysis?",
+    "answer": "It occurs when you breathe with your mouth slightly open, allowing aromas to travel from your throat to your nasal cavity.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Based on the description of palate assessment, how do tannins and acidity contribute to a wine’s structure and overall experience?",
+    "answer": "Tannins and acidity create the wine’s structure, and in the example of a great Burgundy, silky tannins and bright acidity create tension that makes you want another sip.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How does the text describe the evolution of aromas and flavors in the example of a great Burgundy from nose to finish?",
+    "answer": "It describes red cherry on the nose that evolves into forest floor and black tea on the palate, and on the finish the cherry notes return with a subtle mushroom earthiness that wasn’t apparent initially.",
+    "type": "synthesis",
+    "difficulty": "hard"
+  }
+]

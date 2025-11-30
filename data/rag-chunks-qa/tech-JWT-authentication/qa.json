@@ -1,0 +1,74 @@
+[
+  {
+    "question": "What are the three parts of a standard JSON Web Token (JWT)?",
+    "answer": "A standard JWT consists of a header, a payload, and a signature.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In the provided Node.js example, which npm packages are installed to implement JWT authentication?",
+    "answer": "The packages installed are express, jsonwebtoken, and body-parser.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How does the example login route generate a JWT when valid credentials are provided?",
+    "answer": "If the username is 'admin' and the password is 'password', it calls jwt.sign with a payload containing the username, the SECRET_KEY, and an expiresIn option of '1h', then returns the generated token in the JSON response.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "According to the guide, how is the JWT extracted and verified in the authenticateToken middleware?",
+    "answer": "The middleware gets the token from the Authorization header by splitting on the space and taking the second part, checks if it exists, and then calls jwt.verify with the token and SECRET_KEY; if verification succeeds, it assigns the decoded user to req.user and calls next().",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why does the guide recommend keeping JWT expiration times short and using refresh tokens?",
+    "answer": "It recommends keeping the expiration time short (e.g., 15 minutes to 1 hour) and implementing refresh tokens for session management.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is the stated purpose of limiting the scope of claims included in a JWT’s payload?",
+    "answer": "The guide states that you should only include necessary information in the token’s payload to minimize exposure if a token is compromised.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In the guide’s Node.js example, what constant is used to store the secret key for signing JWTs?",
+    "answer": "The secret key is stored in the constant `SECRET_KEY` with the value `'your_secret_key'`.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "According to the guide, which HTTP header should contain the JWT when accessing a protected route?",
+    "answer": "The JWT should be included in the `Authorization` header.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What are the two main responsibilities of the `authenticateToken` middleware in the example?",
+    "answer": "It extracts the token from the `authorization` header and verifies it with `jwt.verify`; if valid, it attaches the decoded user to `req.user` and calls `next()`.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What steps does the guide describe for testing the JWT implementation after starting the server?",
+    "answer": "The guide says to use a tool like Postman to test the `/login` endpoint with valid credentials, copy the JWT from the response, and then access the `/protected` route by including the JWT in the `Authorization` header.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why does the guide recommend using HTTPS when working with JWTs?",
+    "answer": "It recommends using HTTPS to protect tokens during transmission.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What security-related consequences does the guide imply if secret keys are not kept secure and rotated regularly?",
+    "answer": "The guide lists “Secret Key Management: Keep your secret keys secure and rotate them regularly” as a best practice, implying that failing to do so would weaken the security of the JWT authentication system.",
+    "type": "consequence",
+    "difficulty": "hard"
+  }
+]

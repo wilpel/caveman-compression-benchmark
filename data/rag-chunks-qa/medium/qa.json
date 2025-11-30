@@ -1,0 +1,74 @@
+[
+  {
+    "question": "What is the main goal of Caveman Compression?",
+    "answer": "Caveman Compression is a lossless semantic compression method for LLM contexts that removes predictable grammar while preserving the unpredictable, factual content that defines meaning.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "According to the text, what kind of words does Caveman Compression aim to cut out?",
+    "answer": "It cuts words that represent predictable grammar, such as articles, connectives, and filler phrases that make text readable to humans but are redundant for the model.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How does Caveman Compression increase the amount of semantic content in a 128K token context window compared to normal verbosity?",
+    "answer": "At normal verbosity, you get about 80,000 tokens of actual semantic content, while with Caveman Compression you get about 120,000 tokens of semantic content, which is 50% more information in the same space.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why does the text say that words like “Stockholm” or “PostgreSQL” must be preserved in Caveman Compression?",
+    "answer": "Because they are specific, unpredictable information that the model cannot guess, and they represent the irreducible facts that matter.",
+    "type": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Based on the text, why can an LLM reconstruct full grammar after Caveman Compression without semantic loss?",
+    "answer": "Because LLMs have been trained on trillions of tokens and have seen virtually every grammatical pattern and common phrase structure, so they can easily restore grammar as long as the factual content is preserved.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What are two specific benefits mentioned for enterprises that use Caveman Compression on large-scale API workloads?",
+    "answer": "Enterprises can achieve real cost savings by handling the same workload with a smaller, cheaper model, and they also gain more context, which means better reasoning, fewer chunking problems, and the ability to tackle more complex tasks in a single pass.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In the example comparing the original and Caveman versions of a database optimization sentence, what percentage token reduction is achieved?",
+    "answer": "A 33% token reduction is achieved.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Where does Caveman Compression sit on the language spectrum described in the text?",
+    "answer": "Caveman sits between telegraphic communication and formal logic.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "According to the text, what is the key principle behind deciding what to cut and what to keep in Caveman Compression?",
+    "answer": "The principle is that LLMs can predict grammar but not invent facts, so Caveman cuts what they can predict and keeps what they can’t.",
+    "type": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How does the text describe the role of words like “because” in the sentence “I’m going to the store because we need milk”?",
+    "answer": "It says the word “because” doesn’t add information; it just makes the relationship explicit and is linguistic decoration, not semantic content.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why does the text say Caveman Compression can allow handling the same workload with a smaller, cheaper model?",
+    "answer": "Because Caveman Compression lets you fit more semantic content into the same context window, so you can handle the same workload with a model that has a smaller context and is therefore cheaper.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In the documentation compression example, what specific configuration does POSTGRES_POOL_SIZE control, and what problem is it intended to prevent?",
+    "answer": "POSTGRES_POOL_SIZE configures connection pooling, and it is intended to prevent connection exhaustion under high load.",
+    "type": "process",
+    "difficulty": "hard"
+  }
+]

@@ -1,0 +1,9 @@
+Whispergraph is a low-volume messaging protocol used by the archivists of Kroy to communicate across basalt cliffs. It relies on paired copper wires embedded in cliff seams. Messages travel as pressure waves rather than electricity; senders pluck the wires with bone plectrums, and receivers decode the sequence by feeling vibrations through a glove lined with owl feathers.
+
+Each message begins with a signature chord that identifies the sender. The chord is a triad defined by spacing between wire plucks: long gap, short gap, silence. The rest of the payload is encoded using a seven-note scale of vibrations, with pauses marking word boundaries. Messages rarely exceed thirty words because the cliff amplifies echoes, muddling long sequences.
+
+To reduce noise, the archivists coat the wires with resin harvested from cliff moss. The resin damps ambient tremors caused by nesting gulls and wind. Twice a year, during the low wind festival, teams rappel down the cliff to reapply resin and retension the wires. Each wire pair is retired after five years, replaced by spares stored in waxed crates in the lighthouse cellar.
+
+Security is physical rather than cryptographic. Only people who know the climb routes can reach the plucking points. When an unrecognized chord vibrates, the receiving station sends a "stonefall" warning: five rapid plucks that tell all stations to pause transmission and verify identities face-to-face at the cliff base.
+
+The most famous Whispergraph message read, "Library flooded. Move dry scrolls to beacon." It traveled sixteen kilometers in under two minutes thanks to a series of cliff relays manned by volunteers. The protocol endures because it needs no batteries, only steady hands and calloused fingers.

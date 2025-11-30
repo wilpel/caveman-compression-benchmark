@@ -1,0 +1,74 @@
+[
+  {
+    "question": "In which version of Java were lambda expressions introduced?",
+    "answer": "Lambda expressions were introduced in Java 8.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What type of interface are lambda expressions particularly useful for creating instances of?",
+    "answer": "They are particularly useful for creating instances of functional interfaces, which contain only one abstract method.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In the provided code example, what condition does the lambda expression inside the `filter` method check?",
+    "answer": "It checks whether each name starts with the letter 'A' using `name -> name.startsWith(\"A\")`.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How does the use of lambda expressions affect the need for explicit class implementations or anonymous inner classes in the example?",
+    "answer": "The lambda expressions simplify the syntax, allowing the logic to be written without the need for explicit class implementations or anonymous inner classes.",
+    "type": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Based on the text, why do lambda expressions enhance code readability and reduce boilerplate code?",
+    "answer": "They allow the creation of concise and expressive code, which promotes a functional programming style, enhances code readability, and reduces boilerplate code.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "According to the content, what are two real-world scenarios where lambda expressions are commonly used, and how do they impact the code in those scenarios?",
+    "answer": "They are commonly used in event handling in graphical user interfaces (GUIs) and for processing collections such as filtering and mapping data in streams, making the code cleaner and more maintainable.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In the example code, which method is used to iterate over and print the filtered names?",
+    "answer": "The `forEach` method is used to iterate over and print the filtered names.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What functional interface type does the `filter` method use in the provided example?",
+    "answer": "The `filter` method takes a `Predicate<String>` functional interface.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "According to the text, what kind of method must a functional interface contain for use with lambda expressions?",
+    "answer": "A functional interface must contain only one abstract method.",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In the provided example, what is the purpose of the lambda expression used inside the `forEach` method?",
+    "answer": "The lambda expression inside the `forEach` method is used to print the filtered names.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How do lambda expressions change the way developers interact with collections and perform operations on data, according to the conclusion?",
+    "answer": "They significantly improve the way developers interact with collections and perform operations on data by allowing the creation of concise and expressive code.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Based on the description in the introduction and conclusion, why are lambda expressions described as promoting a functional programming style in Java?",
+    "answer": "They are described as promoting a functional programming style because they provide a concise way to represent a single abstract method interface and allow the creation of concise and expressive code.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  }
+]

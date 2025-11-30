@@ -1,0 +1,74 @@
+[
+  {
+    "question": "What unexpected thing was inside the refrigerator when it was opened?",
+    "answer": "Inside the refrigerator was an ocean that stretched impossibly deep with bioluminescent fish spelling out the narrator's mother's maiden name.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Where was the narrator standing at the beginning of the described experience?",
+    "answer": "The narrator was standing in their childhood kitchen.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How were the narrator’s hands described during the experience?",
+    "answer": "Their hands had become transparent, and they could see their bones filled with tiny clockwork gears that ticked out of sync with each other.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What made it difficult for the narrator to reach the person calling their name?",
+    "answer": "The door the voice came from kept moving away no matter how fast they ran, and the running felt like swimming through honey.",
+    "type": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What happened to the floor beneath the narrator, and what effect did this have on their movement?",
+    "answer": "The floor transformed into library shelves extending downward into infinite darkness, and the narrator was falling upward past books whose titles changed every time they tried to read them.",
+    "type": "process",
+    "difficulty": "hard"
+  },
+  {
+    "question": "After waking up, what did the narrator retain and what did they lose from the experience?",
+    "answer": "They lost the profound knowledge they felt they’d understood, which evaporated like morning mist, but they retained an emotional residue of melancholy wonder and the phantom sensation of clockwork ticking in their palms.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What unusual behavior did the kitchen walls exhibit during the experience?",
+    "answer": "The walls were breathing.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How did the bioluminescent fish in the ocean inside the refrigerator relate to the narrator's personal life?",
+    "answer": "They were spelling out the narrator's mother's maiden name.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What was strange about the gears inside the narrator’s bones, and what effect did this have on them?",
+    "answer": "The tiny clockwork gears in their bones ticked out of sync with each other, creating a discordant rhythm that made their teeth ache in colors they'd never seen before.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How were the books on the shelves described as the narrator fell upward past them?",
+    "answer": "Their titles changed every time the narrator tried to read them, and their pages fluttered like birds that whispered warnings in unfamiliar languages.",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In what way did the narrator’s emotional state upon waking contrast with their loss of understanding?",
+    "answer": "They woke with tears on their face and an emotional residue of melancholy wonder, even though the profound knowledge they felt they had understood evaporated the moment consciousness returned.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What paradoxical qualities did the narrator experience while trying to reach the moving door?",
+    "answer": "The running felt like swimming through honey while also being perfectly effortless.",
+    "type": "synthesis",
+    "difficulty": "hard"
+  }
+]

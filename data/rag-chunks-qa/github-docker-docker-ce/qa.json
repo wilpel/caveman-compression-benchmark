@@ -1,0 +1,74 @@
+[
+  {
+    "question": "Is Docker CE itself deprecated according to the content?",
+    "answer": "No. The repository is deprecated, but Docker CE itself is NOT deprecated.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Who solely maintains the repository described in the content?",
+    "answer": "The repository is solely maintained by Docker, Inc.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Starting with the Docker 20.10 release, from where are the Docker Engine and Docker CLI packages built?",
+    "answer": "They are built directly from their respective source repositories instead of from this repository.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Where should users file issues for Docker CE products specialized for different platforms?",
+    "answer": "They should file issues in the separate issue-tracking repositories: docker/for-linux, docker/for-mac, and docker/for-win on GitHub.",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What are two practical consequences mentioned of moving Docker Engine and CLI builds to their respective source repositories?",
+    "answer": "First, this repository is no longer the “source of truth” for Docker CE builds. Second, updates will stop being made to this repository and it will be archived in the future.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How does the role of the `master` branch in this repository change according to the content?",
+    "answer": "Currently, the `master` branch serves to unify the upstream components on a regular basis, but it will be emptied when the repository is archived.",
+    "type": "synthesis",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What will eventually happen to this repository according to the content?",
+    "answer": "Updates will stop being made to this repository and it will be archived in the future.",
+    "type": "consequence",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Where are the release branches for the Docker Engine, CLI, and packaging now maintained?",
+    "answer": "Release branches for the Engine, CLI, and packaging will be maintained on their respective repositories.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is the new location for the changelog mentioned in the content?",
+    "answer": "The changelog is now the Release Notes at https://docs.docker.com/engine/release-notes/.",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "According to the description, what is the purpose of the long-lived release branches in this repository?",
+    "answer": "Long-lived release branches host the code that goes into a product version for the lifetime of the product.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What restriction is placed on submitting pull requests to this repository regarding the components directory?",
+    "answer": "This repository does not accept PRs for files under the components directory directly.",
+    "type": "factual",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is one stated consequence for the `master` branch when this repository is archived?",
+    "answer": "The `master` branch of this repository will be emptied when the repository is archived.",
+    "type": "consequence",
+    "difficulty": "hard"
+  }
+]

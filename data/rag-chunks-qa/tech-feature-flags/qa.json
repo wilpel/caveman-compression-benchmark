@@ -1,0 +1,74 @@
+[
+  {
+    "question": "What are feature flags in the context of software development?",
+    "answer": "Feature flags are conditional statements in your code that allow specific features to be turned on or off at runtime, letting you control the user experience dynamically.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Name two benefits of using feature flags mentioned in the guide.",
+    "answer": "Two benefits are controlled rollouts and quick rollback.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "According to the guide, how should you implement a simple feature flag in code using a variable?",
+    "answer": "You define a flag variable that checks whether a feature is enabled or not, then wrap the feature code in a conditional that runs the new feature when the flag is true and fallback behavior when it is false.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What are the recommended steps after a feature controlled by a flag has been fully deployed and stabilized?",
+    "answer": "You should clean up your code by removing the feature flag and any associated legacy code to keep the codebase clean and maintainable.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why does the guide recommend keeping feature flags temporary rather than permanent?",
+    "answer": "The guide recommends keeping feature flags temporary so they can be removed after they have served their purpose, helping keep the codebase clean and maintainable.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What consequence does the guide imply if you do not monitor performance and errors for features controlled by flags?",
+    "answer": "If you do not monitor performance and errors, you may fail to identify issues early and risk not ensuring a smooth user experience.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is one way feature flags help reduce the risk of deploying incomplete or buggy code?",
+    "answer": "Feature flags allow teams to enable or disable features in production without deploying new code, so incomplete or buggy features can be turned off without affecting the rest of the system.",
+    "type": "reasoning",
+    "difficulty": "easy"
+  },
+  {
+    "question": "According to the guide, what is the role of user segmentation when using feature flags?",
+    "answer": "User segmentation is used to target specific groups for new features, allowing for more precise testing and feedback.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is the purpose of wrapping feature code inside a conditional that checks a flag, as shown in the Python example?",
+    "answer": "Wrapping the feature code inside a conditional that checks a flag controls whether the new feature runs or the fallback/default behavior runs, depending on whether the flag is enabled.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why does the guide recommend limiting the scope of feature flags to specific features rather than large sections of code?",
+    "answer": "The guide recommends limiting scope because using flags for specific features makes them easier to track and manage.",
+    "type": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Based on the guide, what sequence of actions should a team take after initially enabling a new feature with a flag before rolling it out widely?",
+    "answer": "They should thoroughly test the feature with the flag enabled and disabled, then once live, monitor its performance and collect user feedback, and if the initial feedback is positive, gradually roll out the feature to a larger audience using percentage-based rollouts if supported.",
+    "type": "process",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What potential long-term consequence on the codebase does the guide imply if teams do not remove feature flags and associated legacy code after a feature is fully deployed and stabilized?",
+    "answer": "If teams do not remove feature flags and associated legacy code, the codebase will be less clean and less maintainable.",
+    "type": "consequence",
+    "difficulty": "hard"
+  }
+]

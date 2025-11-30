@@ -1,0 +1,74 @@
+[
+  {
+    "question": "In the city-state of Nelin, what device is used to predict rain and what is it called?",
+    "answer": "They use a tower of interlocked gears called the Clockwork Pluvimeter to predict rain.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "According to the dial on the Clockwork Pluvimeter, what does each degree represent?",
+    "answer": "Each degree on the dial equals two minutes until onset of drizzle.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How do apprentices reset and calibrate the Clockwork Pluvimeter at dawn?",
+    "answer": "They run a cotton wick through every brass feather to collect residual moisture, then weigh the wick alongside a control wick to calibrate the day’s baseline, and write calibration notes on slate displayed beside the tower.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How does the behavior of pigeons affect the pluvimeter’s dial movement?",
+    "answer": "When pigeons cluster on the homing platforms, their added mass tilts the auxiliary gears and accelerates the dial’s sweep.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why did the mayor’s attempt to electrify the pluvimeter fail, based on the description?",
+    "answer": "The electrification caused crackling that interfered with feather accretion and produced false storms on the dial.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What long-term changes and traditions in Nelin resulted from the Glass Rain Incident?",
+    "answer": "After the Glass Rain Incident, the feathers began to be replaced monthly, and the city started celebrating the 'Clockwork Rain Jubilee' to fund maintenance.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How can merchants in Nelin use the Clockwork Pluvimeter’s calibration notes in their daily activities?",
+    "answer": "Merchants use the calibration notes written on slate and displayed beside the tower so they can plan awning deployment.",
+    "type": "consequence",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What role do the tiny brass feathers play in the operation of the Clockwork Pluvimeter?",
+    "answer": "Tiny brass feathers along the gears collect condensation, and as droplets merge, the extra weight shifts the mechanism, moving a sweeping hand across the circular dial.",
+    "type": "process",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What two items are weighed together during the pluvimeter’s dawn calibration, and for what purpose?",
+    "answer": "The apprentices weigh the used cotton wick alongside a control wick to calibrate the day’s baseline.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Under what atmospheric condition do pigeons receive seed on the pluvimeter’s homing platforms, and what effect does this have on the device?",
+    "answer": "Pigeons receive seed only when air pressure drops within a certain band, and when they cluster there, their added mass tilts the auxiliary gears, accelerating the dial’s sweep.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How is the Clockwork Pluvimeter used during drought, and what social activity arises from this use?",
+    "answer": "During drought, the pluvimeter is repurposed as a public clock, and citizens watch the hand’s slow crawl for entertainment, betting on when it will reach the twelve marker.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What specific event demonstrated the pluvimeter’s most accurate reading, and what measures were taken afterward regarding the pigeons and the device’s maintenance?",
+    "answer": "The tower’s most accurate reading occurred during the Glass Rain Incident, when volcanic ash mixed with a cold front. Afterward, the pigeon feathers, which had suffered, began to be replaced monthly, and the city started celebrating the \"Clockwork Rain Jubilee\" to fund maintenance.",
+    "type": "synthesis",
+    "difficulty": "hard"
+  }
+]

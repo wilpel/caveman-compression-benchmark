@@ -1,0 +1,74 @@
+[
+  {
+    "question": "According to ISO/IEC 22123-2, what is serverless computing?",
+    "answer": "According to ISO/IEC 22123-2, serverless computing is \"a cloud service category where the customer can use different cloud capability types without the customer having to provision, deploy and manage either hardware or software resources, other than providing customer application code or providing customer data. Serverless computing represents a form of virtualized computing.\"",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What does the customer still need to provide in serverless computing, according to ISO/IEC 22123-2?",
+    "answer": "The customer still needs to provide customer application code or customer data.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "According to the ISO/IEC 22123-2 definition, what hardware or software responsibilities are removed from the customer in serverless computing?",
+    "answer": "The customer does not have to provision, deploy, or manage either hardware or software resources.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How does ISO/IEC 22123-2 characterize serverless computing in relation to virtualized computing?",
+    "answer": "ISO/IEC 22123-2 states that serverless computing represents a form of virtualized computing.",
+    "type": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Based on Sheen Brisals' description, what are some of the elements included in the serverless computing ecosystem?",
+    "answer": "According to Sheen Brisals, the serverless computing ecosystem includes the cloud provider, Function as a Service (FaaS), managed services, tools, frameworks, engineers, stakeholders, and other interconnected elements.",
+    "type": "factual",
+    "difficulty": "hard"
+  },
+  {
+    "question": "According to the provided content, how do the roles of the customer and the broader ecosystem differ in serverless computing?",
+    "answer": "The customer provides application code or data and does not provision, deploy, or manage hardware or software resources, while the broader ecosystem consists of the cloud provider, FaaS, managed services, tools, frameworks, engineers, stakeholders, and other interconnected elements.",
+    "type": "synthesis",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which standard provides the quoted definition of serverless computing in the content?",
+    "answer": "ISO/IEC 22123-2 provides the quoted definition of serverless computing.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Who describes serverless computing as a broad ecosystem that includes various interconnected elements?",
+    "answer": "Sheen Brisals describes serverless computing as a broad ecosystem that includes various interconnected elements.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "According to the content, what does serverless computing allow the customer to avoid doing with hardware and software resources?",
+    "answer": "It allows the customer to avoid provisioning, deploying, and managing hardware or software resources.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In the description from ISO/IEC 22123-2, what must the customer provide when using serverless computing?",
+    "answer": "The customer must provide customer application code or customer data.",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Based on Sheen Brisals' description, how is the role of Function as a Service (FaaS) positioned within serverless computing?",
+    "answer": "Function as a Service (FaaS) is identified as one of the elements included in the broad serverless computing ecosystem.",
+    "type": "synthesis",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How do the ISO/IEC 22123-2 definition and Sheen Brisals' description together characterize serverless computing?",
+    "answer": "ISO/IEC 22123-2 characterizes serverless computing as a cloud service category and a form of virtualized computing where customers only provide code or data, while Sheen Brisals describes it as a broad ecosystem that includes the cloud provider, FaaS, managed services, tools, frameworks, engineers, stakeholders, and other interconnected elements.",
+    "type": "synthesis",
+    "difficulty": "hard"
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "primary_category": "tutorial",
+  "tags": [
+    "rust",
+    "lifetimes",
+    "memory-safety",
+    "references",
+    "systems-programming",
+    "code-example"
+  ],
+  "domain": "cs",
+  "content_type": "tutorial",
+  "technical_level": "intermediate",
+  "estimated_reading_time_minutes": 2,
+  "word_count": 210,
+  "filename": "code-rust-lifetimes.txt",
+  "topic": "code-rust-lifetimes",
+  "content_length_chars": 1851
+}

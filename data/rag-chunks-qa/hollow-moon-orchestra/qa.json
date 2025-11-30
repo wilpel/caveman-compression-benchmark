@@ -1,0 +1,74 @@
+[
+  {
+    "question": "Where does the Hollow Moon Orchestra perform?",
+    "answer": "The Hollow Moon Orchestra performs in a lava tube beneath Selene Crater.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What do the musicians wear on their feet while performing?",
+    "answer": "They wear mag boots on a mesh walkway suspended over a shallow lake of liquid helium.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How do engineers monitor the cavern’s pressure during rehearsals?",
+    "answer": "Engineers monitor barometer needles painted with phosphor so they glow in the dark, and when readings dip, vents are sealed and helium vapor is recondensed using chill plates recovered from a decommissioned rover.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How does the conductor signal different sections of the orchestra?",
+    "answer": "The conductor uses laser batons that emit different colors corresponding to section cues: amber for strings, teal for brass, and violet for percussion.",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why do percussionists play into the wall instead of directly toward the audience?",
+    "answer": "Because sound travels differently in the cavern, the percussionists play into the wall and wait for the reflected beat, effectively conducting in reverse.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What change did the orchestra make during the Eclipse Requiem when the cavern skin was punctured, and what did this demonstrate?",
+    "answer": "They shifted to their emergency piece, composed in low registers that can be played with sealed masks on, and the performance proved that music could continue even when the moon itself seemed to exhale.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What substance fills the shallow lake beneath the mesh walkway, and what is it used for?",
+    "answer": "The shallow lake is filled with liquid helium, which is used to cool the lighting panels.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How are the audience seating pods connected to the cavern so that listeners receive tactile feedback?",
+    "answer": "The audience sits in hanging pods anchored to the ceiling rock, and vibrations travel through the anchor lines to give listeners tactile feedback.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What initial procedure do rehearsals begin with, and why is it important for the flautists?",
+    "answer": "Rehearsals begin with pressure checks, which are important because if the cavity pressure drops below 0.8 atmospheres, the flautists’ silver reeds seize.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What happens when barometer readings dip during rehearsals, and how is the helium managed?",
+    "answer": "When readings dip, vents are sealed and helium vapor is recondensed using chill plates recovered from a decommissioned rover.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How are the instruments prepared to interact with the cavern’s acoustics, and what effect does this have on the notes they produce?",
+    "answer": "The instruments are tuned to match the cavern’s resonance modes, producing notes that linger for full minutes before fading.",
+    "type": "synthesis",
+    "difficulty": "hard"
+  },
+  {
+    "question": "During the annual Periselene Concert, what special object is used to create a delayed tone, and how long does it take for that tone to resolve?",
+    "answer": "A tuned meteorite is lowered to the center and struck with carbon hammers, adding a tone that only resolves when heard ten seconds later.",
+    "type": "consequence",
+    "difficulty": "hard"
+  }
+]

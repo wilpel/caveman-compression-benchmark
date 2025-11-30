@@ -1,0 +1,74 @@
+[
+  {
+    "question": "What is the first step at the beginning of the therapeutic hour in this cognitive-behavioral therapy session structure?",
+    "answer": "The session begins with a mood check-in where you rate your current emotional state on a 1–10 scale and briefly describe any significant events or mood shifts since your last session.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How does the session typically conclude according to the described structure?",
+    "answer": "The session concludes with a summary of key insights, confirmation of homework assignments, and another mood rating to assess changes in distress.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How is the focus of the CBT session determined between you and the therapist?",
+    "answer": "During the agenda-setting phase, you and your therapist collaboratively identify what to focus on during the hour, such as a recent panic attack, an ongoing conflict, or intensified negative thought patterns.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What role does Socratic questioning play in the exploration of your thoughts during the session?",
+    "answer": "The therapist uses Socratic questioning to guide you to examine your automatic thoughts rather than accepting them as objective truth, asking questions like “What evidence supports that belief?” and “What would you tell a friend in this situation?”",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why does the text say that trying to address everything in a single session is not effective?",
+    "answer": "It says that trying to address everything leads to superficial treatment that doesn't create lasting change.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "According to the text, what can it mean if you feel worse after a session rather than better?",
+    "answer": "It can indicate that you're engaging with genuinely difficult material rather than maintaining comfortable avoidance, since therapeutic progress isn't always linear and feeling worse before feeling better can occur when confronting difficult material.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In the mood check-in at the start of the therapeutic hour, what two things are you asked to do?",
+    "answer": "You rate your current emotional state on a 1–10 scale and briefly describe any significant events or mood shifts since your last session.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is one example of a homework assignment mentioned that involves a behavioral experiment?",
+    "answer": "One example is intentionally taking extra time at checkout while observing whether the catastrophic outcomes you fear actually materialize.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How does the therapist use Socratic questioning to help you examine your automatic thoughts?",
+    "answer": "The therapist asks questions like \"What evidence supports that belief?\" and \"What would you tell a friend in this situation?\" to create distance from the thought and reveal its potential distortions.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "According to the text, what are some alternative explanations for people glancing at you during the panic attack at the grocery store?",
+    "answer": "The text suggests that people might glance because movement catches attention, they were distracted by their own thoughts, or even if someone did judge you, it questions why a stranger's fleeting opinion should hold such power over your wellbeing.",
+    "type": "reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How does the therapist balance warmth and validation with creating ‘productive discomfort’ during the session?",
+    "answer": "The therapist maintains warmth and validation while simultaneously challenging the patterns that feel safe and familiar even when they are causing suffering.",
+    "type": "process",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Why does the text describe the therapeutic relationship as a ‘laboratory,’ and what is it used for?",
+    "answer": "The text describes the therapeutic relationship as a laboratory because it becomes a place for experimenting with new ways of relating and being in the world.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  }
+]

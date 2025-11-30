@@ -1,0 +1,20 @@
+{
+  "primary_category": "tutorial",
+  "tags": [
+    "c++",
+    "move semantics",
+    "resource management",
+    "dynamic memory",
+    "c++11",
+    "programming",
+    "code example"
+  ],
+  "domain": "cs",
+  "content_type": "tutorial",
+  "technical_level": "intermediate",
+  "estimated_reading_time_minutes": 3,
+  "word_count": 260,
+  "filename": "code-c++-move-semantics.txt",
+  "topic": "code-c++-move-semantics",
+  "content_length_chars": 2889
+}

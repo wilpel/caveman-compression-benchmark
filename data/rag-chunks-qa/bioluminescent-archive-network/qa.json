@@ -1,0 +1,74 @@
+[
+  {
+    "question": "What physical medium does the Bioluminescent Archive Network use to store memory?",
+    "answer": "It stores memory in living glass eels that swim through tubes under the city of Varu.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How many eels escaped during the only recorded archive failure?",
+    "answer": "Nineteen eels escaped to the harbor.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How do archivists write data to the Bioluminescent Archive Network?",
+    "answer": "They guide an eel past a tuning fork array whose vibrations persuade the algae to reorganize its pigments, reassigning bits.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What special method is used for emergency broadcasts in the archive?",
+    "answer": "Archivists release a burst of powdered krill that makes the algae fluoresce at maximum brightness, overriding any current payload with a single repeated signal.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why does the city divert warm wastewater from the dye looms into the tunnels each dusk?",
+    "answer": "They do it to create a thermal blanket that persuades the eels to stay and prevents them from migrating away if the river current shifts.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What was the consequence of the storm that clogged the intake grates?",
+    "answer": "Nineteen eels escaped to the harbor with the handwritten treaty of Varu’s canal families, and the missing data remains a ghost gap in the network’s ledger.",
+    "type": "consequence",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How do archivists use the eels’ swimming patterns to route messages in the Bioluminescent Archive Network?",
+    "answer": "Archivists train the eels to swim specific loops, effectively routing messages like packets in a fluid circuit.",
+    "type": "process",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What device can be used, besides scribes, to interpret the light patterns during data retrieval?",
+    "answer": "A brass photometer can be used to interpret the pattern.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What role does the tuning fork array play in writing to the archive?",
+    "answer": "The tuning fork array vibrates in patterns that persuade the algae to reorganize its pigments, reassigning bits.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "During retrieval, how is the eel’s movement controlled to allow the data to be read?",
+    "answer": "A reader basin lined with obsidian mirrors forces an eel to glide at a consistent speed.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Why does the algae fluoresce at maximum brightness during an emergency broadcast, and what effect does this have on the stored data?",
+    "answer": "The burst of powdered krill makes the algae fluoresce at maximum brightness, overriding any current payload with a single repeated signal.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What specific loss does the text identify as remaining a ‘ghost gap’ in the network’s ledger, and how did it occur?",
+    "answer": "The handwritten treaty of Varu’s canal families remains a ghost gap in the network’s ledger because a storm clogged the intake grates and nineteen eels escaped to the harbor with it.",
+    "type": "consequence",
+    "difficulty": "hard"
+  }
+]

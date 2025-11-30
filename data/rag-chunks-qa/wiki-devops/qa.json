@@ -1,0 +1,74 @@
+[
+  {
+    "question": "What two areas does DevOps integrate and automate?",
+    "answer": "DevOps is the integration and automation of the software development and information technology operations.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "According to the text, what effect can DevOps have on development time and the development life cycle?",
+    "answer": "DevOps can lead to shortening development time and improving the development life cycle.",
+    "type": "consequence",
+    "difficulty": "easy"
+  },
+  {
+    "question": "According to Neal Ford, through what practice does DevOps employ the \"Bring the pain forward\" principle?",
+    "answer": "According to Neal Ford, DevOps, particularly through continuous delivery, employs the \"Bring the pain forward\" principle.",
+    "type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How does applying the \"Bring the pain forward\" principle affect problem handling in DevOps?",
+    "answer": "It tackles tough tasks early, fostering automation and swift issue detection.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Based on the text, why might DevOps encourage tackling tough tasks early?",
+    "answer": "Because, according to Neal Ford, the \"Bring the pain forward\" principle tackles tough tasks early, fostering automation and swift issue detection.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What does the text suggest software programmers and architects should use to keep their software in check, and how is this related to DevOps practices described?",
+    "answer": "The text suggests that software programmers and architects should use fitness functions to keep their software in check, which aligns with DevOps practices that emphasize automation and swift issue detection.",
+    "type": "synthesis",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How is DevOps defined in the text?",
+    "answer": "DevOps is defined as the integration and automation of the software development and information technology operations.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "According to the text, what principle does continuous delivery in DevOps employ?",
+    "answer": "According to the text, continuous delivery in DevOps employs the \"Bring the pain forward\" principle.",
+    "type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What are two potential benefits of DevOps mentioned in the text?",
+    "answer": "DevOps can lead to shortening development time and improving the development life cycle.",
+    "type": "consequence",
+    "difficulty": "medium"
+  },
+  {
+    "question": "According to the text, what role does automation play in DevOps as related to the \"Bring the pain forward\" principle?",
+    "answer": "According to the text, DevOps, particularly through continuous delivery, employs the \"Bring the pain forward\" principle, fostering automation and swift issue detection.",
+    "type": "process",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Based on the text, how are fitness functions related to keeping software in check?",
+    "answer": "The text states that software programmers and architects should use fitness functions to keep their software in check.",
+    "type": "process",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How does the text connect tackling tough tasks early with detecting issues in DevOps?",
+    "answer": "The text explains that DevOps, particularly through continuous delivery, employs the \"Bring the pain forward\" principle, tackling tough tasks early and fostering swift issue detection.",
+    "type": "reasoning",
+    "difficulty": "hard"
+  }
+]
