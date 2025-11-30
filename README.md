@@ -94,10 +94,10 @@ python -m spacy download en_core_web_sm
 ## Citation
 
 ```bibtex
-@article{caveman2024,
+@article{caveman2025,
   title={Caveman Compression: MLM-Guided Token Removal for LLM Cost Reduction},
   author={Peltomaeki, William},
-  year={2024}
+  year={2025}
 }
 ```
 
